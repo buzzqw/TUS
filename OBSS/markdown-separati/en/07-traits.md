@@ -42,20 +42,37 @@ If the second Trait also belongs to a Genesis Patron that does not reach 4 commo
 
 The Patron identified in this way **claims the character**: the Patron is not freely chosen by the player.
 
-Checking the claiming Patron must be repeated whenever the dominant Trait changes. A change can become a major narrative event: the former Patron withdraws and the new Patron steps in, claiming the character.
+A change of the dominant Trait can become a narrative event: the new Patron may claim the character, but the character cannot belong to two Patrons at the same time.
+
+When the claiming Patron changes, the change takes effect at dawn of the following day. The character loses the powers and Advantages granted by the old Patron. Patron-specific Feats become inactive (suspended) until they are replaced; one free replacement is granted at the next level up. Formal adherence to the old Patron ends, and the character may adhere to the new Patron if they meet the requirements. It is not possible to keep the powers or Advantages of both Patrons. If the group wants to preserve a bond with the past, the Game Master may grant a single residual gift as a consequence of a Character Crisis, but not cumulative powers.
 
 **The sum of points of common Traits with the claiming Patron establishes closeness and granted powers:**
 
-- At **5** points, one has the closeness of a Patron.
-- At **10** points, one has a bond with a Patron.
-- At **15** points, one becomes a champion of a Patron.
-- At **20** points, one becomes an absolute champion of the Patron.
+- At **5** points, one begins to feel the presence of a Patron.
+- At **10** points, one feels the closeness of a Patron.
+- At **15** points, one is bound to a Patron.
+- At **20** points, one becomes a champion of the Patron.
 
-To calculate the sum, consider only the Traits chosen by the character that appear among those of the claiming Patron (listed both in its description and in the Patron - Trait Connection Table). Powers granted by Traits are received solely from the claiming Patron, even if the character has formalized no adherence.
+As the sum of common Traits with the claiming Patron increases, the character gains powers regardless of whether they are a believer (Follower or Devotee) of that Patron.
 
-Formal adherence, on the other hand, is a choice of the player. A **Follower** is a claimed character who chooses to embrace the Patron' \*\*s influence: they gain access to favored energy forms, a domain spell linked to their affinity, and a base benefit. A **Devotee** is a Follower who shares at least **4 distinct Traits in common** with the Patron and has forged a deeper bond with them: they receive greater benefits, but are subject to stricter taboos and dissonances. Those who do not formally adhere still receive powers derived from the sum of common Traits with the claiming Patron, but do not access the specific benefits of Follower and Devotee. Follower and Devotee are mutually exclusive choices: one cannot be both, nor adhere to two different Patrons.
+To calculate the sum, consider only the Traits chosen by the character that appear in the claiming Patron' \*\*s profile. Unchosen Traits, whose base value is -1, are not common Traits and do not contribute to the sum. The *number* of common Traits, instead, determines whether the character may choose to be a Follower or a Devotee: a Devotee needs at least 2 distinct common Traits, even if one or more of them have value 0.
 
-Patrons seek to make their Traits dominant over others; having powerful, akin mortals is precious in view of the Judgment of the Hundred Years. Use the Traits and the bond with the Patron to your advantage.
+**Number and Sum of Common Traits**. To avoid ambiguity:
+
+- **Number of common Traits**: how many chosen Traits appear in the Patron' \*\*s profile, even if they have value 0. Used to choose Follower or Devotee.
+- **Sum of common Traits**: the sum of the values of those Traits. Used for the Patron' \*\*s powers and Feat requirements.
+
+When a Feat says ``common Traits N' \*\*' \*\* without specifying ``number' \*\*' \*\*, read it as the **Sum of common Traits**. The number is stated explicitly only for formal adherence.
+
+It is not necessary to believe in the claiming Patron to feel their closeness, be bound to them, or become their champion: it is simply one' \*\*s own nature (one' \*\*s Traits) that is akin to the Patron, whether one wants it or not. Powers granted by Traits are received solely from the claiming Patron, even if the character has not formally adhered.
+
+Since the Patron' \*\*s goal is to make their Traits dominant over the others, having powerful, akin mortals will be precious in view of the Judgment of the Hundred Years (p. ): every Trait point developed by mortals acts as a weight on the cosmic scales between the syntropy of Ljust and the entropy of Calicante. Use the Traits and the bond the Patron will establish with you to your advantage.
+
+Formal adherence is a choice of the player, not an automatic effect of being claimed. If the character has at least 1 chosen Trait in common with the claiming Patron, the player may choose to be a **Follower**; if they have at least 2 distinct chosen Traits in common, they may choose to be a **Devotee**. They may also choose not to adhere formally and still receive the powers derived from Traits. Follower and Devotee are mutually exclusive: one cannot be both, nor belong to two different Patrons.
+
+For the Genesis Patrons (**Ljust** and **Calicante**) formal adherence follows a special rule: one may be their Follower or Devotee only if the character has at least **4 distinct Traits in common** with that Patron and the **dominant Trait** is one of them. Having 4 distinct Traits in common is not enough if the dominant Trait belongs to another Patron.
+
+Patrons seek to make their Traits dominant over others. Use the Traits and the bond with the Patron to your advantage.
 
 Then check in the chapter Cosmology (p. ) the powers granted by the claiming Patron; it is advisable to do so with each increase in Trait values.
 
@@ -92,7 +109,9 @@ Each Trait is briefly described in its general meaning. The character is free to
 - **Vain**: Confident in their exceptional qualities, worth, or appearance, taking pleasure in others' \*\* admiration.
 - **Vindictive**: Does not forget wrongs suffered and pursues payback, often far beyond the measure of the offense.
 
->>> **Characters and Traits**: If a character' \*\*s actions temporarily deviate from or openly contradict their chosen Traits without narrative motivation (e.g., out of pure opportunism or to circumvent rules), the Game Master may intervene by reducing the affected Traits or suspending the award of roleplaying-related experience points.
+>>> **Characters and Traits**: Traits should not become an interpretive cage or a source of performance anxiety: if a character occasionally acts against their Traits in response to an extraordinary situation or a moral test, this enriches the story and must not be penalized.
+
+However, if a character consistently acts contrary to their Traits with no narrative justification, they receive no advancement checks for those Traits and the Game Master may suspend the award of experience points linked to roleplaying.
 
 If, on the other hand, this contrast arises from an authentic ethical dilemma, trauma, or profound personal maturation, we are facing a **Character Crisis**: a cathartic moment of transformation. In such a case, Game Master and player can agree on the gradual replacement of one or more Traits, an eventual change of the dominant Trait (beginning a new relationship with a different claiming Patron), or a transition toward a new reference archetype.
 

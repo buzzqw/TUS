@@ -10,3 +10,5 @@ At my gaming table, I usually propose these Options, to be decided in Session Ze
 - Iconic Feats for long campaigns. Page 
 - Drugs **NO**. Only for groups composed of mature adults. Page 
 - **No to using a timer for lights**: if your adventures are not set in dungeons, or if you want simpler management, do not track light duration in real time.
+
+---

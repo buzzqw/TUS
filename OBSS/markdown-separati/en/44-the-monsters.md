@@ -2164,7 +2164,7 @@ See Ancient Black Dragon Description.
 
 ***Spells.*** The Black Knight has Magic Proficiency 7. Its spellcasting ability is Charisma. The Black Knight knows the following spells:
 
-level 1 (4 slots): *Command,  Arcane dart, Shield*
+level 1 (4 slots): *Command, Arcane dart, Burning Wave, Shield*
 
 level 2 (3 slots): *Hold Person, Magic Weapon*
 
@@ -2220,7 +2220,7 @@ The pudding can eat through 5-cm-thick, nonmagical wood or metal in 1 round.
 
 **Actions*Pseudopod.** Melee Weapon Attack*: +6 to hit, reach 1 m, one target.
 
-*Hit:* 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reduces its Defense to 0.
+*Hit:* 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reaches -5.
 
 **Reactions*Split.*** When a Medium or larger pudding takes lightning or slashing damage, it splits into two new puddings of at least 10 hit points each. Each new pudding has half the original pudding' \*\*s hit points, rounded down. New puddings are one size smaller than the original pudding.
 
@@ -4540,7 +4540,7 @@ Ghasts are Ghouls with a deeper connection to the Void. A ghast' \*\*s paralysis
 
 ***Possession (Recharge 6).*** One humanoid, within 1 meter and visible to the ghost, must succeed on a Will Saving Throw DC 15 or be possessed by the ghost; the ghost then disappears, and the target is incapacitated and loses control of its body. The ghost now controls the body but doesn' \*\*t deprive the target of awareness. The ghost can' \*\*t be targeted by attacks, spells, or other effects, except those that turn undead, and it retains its Traits, Intelligence, Wisdom, Charisma, and immunity to being charmed and frightened. It otherwise uses the possessed target' \*\*s statistics, but doesn' \*\*t gain access to the target' \*\*s knowledge or proficiencies.
 
-The possession lasts until the body drops to 0 Hit Points, the ghost ends it as an Immediate Action, or the ghost is turned or forced out by an effect like the Dispel Good and Evil spell. When the possession ends, the ghost reappears in an unoccupied space within 1 meter of the body. The target is immune to this ghost' \*\*s Possession for 24 hours after succeeding on the Saving Throw or after the possession ends.
+The possession lasts until the body drops to 0 Hit Points, the ghost ends it as an Immediate Action, or the ghost is turned or forced out by a magical effect. When the possession ends, the ghost reappears in an unoccupied space within 1 meter of the body. The target is immune to this ghost' \*\*s Possession for 24 hours after succeeding on the Saving Throw or after the possession ends.
 
 ***Horrifying Visage.*** Each non-undead creature within 18 meters of the ghost that can see it must succeed on a Will Saving Throw DC 15 or be frightened for 1 minute. If the Saving Throw fails by 5 or more, the target also ages by 1d4 x 10 years. A frightened target can repeat the Saving Throw at the end of each of its rounds, ending the effect on itself on a success. If a target' \*\*s Saving Throw is successful and the effect ends for it, the target is immune to the ghost' \*\*s Horrifying Visage for the next 24 hours. Through the Greater Restoration spell, 1 year of aging can be recovered, but only if cast within 24 hours of the aging effect.
 
@@ -5013,7 +5013,7 @@ The ooze can eat through 5-cm-thick, nonmagical metal in 1 round.
 
 **Actions*Pseudopod.** Melee Weapon Attack*: +4 to hit, reach 1 m, one target.
 
-*Hit:* 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage. If the target is wearing metal armor, it is partially dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reduces its Defense to 0.
+*Hit:* 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage. If the target is wearing metal armor, it is partially dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reaches -6.
 
 | **Ecology** |
 | --- |
@@ -5381,7 +5381,7 @@ Harpies are markedly different depending on the region where they live. Some res
 ### Hell Hound
 
 - **Size/Type**: Medium fiend, evil
-- **Ability**: Str 3 Dex 1 Con 2 Int 0 Wis 1 Cha -2
+- **Ability**: Str 3 Dex 1 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: \resizedown&#123;&#123;{70, **Defense:** 17, **Initiative:** +1}
 - **Movement**: 15 m
 - **S. Throws**: \resizedown&#123;&#123;{Fortitude +5, Reflex +4, Will +4}
@@ -5679,13 +5679,13 @@ A typical horned devil reaches the considerable height of 2.7 meters, has wings 
 ### Hungry Coins
 
 - **Size/Type**: Tiny aberration, strongly evil
-- **Ability**: Str -3 Dex 1 Con 3 Int -2 Wis 0 Cha -1
-- **Hit Points**: \resizedown&#123;&#123;{24, **Defense:** 13, **Initiative:** +1}
-- **Movement**: 3 m
-- **S. Throws**: \resizedown&#123;&#123;{Fortitude +3, Reflex +3, Will +3}
+- **Ability**: Str -3 Dex 3 Con 0 Int -5 Wis 0 Cha -4
+- **Hit Points**: \resizedown&#123;&#123;{24, **Defense:** 15, **Initiative:** +1}
+- **Movement**: 6 m, climb 6 m
+- **S. Throws**: \resizedown&#123;&#123;{Fortitude +3, Reflex +5, Will +3}
 - **Skills**: Awareness +3
-- **Dam. Imm.**: Cold, Poison, Electricity, from Void
-- **Immunities**: charmed, petrified, frightened
+- **Dam. Imm.**: Poison
+- **Immunities**: blinded, charmed, deafened, paralyzed, petrified, fatigued, frightened
 - **Challenge**: 1/2 (100 XP)
 
 Hungry Coins always attack in groups of at least 8 coins, those held in hand for counting...
@@ -6651,7 +6651,7 @@ She might be mistaken for a small white mouse, but La Topi is much more. Clever,
 - **Size/Type**: Medium monstrosity (shapechanger), neutral
 - **Ability**: Str 3 Dex 1 Con 2 Int -2 Wis 1 Cha -1
 - **Hit Points**: \resizedown&#123;&#123;{51, **Defense:** 15, **Initiative:** +1}
-- **Movement**: 15 meters
+- **Movement**: 5 m
 - **S. Throws**: \resizedown&#123;&#123;{Fortitude +4, Reflex +3, Will +3}
 - **Skills**: Stealth +5
 - **Dam. Imm.**: Acid
@@ -6688,7 +6688,7 @@ Mimics are believed to be the result of an alchemist' \*\*s attempt to bring an 
 
 Although mimics are not intrinsically evil, some sages suggest that they attack men and other intelligent creatures more for amusement than for sustenance. The desire to deceive others is part of their being, and their surprise attacks represent the culmination of this desire.
 
-A typical mimic has a volume of 0.2 cubic meters (1 m by 1 m by 0.2 m) and weighs about 400 kg. Legends and stories tell of larger mimics, with the ability to take the form of houses, ships, or entire underground complexes that they garnish with treasures (both real and fake) to lure their unsuspecting food inside.
+A typical mimic has a volume of 2 cubic meters (1 m by 1 m by 2 m) and weighs about 450 kg. Legends and stories tell of larger mimics, with the ability to take the form of houses, ships, or entire underground complexes that they garnish with treasures (both real and fake) to lure their unsuspecting food inside.
 
 ### Minotaur
 
@@ -7560,7 +7560,7 @@ Pit fiends gather armies, transforming lemures into true devils and aim to conqu
 
 At will: *Know Traits*, *Invisibility* (self only)
 
-3/day: *Blade Barrier, Flame Strike, Dispel Good and Evil*
+3/day: *Blade Barrier, Flame Strike*
 
 1/day: *Commune, Control Weather, Insect Plague*
 
@@ -7889,7 +7889,7 @@ Intelligent despite their appearance, remorhazes understand the language of Gian
 
 *Hit:* 5 (1d8 + 1) piercing damage.
 
-***Antennae.*** The rust monster corrodes nonmagical ferrous metal objects it can see within 3 meters of it. If the object isn' \*\*t being worn or carried, the rust monster' \*\*s touch destroys a 1-meter cube of it. If the object is being worn or carried by a creature, the creature can make a Reflex Saving Throw DC 13 to avoid the rust monster' \*\*s touch.
+***Antennae.*** The rust monster corrodes nonmagical ferrous metal objects it can see within 3 meters of it. If the object isn' \*\*t being worn or carried, the rust monster' \*\*s touch destroys a 30-centimeter cube of it. If the object is being worn or carried by a creature, the creature can make a Reflex Saving Throw DC 13 to avoid the rust monster' \*\*s touch.
 
 If the object touched is metal armor or a metal shield being worn or carried, it takes a permanent and cumulative -2 penalty to the Defense it provides. Armor reduced to a Defense of 0 or shields that drop to a +0 bonus are destroyed. If the object touched is a metal weapon being held by someone, it rusts as described in the Rust Metal trait.
 
@@ -8401,7 +8401,7 @@ Skeletons are animated bones of the dead, brought to unlife by sacrilegious magi
 
 At will: *Know Traits*, *Invisibility* (self only)
 
-3/day: *Blade Barrier, Flame Strike, Dispel Good and Evil*
+3/day: *Blade Barrier, Flame Strike*
 
 1/day: *Commune, Control Weather*
 
@@ -8452,7 +8452,7 @@ Respected by all angels, solars sometimes command armies against the legions of 
 - **Size/Type**: Medium undead, evil
 - **Ability**: Str -5 Dex 2 Con 0 Int 0 Wis 0 Cha 2
 - **Hit Points**: \resizedown&#123;&#123;{33, **Defense:** 15, **Initiative:** +2}
-- **Movement**: 0 m, fly 15 m, hover
+- **Movement**: 0 m, fly 16 m, hover
 - **S. Throws**: \resizedown&#123;&#123;{Fortitude +3, Reflex +3, Will +3}
 - **Skills**: Stealth +8,Perception +3
 - **Dmg. Res.**: Acid, Cold, Fire, Electricity, Thunder, from Void, from non-magical weapons
@@ -9130,12 +9130,12 @@ The tyrannosaurus is a primary predator that measures 12 meters in length and we
 - **Size/Type**: Colossal dragon, Patron
 - **Ability**: Str 10 Dex 0 Con 10 Int 8 Wis 8 Cha 9
 - **Hit Points**: \resizedown&#123;&#123;{615, **Defense:** 52, **Initiative:** +8}
-- **Movement**: 65 meters, fly 65 meters
+- **Movement**: 20 m, fly 20 m
 - **S. Throws**: \resizedown&#123;&#123;{Fortitude +40, Reflex +30, Will +38}
 - **Skills**: all +18
 - **Dam. Imm.**: Cold, Electricity, Fire, Acid, Poison, Sound, +3 weapons
 - **Immune**: charmed, paralyzed, fatigued, frightened
-- **Senses**: Darkvision 60 m, True Seeing 41 m
+- **Senses**: Darkvision 60 m, True Seeing 40 m
 - **Languages**: all
 - **Challenge**: 30 (155000 XP)
 
@@ -9165,7 +9165,7 @@ At will: Divine Word
 
 *Hit:* Claw, 24 (4d6 +10, 5/40 Bleeding damage) slashing. Tail, 28 (4d8 +10) bludgeoning. Bite 48 (8d6 +10) slashing. If it hits with a margin of 10 with the bite, it severs the creature' \*\*s body in half unless it succeeds on a DC 30 Fortitude Saving Throw.
 
-***Frightful Presence*** Each creature that can see Tàhil and is within 265 meters must make a DC 45 Will Saving Throw or be Frightened for 1 minute. Each round the creature can make the Saving Throw, if it succeeds it is immune to Tàhil' \*\*s Frightful Presence for the next 24 hours.
+***Frightful Presence*** Each creature that can see Tàhil and is within 80 meters must make a DC 45 Will Saving Throw or be Frightened for 1 minute. Each round the creature can make the Saving Throw, if it succeeds it is immune to Tàhil' \*\*s Frightful Presence for the next 24 hours.
 
 **Additional Actions**
 
@@ -9218,7 +9218,7 @@ Tàhil is the embodied Patron of Dragons. Nothing can withstand his fury, madnes
 
 At will: *Druidcraft*, *Pass Without Trace*
 
-1/day each: *Calm Emotions, Dispel Evil and Good,* *Entangle*
+1/day each: *Calm Emotions, Daylight,* *Entangle*
 
 ***Magic Resistance.*** The unicorn has +1d6 to Saving Throws against spells and other magical effects.
 
@@ -10788,7 +10788,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 ***Bite.** Melee Weapon Attack*: +4 to hit, reach 1 m, one target.
 
-*Hit:* 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Fortitude Saving Throw against disease or become diseased. The disease has no effect for 24 hours and can be removed by any magic that cures disease. After each 24 hours, the creature must repeat the Saving Throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
+*Hit:* 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Fortitude Saving Throw against disease or become diseased. After each 24 hours, the creature must repeat the Saving Throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
 
 ### Deer
 
@@ -11071,7 +11071,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 2 (1d6 - 1) slashing damage.
 
-### Giant Froggy
+### Giant Frog
 
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 1 Con 0 Int -4 Wis 0 Cha -4
@@ -11090,7 +11090,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 ***Swallow.*** The frog makes a bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, has total cover against attacks and other effects outside the frog, and takes 5 (2d4) acid damage at the start of each of the frog' \*\*s turns. The frog can have only one target swallowed at a time. If the frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 1 meter of movement, exiting prone.
 
-### Giant Frog
+### Giant Toad
 
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -4 Wis 0 Cha -4
@@ -11328,8 +11328,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 2 Con 0 Int -5 Wis 0 Cha -4
-- **Hit Points**: \resizedown&#123;&#123;{24, **Defense:** 14, **Initiative:** +2}
-- **Saving Throws**: Fortitude +3, Reflex +3, Will +3
+- **Hit Points**: \resizedown&#123;&#123;{13, **Defense:** 12, **Initiative:** +2}
 - **Movement**: 3 m, fly 15 m
 - **Challenge**: 1/2 (100 XP)
 
@@ -11353,6 +11352,12 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 **Actions*Bite.** Melee Weapon Attack*: +5 to hit, reach 1 m, one target.
 
 *Hit:* 5 (1d4 + 3) piercing damage.
+
+**Ecology.** Giant wasps are aggressive predators that build papery nests in forests and ruins. A nest usually holds a dominant queen and dozens of workers; they defend it ferociously against anything that comes near. Their venom is prized by alchemists and healers, who pay well for intact stingers.
+
+**Organization:** solitary, pair, or swarm (6-24). **Treasure:** none.
+
+**Description.** These large wasps have a striped abdomen and a sting capable of piercing leather. They hunt small animals and carry the prey back to the nest to feed the larvae. When food is scarce, they become bold enough to attack travelers who stray too close to their territory.
 
 ### Giant Wolf Spider
 
@@ -11725,7 +11730,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 ### Saber-Toothed Tiger
 
 - **Size/Type**: Large beast, unaligned
-- **Ability**: Str 4 Dex 2 Con 2 Int -3 Wis 1 Cha 0
+- **Ability**: Str 4 Dex 2 Con 2 Int -4 Wis 1 Cha -1
 - **Hit Points**: \resizedown&#123;&#123;{62, **Defense:** 17, **Initiative:** +2}
 - **Saving Throws**: Fortitude +4, Reflex +4, Will +3
 - **Movement**: 12 m
@@ -11951,8 +11956,6 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 ***Swarm.*** The swarm can occupy another creature' \*\*s space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can' \*\*t regain hit points or gain temporary hit points.
 
 **Actions*Bites.** Melee Weapon Attack*: +3 to hit, reach 0 m, one target in the swarm' \*\*s space.
-
-*Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
 ### Swarm of Ravens
 
@@ -12663,8 +12666,6 @@ To convert monsters from the famous Role-Playing Game:
 - **Damage per Round** about 5*CR
 
 Round up the CR in calculations.
-
----
 
 ## Monster Templates and Suggestions
 

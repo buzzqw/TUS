@@ -18,8 +18,6 @@ In the character sheet, the initial Profession and acquired skills should be mar
 
 **Table: List of Professions and related Skills**
 
-| {\textwidth}{>{\raggedright}l|c|c|c|c} |
-
 | **Profession** | **1pt** | **2pts** | **2pts** | **3pts** |
 | --- | --- | --- | --- | --- |
 | **Acolyte** | Occult | History/Geography | Arcana | Religion |
@@ -78,8 +76,6 @@ The player increases by 1 the Ability Score related to the Profession or backgro
 >> **Profession**: Don' \*\*t underestimate the choice of Profession! Not everything can be solved with axes or magic. Knowing how to untangle knots, follow tracks, and recognize herbs or diseases makes a character an expert and can define a profession. You should not define a character only by the Feats they have, but also by what they can do and how well they can do it. A low-level character who is an expert in survival will always be more useful than an expert fighter when it comes to crossing a desert.
 
 **Table: List of Skills and Related Ability Score for Use**
-
-	
 
 | **Strength** | **Dexterity** | **Intelligence** | **Wisdom** | **Charisma** |
 | --- | --- | --- | --- | --- |
@@ -196,6 +192,12 @@ Skills with a * suffer penalties due to the armor worn (page ).
 
 **Use Rope (DEX)**: With this skill, you are an expert in bindings and knots used to secure and restrain objects or people. 2 Actions.
 
+> There is only one way to train: the right way. (Carl Lewis)
+
+Wang Chi: Are you ready?
+
+Jack Burton: I was born ready! (Big Trouble in Little China, Film 1986)
+
 ## Active Skills
 
 **The character takes 1 point, at each level, to distribute among the Active Skills or attribute it to the Basic Skills**.
@@ -207,12 +209,6 @@ The **Active Skills** are: Magic Proficiency, Weapon Proficiency, Saving Throws 
 - **Saving Throws** represent a character' \*\*s physical and mental resistance.
 
 Attributing the Active Skills point to **Basic Skills** means distributing 4 additional points among at least 3 Basic Skills of your choice. Attributing the point to Saving Throws means increasing a Saving Throw by 1 point.
-
-> There is only one way to train: the right way. (Carl Lewis)
-
-Wang Chi: Are you ready?
-
-Jack Burton: I was born ready! (Big Trouble in Little China, Film 1986)
 
 ### Saving Throws
 
@@ -246,6 +242,12 @@ The higher the score in a weapon type, the more easily the character can use wea
 
 If the player has not assigned any points to **WP**, they can use without attack roll penalties only weapons grouped as Simple Weapons.
 
+>> **To specialize or not in a weapon**: The advantages of specializing in a Weapon List are concrete and tangible but they come with the limitation of not knowing how to use other weapons well.
+
+Consider the type of adventure, whether you will always have access to or can easily obtain your *preferred* weapons.
+
+Also consider whether the type of enemies you will face may have resistances or not to the type of damage you cause. Creating an excellent archer when you' \*\*re almost always facing skeletons is not a good idea.
+
 **Simple Weapons** are: Dagger, Light Mace, Spiked Mace, Staff, Crossbow (Light), Javelin
 
 Using a **Weapon without knowing the Weapon List it belongs to**, or that is not a **Simple Weapon**, imposes a -1d6 penalty to the Attack Roll.
@@ -259,12 +261,6 @@ With at least 3 points in Weapon Proficiency and 1 in Strength, you can use **He
 Using **Armor without adequate proficiency** prevents the use of the Dexterity value in Defense, and the bonus conferred by the armor to Defense is reduced by 1.
 
 Using a **Shield without adequate proficiency** worsens the Attack Roll by 1, and the shield confers a maximum Defense bonus of 1.
-
->> **To specialize or not in a weapon**: The advantages of specializing in a Weapon List are concrete and tangible but they come with the limitation of not knowing how to use other weapons well.
-
-Consider the type of adventure, whether you will always have access to or can easily obtain your *preferred* weapons.
-
-Also consider whether the type of enemies you will face may have resistances or not to the type of damage you cause. Creating an excellent archer when you' \*\*re almost always facing skeletons is not a good idea.
 
 ### Magic Proficiency
 
@@ -301,7 +297,5 @@ Each point attributed to Base Proficiencies or Weapon or Magic Proficiency allow
 **4th level**: +1 Weapon Proficiency, Feat: Cautious Spellcaster (+2 Reflex, +1 Fortitude, **Intelligence**)
 
 ***Total***: +2 WP, +2 MP, +4 Reflex Saving Throw, +6 Fortitude Saving Throw, +6 Will Saving Throw
-
-> Do you have any idea what a great power you hold in your hands? (Morla, Neverending Story)
 
 ---

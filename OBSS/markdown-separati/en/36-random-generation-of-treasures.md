@@ -420,21 +420,20 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 
 ### Manuals, Tomes and Scrolls
 
-| **3d6** | **Scroll Rarity** | **Spells on Scroll** |
-| 3-11 | Common | 1d4 |
-| 12-13 | UnCommon | 1d6 |
-| 14-16 | Rare | 1d8 |
-| 17 | Very Rare | 1d10 |
-| 18 | Legendary | 2d6 |
+| **4d6** | **Scroll Rarity** | **Spells on Scroll** |
+| 4-14 | Common | 1d4 |
+| 15-18 | UnCommon | 1d6 |
+| 19-22 | Rare | 1d8 |
+| 23 | Very Rare | 1d10 |
+| 24 | Legendary | 2d6 |
 
-| **3d6** | **Spell Level** |
-|---|---|
-| 3-9 | 1 |
-| 10-11 | 2 |
-| 12-15 | 3 |
-| 16 | 4 |
-| 17 | 5 |
-| 18 | 6 |
+| **4d6** | **Spell Level** |
+| 4-12 | 1 |
+| 13-16 | 2 |
+| 17-21 | 3 |
+| 22 | 4 |
+| 23 | 5 |
+| 24 | 6 |
 
 | **Manuals, Tomes and Scrolls** | **3d6** |
 | --- | --- |

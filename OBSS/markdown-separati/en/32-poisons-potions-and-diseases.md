@@ -381,5 +381,3 @@ Examples of Diseases:
 **Black Blood**: 10 minutes, Fortitude ST 28, 12 hours, 1 success, loss of half remaining Hit Points
 
 **T Plague**: 1 minute, Fortitude ST 30, 2 hours, 3 successes, perform 3 consecutive successes otherwise you are transformed into a zombie of equal CR. It is transmitted through contact.
-
----

@@ -244,8 +244,6 @@ Others still believe that each spirit incarnates 4 times before being judged by 
 
 The truth is not for us to know.
 
----
-
 ## The Secular Cycles
 
 > Then I saw an angel coming down from heaven, holding in his hand the key to the bottomless pit and a great chain.

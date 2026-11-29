@@ -289,5 +289,3 @@ A flying creature that is damaged in a single blow by half of its maximum Hit Po
 ### Hovering
 
 Hovering (**Hover**) is the ability that allows one to remain floating in the air, at the desired height, even if one does not move or is unconscious.
-
----

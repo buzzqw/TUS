@@ -147,7 +147,7 @@ this **gem** hanging from a gold chain is red and brilliant. The wearer recovers
 
 **Aura:** Strong abjuration; **Cost:** 32000 gp
 
-**Requirements:** Create Magic Items 3, Mental Shield; **Rarity:** Very Rare
+**Requirements:** Create Magic Items 3, Mind Blank; **Rarity:** Very Rare
 
 the bearer of this copper **amulet** becomes immune to possession and domination spells.
 
@@ -159,7 +159,7 @@ this engraved **gem** hanging from a chain appears to be of little value. If a c
 
 **Aura:** Moderate transmutation; **Cost:** 8000 gp
 
-**Requirements:** Create Magic Items 2, Bear' \*\*s Endurance; **Rarity:** Rare
+**Requirements:** Create Magic Items 2, Enhanced Ability; **Rarity:** Rare
 
 while wearing this **amulet**, your Constitution score becomes 19. This amulet has no effect on you if your Constitution is already 19 or higher.
 
@@ -183,7 +183,7 @@ while wearing this **amulet** you have a +2 to Fortitude Saving Throws.
 
 **Aura:** Strong abjuration; **Cost:** 20000 gp
 
-**Requirements:** Create Magic Items 3, Mental Shield; **Rarity:** Rare
+**Requirements:** Create Magic Items 3, Mind Blank; **Rarity:** Rare
 
 while wearing this **amulet** you are hidden from divination magic. You cannot be targeted by these magics or perceived through magical scrying sensors.
 
@@ -580,6 +580,22 @@ To be used as a vehicle, the apparatus requires a pilot. When the apparatus door
 
 These **shields** are very solid and often bear the emblem of a ram or bull. When the wearer of a battering shield makes an attack with the shield as part of a Charge, the shield' \*\*s Defense bonus applies to Attack Rolls and damage. This does not stack with any other enhancement that the shield possesses. This ability is not applicable to light shields.
 
+### Cursed Weapon
+
+**Aura:** Weak transmutation; **Cost:** variable
+
+**Rarity:** Uncommon
+
+This **weapon** appears to be a magic weapon with bonuses to Attack Rolls and damage. Once wielded in combat, however, its true nature is revealed: it imposes a penalty to hit and to damage. This curse persists until the weapon is removed by the Remove Curse spell. The weapon cannot be voluntarily left behind or discarded.
+
+### Cursed Armor
+
+**Aura:** Weak abjuration; **Cost:** variable
+
+**Rarity:** Uncommon
+
+This **armor** looks like magic armor that grants a bonus to Defense. Once worn, however, its true nature manifests: it imposes a penalty to Defense instead of a bonus. The armor attaches itself to the wearer' \*\*s body and cannot be removed without the Remove Curse spell. Wearing the cursed armor may also cause other negative effects at the Game Master' \*\*s discretion.
+
 ### Magic Weapons
 
 **Cost:** 1800 gp
@@ -661,7 +677,11 @@ this **wand** has 7 charges for the following properties. The wand regains 1 spe
 
 *hold monster* (5 charges) or *Hold Person* (2 charges).
 
-while wielding this **wand**, with two actions you can spend 1 charge to cast detect magic through it. This wand has 7 charges, and recovers 1d3 spent charges every morning at dawn.
+### Wand of Detect Magic
+
+**Rarity:** Uncommon; **Cost:** 1500 gp
+
+While holding this **wand**, with two Actions you can spend 1 charge to cast the Detect Magic spell through it. This wand has 7 charges and recovers 1d3 spent charges every morning at dawn.
 
 ### Wand of Secret Door Detection
 
@@ -3094,6 +3114,16 @@ this glass **jar**, 7.5 centimeters in diameter, contains 1d4 + 1 doses of a thi
 **Requirements:** Create Magic Items 2, Vampiric Touch
 
 When you attack a creature with this magic **weapon** and score a critical on the Attack Roll, the target, except for constructs and undead, takes additional critical damage and the wielder regains 1d6 Hit Points.
+
+### Dimensional Hole
+
+**Rarity:** Rare; **Cost:** 10000 gp
+
+This elegant black **fabric**, soft as silk, folds down to the size of a handkerchief. It unfolds into a circular layer 1 meter in diameter. You can use 1 round to unfold a dimensional hole and place it over or against a solid surface, on which it creates a 3-meter-deep opening. Any creature small enough can use the Dimensional Hole to pass through the wall or surface it is applied to, provided that surface is less than 3 meters thick.
+
+You can use 1 round to close a dimensional hole by taking hold of the fabric' \*\*s edges and folding it again. Folding the fabric closes the hole, and any creature or object inside is expelled with a 50\% chance of emerging from either side.
+
+Placing a dimensional hole inside the extradimensional space created by a bag of holding, portable hole, handy haversack, or similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates at the point where one item was placed inside the other. Any creature within 3 meters of the gate is sucked through and deposited in a random location on the Astral Plane. The gate then closes. It is one-way and cannot be reopened.
 
 ### Portable Hole
 

@@ -1,6 +1,6 @@
 # Familiar
 
-> Mr. Wing' \*\*s grandson: There are three rules that you must follow. First of all, keep him out of the light. He hates bright light, especially sunlight. It' \*\*ll kill him. Second, don' \*\*t give him any water, not even to drink. But the most important rule, the rule you can never forget—no matter how much he cries, no matter how much he begs—never feed him after midnight. (Gremlins, Film, 1984)
+> Mr. Wing' \*\*s grandson: There are three rules that you must follow. First of all, keep him out of the light. He hates bright light, especially sunlight. It' \*\*ll kill him. Second, don' \*\*t give him any water, not even to drink. But the most important rule, the rule you can never forget, no matter how much he cries, no matter how much he begs, never feed him after midnight. (Gremlins, Film, 1984)
 
 Familiars are animals chosen by the character, through the Familiar Feat, to help them in adventures and for companionship. A familiar has a special bond with its master.
 

@@ -177,7 +177,7 @@ If you want to take these values, ask the Game Master, who will tell you whether
 
 ### Helping Another in Checks
 
-You can help a friend in a check by giving them support and suggestions. The helper must make the **same check** with a +1d6 bonus, if they succeed they get no effects but grant a +1 to the companion' \*\*s check. If they execute a Critical Success then the bonus is +2. The helper performs the check as a Reaction in the round in which the actual check is performed.
+You can help a friend in a check by giving them support and suggestions. The helper must make the **same check** with a +1d6 bonus, if they succeed they get no effects but grant a +1 to the companion' \*\*s check. If they execute a Critical Success then the bonus is +2. The helper performs the check as a Reaction in the round in which the actual check is performed. Making this *check* costs the helper their Reaction.
 
 Multiple characters can help the same character; bonuses of this type are cumulative up to a bonus equal to one-fourth of the difficulty to beat (e.g. +6 in the case of difficulty 25).
 

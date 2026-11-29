@@ -8,12 +8,6 @@
 
 ---
 
-Dedicated to the only woman I have ever loved, the one who accompanies me in my dreams every day.
-
-Never give up on your desires, persevere until you make them real.
-
----
-
 > "May you make all your Saving Throws!" Frank Mentzer, Spring 1985. Master Player' \*\*s Book
 
 ---

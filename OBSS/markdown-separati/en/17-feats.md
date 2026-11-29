@@ -185,13 +185,17 @@ The **fourth time** you take this Feat, single Trait 12 requirement, Magic Check
 
 Constant training in spirit and body allows you to harden your skin and make it more difficult to wound. To benefit from these bonuses, you must not wear armor or shields or items that improve Defense. The listed capabilities do not stack with the Silver Crane Feat.
 
-The **first time** you take this Feat, your Defense is 10 + Constitution + 1/3 of points in Empty Fist + any other modifiers.
+The **first time** you take this Feat, your Defense is 10 + Constitution + 1/3 of your points in Empty Fist (rounded down) + any other modifiers. The +1 natural Defense from Empty Fist 5 adds to this formula.
 
 The **second time** you take this Feat, requirement Empty Fist 5, you acquire damage reduction (DR) of 1/-
 
 The **third time** you take this Feat, Requirement: Empty Fist 7, you automatically reduce Bleeding by 1 at the end of the round.
 
 The **fourth time** you take this Feat, requirement Empty Fist 8, you acquire damage reduction (DR) of 3/-
+
+The **fifth time** you take this Feat, requirement Empty Fist 13, you acquire damage reduction (DR) of 5/-.
+
+The DR of Armor of the Enchanted Mountain does not stack with that of Tough Hide: the higher one applies.
 
 The **fifth time** you take this Feat, requirement Empty Fist 13, you acquire damage reduction (DR) of 5/-
 
@@ -466,9 +470,9 @@ Make the Attack Roll with a penalty of -1d6; if you hit, you cause 2 critical da
 | **Sav. Throws**: | +2 Reflex, +1 Will |
 | **Ability Score**: | Intelligence or Dexterity |
 
-Debilitating Strike is an advanced form of sneak attack. Each Debilitating Strike lowers Strength or Dexterity (player' \*\*s choice) by how many times you have taken Sneak Attack.
+Debilitating Strike is an advanced form of sneak attack. When the strike lands, you deal normal attack damage without the extra critical damage of Sneak Attack, and you reduce the target' \*\*s Strength or Dexterity (player' \*\*s choice) by 1 for every two times you have taken Sneak Attack (rounding down).
 
-The opponent is allowed a Fortitude Saving Throw with DC equal to the Attack Roll. You cause the additional damage of the Sneak Attack or the loss of ability points.
+The opponent makes a Fortitude Saving Throw with DC equal to the Attack Roll: on a success they suffer only normal damage; on a failure they also suffer the ability reduction. The reduced ability score recovers 1 point per minute.
 
 ## Decipher Magical Writings
 
@@ -593,7 +597,7 @@ The **second time** you take the Feat, requirement Magic Proficiency 1, activati
 
 Your connection with the Patron is strong and energetic. You increase your Magic Points by 3 points.
 
-This Feat can be taken multiple times, and the total must be equal to or less than the sum of Traits common with the Patron/3.
+The first time you take this Feat, you need 2 common Traits. You can take it again when common Traits/3 is at least 2 (Traits 6), then at least 3 (Traits 9), 4 (Traits 12), 5 (Traits 15), 6 (Traits 18).
 
 This Feat does not stack with the Magic Battery Feat.
 
@@ -634,7 +638,7 @@ Your rage is such that it temporarily defeats death.
 
 The **first time** you take this Feat, when you drop below 0 Hit Points, you do not fall unconscious and begin to lose 1 hit point per round.
 
-A creature with Ferocity falls unconscious when it has a negative Hit Point score equal to twice its Constitution points and dies when its Hit Points drop to a negative score equal to three times its Constitution score+5 (CON*3+5)
+A creature with Ferocity falls unconscious when it has a negative Hit Point score equal to twice its Constitution score and dies when its Hit Points drop to **-(10 + 3 x CON)**. The death threshold of Ferocity stacks with the Hard to Kill Feat: the extra 3 Hit Points of tolerance raise the threshold to **-(13 + 3 x CON)**.
 
 The **second time** you take this Feat, requirement Weapon Proficiency 4, you can make your Strength increase by 2 and gain 6 temporary Hit Points for 1 minute. At the end of the encounter, your fatigue level increases by 1 for 10 minutes.
 
@@ -664,7 +668,7 @@ The first Attack Roll of the day has a bonus of +1d6 and causes a critical hit i
 
 Choose a Magic List; the DC of your spells' \*\* Saving Throws in that list increases by 1.
 
-This Feat can be taken multiple times on the same Magic List or on other lists, and the total must be equal to or less than MP/4.
+The first time you take this Feat, your Magic Proficiency must be 2. After that, you can take it once every 4 points of Magic Proficiency (MP 4, 8, 12, 16, 20).
 
 ## Focused Weapon
 
@@ -963,7 +967,7 @@ You can throw a second dagger as an Immediate Action following an Attack action 
 | **Sav. Throws**: | +2 Will, +1 Fortitude |
 | **Ability Score**: | Charisma or Wisdom |
 
-If your Traits are in common with a positive Patron, you can channel healing energy (healing/damaging effect on undead); if they are in common with a neutral or evil Patron, you can channel negative energy (damaging/healing effect on undead).
+If your Traits are in common with a positive Patron, you can channel positive energy (healing/damaging effect on undead); if they are in common with a negative Patron, you can channel negative energy (damaging/healing effect on undead). If your common Traits are with a neutral Patron, you must choose permanently, when you formally adhere, whether to channel positive or negative energy.
 
 This can be used a number of times per day equal to (sum of Traits in common with the Patron)/2.
 
@@ -1041,7 +1045,7 @@ The Magic Adept Feat allows you to cast higher-level spells, make it harder to r
 
 Each time you take this Feat, you *learn* one additional spell from the Book of Magic.
 
-This Feat can be taken multiple times as long as it is less than MP/2.
+The first time you take this Feat, your Magic Proficiency must be 1. You can take it again when MP/2 is at least 2 (MP 4), then at least 3 (MP 6), 4 (MP 8), and so on.
 
 ## Magic Battery
 
@@ -1225,7 +1229,7 @@ The **second time** you take this Feat, Dexterity 3 and Weapon Proficiency 7, th
 
 The **first time** you take this Feat, choose a Magic List and two Cantrips from this list. You can cast these two Cantrips without a Magic Check even if you are being Distracted or with armor limitations.
 
-Subsequent times you take this Feat, you can identify a Patron who has the Magic List you previously identified in their Privileged Lists.
+Feats 2, 3 and 4 can be taken multiple times. Spells of first level and higher are cast by paying Magic Points; otherwise they can be cast only once per day for each time you have taken Feat 4.
 
 The **second time** you take this Feat, identify two more Cantrips, or, if you are a Follower or Devotee, choose a first-level spell from the Patron' \*\*s Privileged List. Requirement: a common Trait with a score of 3.
 
@@ -1350,14 +1354,14 @@ You have an extraordinary ability to learn languages. For each point assigned to
 ## Power of the Patron
 
 
-| **Requirement**: | Sum of Common Traits with the Patron 1, being Devoted |
+| **Requirement**: | Sum of Common Traits with the Patron 1 |
 | --- | --- |
 | **Sav. Throws**: | +1 Fortitude, +2 Will |
 | **Ability Score**: | Ability modifier for spells or choice |
 
 Your faith in the Patron knows no limits or lapses of trust.
 
-Once a day for a single check, as a Reaction before making the check, use as a unique positive modifier the sum of Common Traits with the Patron. You can use this Feat on Saving Throws, Attack Rolls, and skill checks.
+Once a day you may use this Feat on three separate checks: one Saving Throw, one Attack Roll, and one Skill Check. As a Reaction before making each check, use the sum of Common Traits with the Patron as a single positive modifier.
 
 If all three checks succeed, it is likely that there will be a Manifestation of the Patron.
 
@@ -1426,7 +1430,7 @@ Each bonus attack beyond the first suffers a cumulative penalty: -2 to hit and -
 
 Your mind has no boundaries. You can learn two spells present in your Magic Tome, always respecting the limits of the maximum level of castable spells.
 
-This Feat can be taken multiple times and the total must be equal to or less than MP/4.
+The first time you take this Feat, your Magic Proficiency must be 3. You can take it again when MP/4 is at least 2 (MP 8), then at least 3 (MP 12), 4 (MP 16), 5 (MP 20).
 
 ## Psychic Energy
 
@@ -1672,13 +1676,17 @@ While performing a Movement Action, you can reduce the loading time of your cros
 
 To benefit from these bonuses, you must not wear armor or shields or magical items that improve Defense. The listed abilities cannot be combined with the Armor of the Enchanted Mountain Feat.
 
-The **first time** you take this Feat, your natural Defense increases by 1 + 1/3 of your Empty Fist points + Dexterity + any modifiers.
+The **first time** you take this Feat, your natural Defense increases by 1 + 1/3 of your Empty Fist points (rounded down) + any modifiers. The +1 natural Defense from Empty Fist 5 adds to this bonus.
 
 The **second time** you take this Feat, requirement Empty Fist List 4, your Initiative increases by 2 (only with unarmed attacks).
 
 The **third time** you take this Feat, requirement Empty Fist List 9 and Dexterity 2, you have a bonus to Will saving throws of 2 (cumulative).
 
-The **fourth time** you take this Feat, requirement Empty Fist List 11, your natural Defense and Initiative increase by 2 (cumulative).
+The **fourth time** you take this Feat, requirement Empty Fist List 11, your natural Defense and Initiative increase by 2 (the Initiative only with unarmed attacks).
+
+The **fifth time** you take this Feat, requirement Empty Fist List 13 and Dexterity 3, you have a +2 bonus to Reflex Saving Throws.
+
+These bonuses are active even when you are not fighting and are cumulative with the other bonuses listed.
 
 The **fifth time** you take this Feat, requirement Empty Fist List 13 and Dexterity 3, you have a bonus to Reflex saving throws of 2 (cumulative).
 
@@ -2137,69 +2145,118 @@ Power without wisdom is the most dangerous of combinations. (Elric di Melnibonè
 
 
 	
-
 	## Tree of Feats
 
 | **{Weapon Proficiency**} |
 | --- |
-| **WP 1:** Focused Weapon, Mighty Blows, Quick Draw, Ferocity, Dancing Scourge (Spinning Balls list), Fury, Improvise, My Skin, My Death Your Death (Strength 1), My Head is Harder, Truly Evil Person, The Bigger They Are The Harder They Fall, First Blood, Press On, This is my Weapon!, This is my Dagger, Retaliation (Follower), Second Skin, Precise Shot (Dexterity 3), Hit and Run (Dexterity 1), Archer on sauromount, Armed (Strength 3), Bloodhound (Intelligence 1, Wisdom 1), Tactician (Intelligence 1) |
-| **WP 2:** Reach, Weapon Artist, Two Weapon Fighting (Dexterity 2, Strength 1), Daredevil (Dexterity 1), Ready Defense, Infuriate (Charisma or Strength 2), Arrow Called Arrow Delivered, Iaijutsu, Opportunist, Perfectionist, Rapid Shot (Dexterity 3, Precise Shot), One Arm One Weapon |
-| **WP 3:** Sneak Attack, Quick, Clinical Eye, Hawk Eye, Parry, Shoot and Scoot (Crossbow list 3), Stay Down! |
-| **WP 4:** Double Portion (Two Weapon Fighting), I said FALL!, Blockhead (Crossbow list 4), One with the Bow, Ferocity (2), Perfectionist (2), Uncanny Dodge (2) |
-| **WP 5:** Deadly Strike, Forged in Fury, This is my Weapon! (2), Trap Dodging (2), Weapon Artist (2), One Arm One Weapon (2) |
-| **WP 6:** Coordinated Damage (Wisdom 2), Quick (2), Press On (2), Armed (2), Sneak Attack (2), My Skin (2), Iaijutsu (2), Parry (2), Tough Hide (2), Second Skin (2), Tactician (2, Intelligence 2) |
-| **WP 7:** Ferocity (3), One with the Bow (2, Dexterity 3) |
-| **WP 8:** Coordinated Damage (2, Intelligence 2), Uncanny Dodge (3, Dexterity 4) |
-| **WP 9:** Parry (3), Weapon Artist (3), One Arm One Weapon (3) |
-| **WP 10:** Sneak Attack (3), Bloodhound (2, Wisdom 2) |
-| **WP 11:** Ferocity (4), Second Skin (3) |
-| **WP 12:** Whirlwind Attack (Entertain 3), Debilitating Strike (Sneak Attack 3), Two Weapon Fighting (2, Dexterity 3), Sneak Attack (4), Iaijutsu (3), Tough Hide (3, Constitution 3) |
-| **WP 13:** Weapon Artist (4), One Arm One Weapon (4) |
-| **WP 15:** Whirlwind Attack (2, Entertain 5) |
-| **WP 16:** Bloodhound (3, Wisdom 3), Tough Hide (4) |
-| **WP 18:** Paralyzing Strike (Debilitating Strike, Sneak Attack 4), Two Weapon Fighting (3) |
-| **{Magic Proficiency**} |
-| **MP 1:** Magic Adept (repeatable MP/2), Pet/Familiar, Scribe, Decipher Magical Writings, Brew Potions, Combat Caster, Eyes of Magic, Magical Roots, Scholar (creation only), Extended Battery (Magic Adept), One Hit One Kill (Magic Adept), One with Magic (Magic Adept), Faithful (Devotee, Traits 2+, repeatable Traits/3), Laying on Hands (Devotee/Follower, Traits 3+), The Patron is with me (Devotee, Traits 2+), The Patron is my Weapon (Followers, Traits 1+), Turn Undead (Devotee/Follower, Traits 2+), Power of the Patron (Devotee, Traits 1+), Only Child (Constitution 0), Channel Energy (Laying on Hands, Traits 4+) |
-| **MP 2:** Focused (repeatable MP/4), One Belief, Animalia (1) - Beasts (Follower/Devotee Efrem/Shayalia), Pure Blood (Animalia, Devotee Efrem/Shayalia) |
-| **MP 3:** Magic Battery (repeatable MP/3), Elementalist, Prodigious (repeatable MP/4), Specialist (repeatable), Only Child (2, Common Trait 3) |
-| **MP 4:** Animalia (2) - Plants and Oozes, Laying on Hands (2, Traits 4), Infuse Magical Energy (2) |
-| **MP 5:** Powerful Magics (repeatable MP/4), The Patron is my Weapon (2, Traits 5, WP 1), Only Child (3, Common Trait 5) |
-| **MP 6:** Create Magic Items - level 3, Loaded Dice, Black Siphon (Follower/Devotee Tazher, Traits 6), Elementalist (2), The Patron is with me (2, Traits 6), Laying on Hands (3, Traits 6), One Belief (2), Combat Caster (2), Daughter of Shayalia (2, Common Traits 6), Elemental Form (Follower/Devotee, 3 spells 2 Elemental Lists) |
-| **MP 7:** Infuse Superior Magical Energy (2) |
-| **MP 8:** Cautious Caster, Infuse Magical Energy (3), Laying on Hands (4, Traits 8), Pure Blood (2), Armor of the Devoted (3, Single Trait 8) |
-| **MP 9:** Only Child (4, Common Trait 9) |
-| **MP 10:** Animalia (3) - Elementals, Laying on Hands (5, Traits 10), The Patron is my Weapon (3, Traits 10, WP 4), The Patron is my Weapon (4, Traits 10, WP 5) |
-| **MP 11:** Elemental Form (2), One Belief (3) |
-| **MP 12:** Create Magic Items (2) - level 5, Loaded Dice (2), The Patron is with me (3, Traits 12), Laying on Hands (6, Traits 12), Combat Caster (3), Pure Blood (3), Daughter of Shayalia (3, Common Traits 12), Armor of the Devoted (4, Single Trait 12) |
-| **MP 13:** The Patron is my Weapon (5, Traits 13, WP 6) |
-| **MP 14:** Elemental Form (3), One Belief (4) |
-| **MP 16:** Create Magic Items (3) - level 8, Animalia (4) - Monstrosities, The Patron is my Weapon (6, Traits 16) |
-| **MP 17:** One Belief (5) |
-| **MP 18:** Create Magic Items (4) - level 9 |
-| **MP 20:** One Belief (6) |
-| **{Mixed Feat (WP/MP)**} |
-| **WP 1, MP 1:** The Shield is my Friend, Psychic Energy, Armor of the Enchanted Mountain (Empty Fist list 1, Constitution 2, Wisdom 1) |
-| **WP 1, MP 2:** Infuse Magical Energy |
-| **WP 2, MP 2:** Warrior of Magic |
-| **WP 3, MP 3:** Warrior of Magic (2) |
-| **WP 4, MP 4:** Psychic Energy (2) |
-| **WP 4, MP 6:** Infuse Superior Magical Energy |
-| **WP 6, MP 9:** Warrior of Magic (3) |
-| **WP 9, MP 12:** Warrior of Magic (4) |
 
-**Derived chains (require previous abilities):**
+**WP 1:** Focused Weapon, Mighty Blows, Quick Draw, Ferocity, Dancing Scourge (Spinning Balls list), Fury, Improvise, My Skin, My Death Your Death (Strength 1), My Head is Harder, Truly Evil Person, The Bigger They Are The Harder They Fall, First Blood, Press On, This is my Weapon!, This is my Dagger, Retaliation (Follower), Second Skin, Precise Shot (Dexterity 3), Hit and Run (Dexterity 1), Archer on sauromount, Armed (Strength 3), Bloodhound (Intelligence 1, Wisdom 1), Tactician (Intelligence 1)
+
+**WP 2:** Reach, Weapon Artist, Two Weapon Fighting (Dexterity 2, Strength 1), Daredevil (Dexterity 1), Ready Defense, Infuriate (Charisma or Strength 2), Arrow Called Arrow Delivered, Iaijutsu, Opportunist, Perfectionist, Rapid Shot (Dexterity 3, Precise Shot), One Arm One Weapon
+
+	**WP 3:** Sneak Attack, Quick, Clinical Eye, Hawk Eye, Parry, Shoot and Scoot (Crossbow list 3), Stay Down!
+
+**WP 4:** Double Portion (Two Weapon Fighting), I said FALL!, Blockhead (Crossbow list 4), One with the Bow, Ferocity (2), Perfectionist (2), Uncanny Dodge (2)
+
+	**WP 5:** Deadly Strike, Forged in Fury, This is my Weapon! (2), Trap Dodging (2), Weapon Artist (2), One Arm One Weapon (2)
+
+	**WP 6:** Coordinated Damage (Wisdom 2), Quick (2), Press On (2), Armed (2), Sneak Attack (2), My Skin (2), Iaijutsu (2), Parry (2), Tough Hide (2), Second Skin (2), Tactician (2, Intelligence 2)
+
+	**WP 7:** Ferocity (3), One with the Bow (2, Dexterity 3)
+
+	**WP 8:** Coordinated Damage (2, Intelligence 2), Uncanny Dodge (3, Dexterity 4)
+
+	**WP 9:** Parry (3), Weapon Artist (3), One Arm One Weapon (3)
+
+	**WP 10:** Sneak Attack (3), Bloodhound (2, Wisdom 2)
+
+	**WP 11:** Ferocity (4), Second Skin (3)
+
+**WP 12:** Whirlwind Attack (Entertain 3), Debilitating Strike (Sneak Attack 3), Two Weapon Fighting (2, Dexterity 3), Sneak Attack (4), Iaijutsu (3), Tough Hide (3, Constitution 3)
+
+	**WP 13:** Weapon Artist (4), One Arm One Weapon (4)
+
+	**WP 15:** Whirlwind Attack (2, Entertain 5)
+
+	**WP 16:** Bloodhound (3, Wisdom 3), Tough Hide (4)
+
+| **WP 18:** Paralyzing Strike (Debilitating Strike, Sneak Attack 4), Two Weapon Fighting (3) |
+| --- |
+
+**{Magic Proficiency**}
+
+	**MP 1:** Magic Adept (repeatable MP/2), Pet/Familiar, Scribe, Decipher Magical Writings, Brew Potions, Combat Caster, Eyes of Magic, Magical Roots, Scholar (creation only), Extended Battery (Magic Adept), One Hit One Kill (Magic Adept), One with Magic (Magic Adept), Faithful (Devotee, Traits 2+, repeatable Traits/3), Laying on Hands (Devotee/Follower, Traits 3+), The Patron is with me (Devotee, Traits 2+), The Patron is my Weapon (Followers, Traits 1+), Turn Undead (Devotee/Follower, Traits 2+), Power of the Patron (Devotee, Traits 1+), Only Child (Constitution 0), Channel Energy (Laying on Hands, Traits 4+)
+
+	**MP 2:** Focused (repeatable MP/4), One Belief, Animalia (1) - Beasts (Follower/Devotee Efrem/Shayalia), Pure Blood (Animalia, Devotee Efrem/Shayalia)
+
+	**MP 3:** Magic Battery (repeatable MP/3), Elementalist, Prodigious (repeatable MP/4), Specialist (repeatable), Only Child (2, Common Trait 3)
+
+	**MP 4:** Animalia (2) - Plants and Oozes, Laying on Hands (2, Traits 4), Infuse Magical Energy (2)
+
+	**MP 5:** Powerful Magics (repeatable MP/4), The Patron is my Weapon (2, Traits 5, WP 1), Only Child (3, Common Trait 5)
+
+	**MP 6:** Create Magic Items - level 3, Loaded Dice, Black Siphon (Follower/Devotee Tazher, Traits 6), Elementalist (2), The Patron is with me (2, Traits 6), Laying on Hands (3, Traits 6), One Belief (2), Combat Caster (2), Daughter of Shayalia (2, Common Traits 6), Elemental Form (Follower/Devotee, 3 spells 2 Elemental Lists)
+
+	**MP 7:** Infuse Superior Magical Energy (2)
+
+	**MP 8:** Cautious Caster, Infuse Magical Energy (3), Laying on Hands (4, Traits 8), Pure Blood (2), Armor of the Devoted (3, Single Trait 8)
+
+	**MP 9:** Only Child (4, Common Trait 9)
+
+	**MP 10:** Animalia (3) - Elementals, Laying on Hands (5, Traits 10), The Patron is my Weapon (3, Traits 10, WP 4), The Patron is my Weapon (4, Traits 10, WP 5)
+
+	**MP 11:** Elemental Form (2), One Belief (3)
+
+	**MP 12:** Create Magic Items (2) - level 5, Loaded Dice (2), The Patron is with me (3, Traits 12), Laying on Hands (6, Traits 12), Combat Caster (3), Pure Blood (3), Daughter of Shayalia (3, Common Traits 12), Armor of the Devoted (4, Single Trait 12)
+
+	**MP 13:** The Patron is my Weapon (5, Traits 13, WP 6)
+
+	**MP 14:** Elemental Form (3), One Belief (4)
+
+	**MP 16:** Create Magic Items (3) - level 8, Animalia (4) - Monstrosities, The Patron is my Weapon (6, Traits 16)
+
+	**MP 17:** One Belief (5)
+
+	**MP 18:** Create Magic Items (4) - level 9
+
+| **MP 20:** One Belief (6) |
+| --- |
+
+**{Mixed Feat (WP/MP)**}
+
+	**WP 1, MP 1:** The Shield is my Friend, Psychic Energy, Armor of the Enchanted Mountain (Empty Fist list 1, Constitution 2, Wisdom 1)
+
+	**WP 1, MP 2:** Infuse Magical Energy
+
+	**WP 2, MP 2:** Warrior of Magic
+
+	**WP 3, MP 3:** Warrior of Magic (2)
+
+	**WP 4, MP 4:** Psychic Energy (2)
+
+	**WP 4, MP 6:** Infuse Superior Magical Energy
+
+	**WP 6, MP 9:** Warrior of Magic (3)
+
+	**WP 8, MP 10:** Warrior of Magic (4)
+
+	**Derived chains (require previous abilities):**
 - Psychic Strike (from Psychic Energy, Dexterity 1): levels with WP 2→3→7 (Wisdom 4)
 - Psychic Ray (from Psychic Strike, Wisdom 3): levels with WP 5→9
 	
 
-| **{With Patron**} |
-| --- |
-| **Armor of the Devoted:** Single Trait 4 (level 1), Single Trait 6 (level 2), Single Trait 8 (level 3), Single Trait 12 (level 4), being Devotee or Follower |
-| **Daughter of Shayalia:** Devotee/Follower Shayalia (level 1), Common Traits 6 (level 2), Common Traits 12 (level 3), Animalia taken 4 times (level 4) |
-| **Son of Tazher:** Devotee/Follower Tazher, Traits 10 |
-| **{Specific Weapon List**} |
+**{With Patron**}
 
-**Empty Fist List:**
+	**Armor of the Devoted:** Single Trait 4 (level 1), Single Trait 6 (level 2), Single Trait 8 (level 3), Single Trait 12 (level 4), being Devotee or Follower
+
+	**Daughter of Shayalia:** Devotee/Follower Shayalia (level 1), Common Traits 6 (level 2), Common Traits 12 (level 3), Animalia taken 4 times (level 4)
+
+| **Son of Tazher:** Devotee/Follower Tazher, Traits 10 |
+| --- |
+
+**{Specific Weapon List**}
+
+	**Empty Fist List:**
 - Armor of the Enchanted Mountain (EF 1, WP 1, Constitution 2, Wisdom 1): 5 progressive levels (EF 5, 7, 8, 13)
 - Silver Crane (EF 2, Dexterity 1): 5 progressive levels (EF 4, 9+Dex2, 11, 13+Dex3)
 - Phoenix Wings (EF 3, Silver Crane 1): 3 progressive levels (EF 6+SC3+IF1, EF 12+SC4+IF2)
@@ -2224,41 +2281,243 @@ Power without wisdom is the most dangerous of combinations. (Elric di Melnibonè
 
 | **{Feat without WP/CM requisite**} |
 | --- |
-| **Physical Characteristics** |
-| **Constitution -1:** Robust (2 levels) |
-| **Constitution 0:** Feign Death, Accelerated Healing (3 levels), Recovery, Stone Resilience (4 levels) |
-| **Constitution 1:** Colossus (4 levels), Immunity to Poisons (3 levels), Rhino (3 levels) |
-| **Constitution 2:** Tough Hide (4 levels, then requires WP) |
-| **Dexterity 1:** Lightning Reflexes (4 levels), Improved Initiative (2 times), Fast Step (repeatable) |
-| **Dexterity 2:** Juggler |
-| **Dexterity 3:** Trap Dodging (2 levels, then requires WP 5) |
+
+**Physical CharacteristicsConstitution -1:** Robust (2 levels)
+	**Constitution 0:** Feign Death, Accelerated Healing (3 levels), Recovery, Stone Resilience (4 levels)
+	**Constitution 1:** Colossus (4 levels), Immunity to Poisons (3 levels), Rhino (3 levels)
+	**Constitution 2:** Tough Hide (4 levels, then requires WP)
+	**Dexterity 1:** Lightning Reflexes (4 levels), Improved Initiative (2 times), Fast Step (repeatable)
+	**Dexterity 2:** Juggler
+	**Dexterity 3:** Trap Dodging (2 levels, then requires WP 5)
+
 | **Strength 0:** Spring (2 levels) |
-| **Mental Characteristics** |
-| **Wisdom 0:** Perceptive (max 3 times), Iron Will (4 levels) |
-| **Wisdom 1:** Healer (2 levels), Mental Wall (repeatable), Sure Step (2 levels + Trackless) |
+| --- |
+
+**Mental CharacteristicsWisdom 0:** Perceptive (max 3 times), Iron Will (4 levels)
+	**Wisdom 1:** Healer (2 levels), Mental Wall (repeatable), Sure Step (2 levels + Trackless)
+
 | **Intelligence -1:** Polyglot (creation only) |
-| **Specific Skills** |
-| **Characteristic -1:** Expert (4 levels) |
-| **Awareness 2:** Blind Fighting (3 levels: Awareness 2, 3, 5) |
-| **Knowledge 1:** Instinctive Knowledge |
-| **Ride 1:** Defend Mount |
-| **Charisma 2:** Inspire Courage (Entertain 1), Instill Fear |
-| **Entertain 4:** Inspire Courage (2), Instill Fear (2) |
-| **Entertain 6:** Versatile Litany (2 levels) |
-| **Entertain 12:** Inspire Courage (3), Instill Fear (3) |
-| **Stealth 1:** Silent Step (2 levels: Stealth 1, then Dexterity 3+Stealth 8) |
+| --- |
+
+**Specific SkillsCharacteristic -1:** Expert (4 levels)
+	**Awareness 2:** Blind Fighting (3 levels: Awareness 2, 3, 5)
+	**Knowledge 1:** Instinctive Knowledge
+	**Ride 1:** Defend Mount
+	**Charisma 2:** Inspire Courage (Entertain 1), Instill Fear
+	**Entertain 4:** Inspire Courage (2), Instill Fear (2)
+	**Entertain 6:** Versatile Litany (2 levels)
+	**Entertain 12:** Inspire Courage (3), Instill Fear (3)
+	**Stealth 1:** Silent Step (2 levels: Stealth 1, then Dexterity 3+Stealth 8)
+
 | **Ledyal Traits 8:** Healer (2) |
-| **No Prerequisites** |
+| --- |
+
+**No Prerequisites**
+
 | Hard to Kill, Lucky, One Body One Mind One Spirit (max 2 times) |
-| **Special Prerequisites** |
-| **Lucky + 6 Trait points:** Unlucky |
-| **Sure Step:** Trackless (for each environment) |
+
+**Special PrerequisitesLucky + 6 Trait points:** Unlucky
+	**Sure Step:** Trackless (for each environment)
 
 ---
 
 ## Feat Grouping by Style
 
 To facilitate the transition for those coming from other role-playing games with classes, the Feats are divided here for the most canonical classes. These are clearly just guidelines; in OBSS, the character can be built as preferred and as the story they live instructs them.
+
+### Fighter
+
+| Armed *(Str 3, WP 1/6)* |
+| Blind Fighting *(Awareness 2)* |
+| Colossus *(Con 1)* |
+| Opportunist *(WP 2)* |
+| Dancing Scourge *(WP 1, Spinning Balls weapon list)* |
+| Daredevil *(WP 2, Dex 1)* |
+| Deadly Strike *(WP 5)* |
+| Ferocity *(WP 1/4/7/11)* |
+| First Blood *(WP 1)* |
+| Press On *(WP 1/6)* |
+| Forged in Fury *(WP 5)* |
+| Fury *(WP 1)* |
+| Hard to Kill *(No specific requirement)* |
+| I said FALL! *(WP 4)* |
+| Iaijutsu *(WP 2/6/12)* |
+| Improved Initiative *(Int or Dex 1)* |
+| Instinctive Knowledge *(Knowledge 1)* |
+| Iron Will *(Wis 0)* |
+| Lightning Reflexes *(Dex 1)* |
+| Reach *(WP 2)* |
+| My Death Your Death *(WP 1, Str 1)* |
+| My Head is Harder *(WP 1)* |
+| My Skin *(WP 1/6)* |
+| One Arm, One Weapon *(WP 2/5/9/13)* |
+| Parry *(WP 3/6/9 or EF 2/4/6)* |
+| Mighty Blows *(WP 1)* |
+| Quick *(WP 3/6)* |
+| Recovery *(Con 0)* |
+| Rhino *(Con 1)* |
+| Robust *(Con -1)* |
+| Second Skin *(WP 1/6/11)* |
+| Stay Down! *(WP 3)* |
+| Stone Resilience *(Con 0)* |
+| The Bigger They Are, The Harder They Fall *(WP 1)* |
+| This is my Weapon! *(WP 1/5)* |
+| Tough Hide *(Con 2, then WP 6/12/16)* |
+| Truly Evil Person *(WP 1)* |
+| Two Weapon Fighting *(Dex 2, Str 1, WP 2/12/18)* |
+| Focused Weapon *(WP 1)* |
+| Weapon Artist *(WP 2/5/9/13)* |
+| Whirlwind Attack *(WP 12, Entertain 3 / WP 15, Entertain 5)* |
+
+### Rogue
+
+| Sneak Attack *(WP 3/6/10/12)* |
+| Debilitating Strike *(Sneak Attack 3, WP 12)* |
+| Paralyzing Strike *(Debilitating Strike, WP 18)* |
+| Quick Draw *(WP 1)* |
+| Opportunist *(WP 2)* |
+| Infuriate *(WP 2, Cha or Str 2)* |
+| Arrow Called, Arrow Delivered *(WP 2)* |
+| Juggler *(Dex 2)* |
+| Improvise *(WP 1)* |
+| Quick *(WP 3/6)* |
+| Clinical Eye *(WP 3)* |
+| Opportunist *(WP 2)* |
+| Silent Step *(Stealth 1)* |
+| Perceptive *(Wis 0)* |
+| This is my Dagger *(WP 1)* |
+| Trap Dodging *(Dex 2, then WP 5)* |
+| Uncanny Dodge *(Dex 3, then WP 4/8)* |
+| Hit and Run *(Dex 1, WP 1)* |
+
+### Paladin
+
+| Armor of the Devoted *(Devotee or Follower, Single Trait 4+)* |
+| The Patron is my Weapon *(Follower, Traits 1+)* |
+| Laying on Hands *(Devotee/Follower, Traits 3+, MP 1)* |
+| Channel Energy *(Laying on Hands, Traits 4+, MP 1)* |
+| The Shield is my Friend *(WP 1, MP 1)* |
+| Mental Wall *(Wis 1)* |
+| Retaliation *(WP 1, Patron Follower)* |
+
+### Bard
+
+| Loaded Dice *(MP 6)* |
+| Coordinated Damage *(WP 6, Wis 2 / WP 8, Int 2)* |
+| Blade Dance *(Graceful Weapons 2, Dex or Cha 1, Entertain 1)* |
+| Expert *(Characteristic -1)* |
+| Infuriate *(WP 2, Cha or Str 2)* |
+| Only Child *(Con 0)* |
+| Lucky *(No specific requirement)* |
+| Warrior of Magic *(WP 2, MP 2 / WP 3, MP 3 / WP 6, MP 9)* |
+| Combat Caster *(MP 1/6/12)* |
+| Inspire Courage *(Cha 2, Entertain 1)* |
+| Infuse Magical Energy *(WP 1, MP 2/4/8)* |
+| Infuse Superior Magical Energy *(WP 4, MP 6/7)* |
+| Instill Fear *(Cha 2)* |
+| Versatile Litany *(Entertain 6)* |
+| Polyglot *(Int -1, at creation)* |
+| Magical Roots *(MP 1)* |
+| Tactician *(WP 1, Int 1 / WP 6, Int 2)* |
+| Unlucky *(Lucky, Traits 6+)* |
+
+### Ranger
+
+| Two Weapon Fighting *(Dex 2, Str 1, WP 2/12/18)* |
+| Instinctive Knowledge *(Knowledge 1)* |
+| Defend Mount *(Ride 1)* |
+| Double Portion *(Two Weapon Fighting, WP 4)* |
+| Arrow Called, Arrow Delivered *(WP 2)* |
+| Hawk Eye *(WP 3)* |
+| Sure Step *(Wis 1)* |
+| Fast Step *(Dex 1)* |
+| Perfectionist *(WP 2/4)* |
+| The Bigger They Are, The Harder They Fall *(WP 1)* |
+| Bloodhound *(Int 1, Wis 1, WP 1/10/16)* |
+| Trackless *(Sure Step)* |
+| Shoot and Scoot *(Crossbow List 3)* |
+| Blockhead *(Crossbow List 4)* |
+| Precise Shot *(Dex 3, WP 1)* |
+| Rapid Shot *(Dex 3, Precise Shot, WP 2)* |
+| One with the Bow *(WP 4 / Dex 3, WP 7)* |
+
+### Druid
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Animalia *(MP 2, Follower/Devotee Efrem/Shayalia)* |
+| Brew Potions *(MP 1)* |
+| Elementalist *(MP 3, 4+ spells from Elemental Magic List)* |
+| Daughter of Shayalia *(Devotee/Follower Shayalia)* |
+| Elemental Form *(Follower/Devotee Erondil/Gaya/Efrem/Shayalia, 3+ spells from 2 different Elemental Lists, MP 6)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| Pure Blood *(Animalia, Devotee Efrem/Shayalia)* |
+
+### Cleric
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Armor of the Devoted *(Devotee/Follower, Single Trait 4+)* |
+| Scribe *(MP 1)* |
+| Faithful *(MP 1, Traits 2+, Devotee, repeatable Traits/3)* |
+| Healer *(Wis 1)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| The Patron is my Weapon *(Follower, Traits 1+)* |
+| Laying on Hands *(Devotee/Follower, Traits 3+, MP 1)* |
+| Channel Energy *(Laying on Hands, Traits 4+, MP 1)* |
+| Power of the Patron *(Devotee, Traits 1+)* |
+| Turn Undead *(Devotee/Follower, Traits 2+)* |
+| Specialist *(MP 3, repeatable)* |
+| One with Magic *(Magic Adept)* |
+
+### Wizard/Sorcerer
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Pet / Familiar *(MP 1)* |
+| Magic Battery *(MP 3, repeatable MP/3)* |
+| Extended Battery *(MP 1, Magic Adept)* |
+| Focused *(MP 2, repeatable MP/4)* |
+| Create Magic Items *(MP 6)* |
+| Loaded Dice *(MP 6)* |
+| Scribe *(MP 1)* |
+| Decipher Magical Writings *(MP 1)* |
+| Elementalist *(MP 3, 4+ spells from Elemental Magic List)* |
+| Son of Tazher *(Devotee/Follower Tazher, Traits 10)* |
+| Cautious Caster *(MP 8)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| Powerful Magics *(MP 5, repeatable MP/4)* |
+| Eyes of Magic *(MP 1)* |
+| Prodigious *(MP 3, repeatable MP/4)* |
+| Robust *(Con -1)* |
+| Scholar *(MP 1, creation only)* |
+| Black Siphon *(MP 6, Follower/Devotee Tazher, Traits 6)* |
+| Specialist *(MP 3, repeatable)* |
+| One with Magic *(Magic Adept)* |
+| One Hit One Kill *(MP 1, Magic Adept)* |
+| One Belief *(MP 2)* |
+
+### Monk
+
+| Phoenix Wings *(EF 3, Silver Crane 1)* |
+| Armor of the Enchanted Mountain *(EF 1, WP 1, Con 2, Wis 1)* |
+| Psychic Strike *(Psychic Energy, Dex 1 / Wis 3, WP 2/3/7)* |
+| Psychic Energy *(Str 1, Wis 2, WP 1, MP 1 / WP 4, MP 4)* |
+| Feign Death *(Con 0)* |
+| Silver Crane *(EF 2, Dex 1)* |
+| Immunity to Poisons *(Con 1)* |
+| Spring *(Str 0)* |
+| Colossus *(Con 1)* |
+| Mental Wall *(Wis 1)* |
+| Fast Step *(Dex 1)* |
+| Iron Fist *(EF 3)* |
+| Powerful Fist *(EF 3)* |
+| Psychic Ray *(Psychic Strike, Wis 3, WP 5/9)* |
+| Storm of Fury *(EF 7, Dex 1, Str 1)* |
+| Iron Will *(Wis 0)* |
+
+## Examples of Character Building
+
+Here are some examples of characters according to standard fantasy conventions, take them as a starting point to build your own characters. Remember to add the Constitution value per level to Hit Points.
+
+	**Tank Fighter**
 
 | 		**Lv** | **Tank Fighter** |  |  | **Abilities** |
 | --- | --- | --- | --- | --- |

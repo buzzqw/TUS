@@ -51,7 +51,7 @@ If you have no points in Weapon Proficiency, you can only use simple weapons (p.
 
 Hit Points are equal to 8 + Constitution, add 3 if you have put 1 point in Weapon Proficiency (WP).
 
-At this point, choose the Traits (p. ). Do it carefully, you are building your character and Traits outline the character with strong brushstrokes. Remember that they will be fundamental for the automatic assignment of the claiming Patron (p. ).
+At this point, choose the Traits (p. ). Do it carefully, you are building your character and Traits outline the character with strong brushstrokes. If your group uses the optional Character Archetypes rule (p. ), you can start by choosing a guiding archetype to naturally steer the selection of your initial Traits. Remember that they will be fundamental for the automatic assignment of the claiming Patron (p. ).
 
 In the character sheet, in the Traits box, where there is the Patron column, write all Patrons that share that Trait, without interpreting the note as allegiance or choice. Highlight the Patron whose Guide Trait corresponds to your dominant Trait; in case of a tie, apply the procedure described in the chapter Traits. Only the claiming Patron can receive your formal allegiance and grant you powers linked to Traits.
 
@@ -129,5 +129,3 @@ I love it when a plan comes together! (Colonel John *Hannibal* Smith, A-Team)
 - Embrace failure. Failing with style is much better than a boring victory.
 - Make sure your character is always concerned with something more than just their life.
 - Don' \*\*t be afraid to argue with other characters, but always make sure not to get personal with the players.
-
----

@@ -8,12 +8,6 @@
 
 ---
 
-Dedicated to the only woman I have ever loved, the one who accompanies me in my dreams every day.
-
-Never give up on your desires, persevere until you make them real.
-
----
-
 > "May you make all your Saving Throws!" Frank Mentzer, Spring 1985. Master Player' \*\*s Book
 
 ---
@@ -108,6 +102,8 @@ Here is a list of terms and concepts that you will find repeated throughout the 
 
 **+1d6 or -1d6**: A +1d6 or -1d6 modifier is a bonus or penalty to a check. Add or subtract a 6-sided die roll from the check. The maximum penalty brings the number of dice rolled to 0, and the maximum bonus to +3d6.
 
+**Ability Check**: a Skill Check that uses an Ability Score such as Strength or Charisma as its bonus.
+
 **Ability scores**:   Ability scores, also called characteristics or stats, represent each character' \*\*s abilities. Each character has 6 Ability Scores: Strength (STR), Dexterity (DEX), Constitution (CON), Intelligence (INT), Wisdom (WIS), and Charisma (CHA). The higher the score, the greater the character' \*\*s ability in that specific area.
 
 	**Action**:  An Action represents what a character does in a time interval. Everything the character does is measured in Actions. Fighting, casting Spells, picking locks, drinking potions, moving... In each round, you can take 3 Actions. An Action lasts about 3 seconds.
@@ -123,6 +119,10 @@ Here is a list of terms and concepts that you will find repeated throughout the 
 **Class**: In OBSS there are no classes. Each character is built based on what they can do; you won' \*\*t find the word Class in the manual. Each character is unique and defined by their choices.
 
 **Critical Success/Critical Failure on a Magic Check** : If the player passes the Magic Check with a critical result, the spell may be spectacularly modified; conversely, bad things could happen to the spellcaster.
+
+**Critical Success / Critical Failure on a Saving Throw**: on a critical success, damage is halved once more after all other reductions; on a critical failure, damage is doubled before the Saving Throw.
+
+**Critical Hit**: when your Attack Roll exceeds the opponent' \*\*s Defense by 8 or more, apply the weapon' \*\*s damage die once more to the damage dealt.
 
 **Damage Reduction (DR)**:   Some creatures have an innate resistance to damage and wounds. This resistance is denoted as DR. Damage is reduced after all resistances and Saving Throws.
 
@@ -189,13 +189,19 @@ Damage **Resistance**: : a creature might have a resistance to a type of damage.
 
 Saving Throws concern reflexes and dodging (Reflex), resisting poisons/diseases or body changes (Fortitude), or resisting mental attacks and effects that act on judgment and will (Will).
 
+**Skill**: a Skill tells you what you know and its score shows how well you know it. It can be the study of a language, climbing, noticing small details, and so on.
+
+> The D&D game has neither losers nor winners, it has only players who love to exercise their imagination. The players and the DM share in creating adventures in fantasy lands where heroes abound and magic actually works. In a certain sense, the D&D game has no rules, only rule suggestions. No rule is inviolate, particularly if a new or altered rule will encourage creativity and imagination. The important thing is to enjoy the adventure. (Tom Moldvay, 03/12/1980. And everything said also applies to OBSS! NdA)
+
+**Spellcaster, Mage**: anyone who uses magic in any capacity.
+
 **Spell level**: indicates the scale (from 1 to 9) of the magical power of the spell.
 
 **Trait**:  A Trait indicates one component of a character' \*\*s personality. Each character chooses 5 Traits to compose and build their personality.
 
 **Turn**:  is 10 minutes, that is, 60 rounds.
 
-> The D&D game has neither losers nor winners, it has only players who love to exercise their imagination. The players and the DM share in creating adventures in fantasy lands where heroes abound and magic actually works. In a certain sense, the D&D game has no rules, only rule suggestions. No rule is inviolate, particularly if a new or altered rule will encourage creativity and imagination. The important thing is to enjoy the adventure. (Tom Moldvay, 03/12/1980. And everything said also applies to OBSS! NdA)
+**Weapon Proficiency (WP)**: your ability to strike an opponent with melee weapons (swords, clubs, fists...) or ranged weapons (thrown daggers, bows, crossbows...).
 
 In the Manual, you will find different types of boxes, each of which has a precise meaning:
 
@@ -694,7 +700,7 @@ A character with a Charisma score of -5 is unconscious.
 
 ### Reading Ability Scores
 
-Each Ability Score generally ranges from -5 to 3. A score of 1 is good, 2 is excellent, 0 is "normal", and 3 is considered *exceptional*.
+Each Ability Score generally ranges from 0 to 3. A score of 1 is good, 2 is excellent, 0 is "normal", and 3 is considered *exceptional*.
 
 A score of -1 is considered weak, a -2 very weak, a -3 severely problematic, a -4 leads to almost non-use of the ability, a -5 is appropriate for someone who should just stay in bed (if not already in a coffin).
 
@@ -821,18 +827,18 @@ A weapon or effect that causes non-lethal damage means it causes temporary wound
 
 > If fate is against us, too bad for it. (motto of the 1st "Tuscania" Carabinieri Parachute Regiment)
 
-Each character has a number of Fate Points equal to (20 - Level)/5, rounded down, with a minimum of 1. Fate Points reset and are counted per game session.
+Each character has a number of Fate Points equal to (20 - Level)/5, rounded to the nearest integer, with a minimum of 1. Fate Points reset and are counted per game session.
 You recover one Fate Point each time you roll at least three 1s in a check.
 
 Using a Fate Point doesn' \*\*t cost an Action, and Fate Points can be used to:
-- [•] or more, add 1d6 to a Saving Throw, Attack Roll, Skill Check, and Magic Check. To be declared before rolling the dice. The added die can explode according to the Golden Rules
+- [•] or more, add 1d6 to a Saving Throw, Attack Roll, or Skill Check. To be declared before rolling the dice. The added die can explode according to the Golden Rules
 - [••] reroll 1d6 in the above checks
 - [•] negate a Critical Weapon Hit suffered
-- [••] reroll a check, accepting only the new result obtained
+- [••] reroll a check completely
 - [•] you can improve a failed check by one degree (Critical Failure -> Failure)
 - [•] you can make a target reroll a Saving Throw
 - [•s] using all available Fate Points, you can return to 0 Hit Points.
-- [•] or more, decrease by 3 the damage taken from an attack. 1 Fate Point.
+- [•] or more, decrease by 3 the damage taken.
 
 ## Optional - Chaos Points
 
@@ -888,20 +894,37 @@ If the second Trait also belongs to a Genesis Patron that does not reach 4 commo
 
 The Patron identified in this way **claims the character**: the Patron is not freely chosen by the player.
 
-Checking the claiming Patron must be repeated whenever the dominant Trait changes. A change can become a major narrative event: the former Patron withdraws and the new Patron steps in, claiming the character.
+A change of the dominant Trait can become a narrative event: the new Patron may claim the character, but the character cannot belong to two Patrons at the same time.
+
+When the claiming Patron changes, the change takes effect at dawn of the following day. The character loses the powers and Advantages granted by the old Patron. Patron-specific Feats become inactive (suspended) until they are replaced; one free replacement is granted at the next level up. Formal adherence to the old Patron ends, and the character may adhere to the new Patron if they meet the requirements. It is not possible to keep the powers or Advantages of both Patrons. If the group wants to preserve a bond with the past, the Game Master may grant a single residual gift as a consequence of a Character Crisis, but not cumulative powers.
 
 **The sum of points of common Traits with the claiming Patron establishes closeness and granted powers:**
 
-- At **5** points, one has the closeness of a Patron.
-- At **10** points, one has a bond with a Patron.
-- At **15** points, one becomes a champion of a Patron.
-- At **20** points, one becomes an absolute champion of the Patron.
+- At **5** points, one begins to feel the presence of a Patron.
+- At **10** points, one feels the closeness of a Patron.
+- At **15** points, one is bound to a Patron.
+- At **20** points, one becomes a champion of the Patron.
 
-To calculate the sum, consider only the Traits chosen by the character that appear among those of the claiming Patron (listed both in its description and in the Patron - Trait Connection Table). Powers granted by Traits are received solely from the claiming Patron, even if the character has formalized no adherence.
+As the sum of common Traits with the claiming Patron increases, the character gains powers regardless of whether they are a believer (Follower or Devotee) of that Patron.
 
-Formal adherence, on the other hand, is a choice of the player. A **Follower** is a claimed character who chooses to embrace the Patron' \*\*s influence: they gain access to favored energy forms, a domain spell linked to their affinity, and a base benefit. A **Devotee** is a Follower who shares at least **4 distinct Traits in common** with the Patron and has forged a deeper bond with them: they receive greater benefits, but are subject to stricter taboos and dissonances. Those who do not formally adhere still receive powers derived from the sum of common Traits with the claiming Patron, but do not access the specific benefits of Follower and Devotee. Follower and Devotee are mutually exclusive choices: one cannot be both, nor adhere to two different Patrons.
+To calculate the sum, consider only the Traits chosen by the character that appear in the claiming Patron' \*\*s profile. Unchosen Traits, whose base value is -1, are not common Traits and do not contribute to the sum. The *number* of common Traits, instead, determines whether the character may choose to be a Follower or a Devotee: a Devotee needs at least 2 distinct common Traits, even if one or more of them have value 0.
 
-Patrons seek to make their Traits dominant over others; having powerful, akin mortals is precious in view of the Judgment of the Hundred Years. Use the Traits and the bond with the Patron to your advantage.
+**Number and Sum of Common Traits**. To avoid ambiguity:
+
+- **Number of common Traits**: how many chosen Traits appear in the Patron' \*\*s profile, even if they have value 0. Used to choose Follower or Devotee.
+- **Sum of common Traits**: the sum of the values of those Traits. Used for the Patron' \*\*s powers and Feat requirements.
+
+When a Feat says ``common Traits N' \*\*' \*\* without specifying ``number' \*\*' \*\*, read it as the **Sum of common Traits**. The number is stated explicitly only for formal adherence.
+
+It is not necessary to believe in the claiming Patron to feel their closeness, be bound to them, or become their champion: it is simply one' \*\*s own nature (one' \*\*s Traits) that is akin to the Patron, whether one wants it or not. Powers granted by Traits are received solely from the claiming Patron, even if the character has not formally adhered.
+
+Since the Patron' \*\*s goal is to make their Traits dominant over the others, having powerful, akin mortals will be precious in view of the Judgment of the Hundred Years (p. ): every Trait point developed by mortals acts as a weight on the cosmic scales between the syntropy of Ljust and the entropy of Calicante. Use the Traits and the bond the Patron will establish with you to your advantage.
+
+Formal adherence is a choice of the player, not an automatic effect of being claimed. If the character has at least 1 chosen Trait in common with the claiming Patron, the player may choose to be a **Follower**; if they have at least 2 distinct chosen Traits in common, they may choose to be a **Devotee**. They may also choose not to adhere formally and still receive the powers derived from Traits. Follower and Devotee are mutually exclusive: one cannot be both, nor belong to two different Patrons.
+
+For the Genesis Patrons (**Ljust** and **Calicante**) formal adherence follows a special rule: one may be their Follower or Devotee only if the character has at least **4 distinct Traits in common** with that Patron and the **dominant Trait** is one of them. Having 4 distinct Traits in common is not enough if the dominant Trait belongs to another Patron.
+
+Patrons seek to make their Traits dominant over others. Use the Traits and the bond with the Patron to your advantage.
 
 Then check in the chapter Cosmology (p. ) the powers granted by the claiming Patron; it is advisable to do so with each increase in Trait values.
 
@@ -938,7 +961,9 @@ Each Trait is briefly described in its general meaning. The character is free to
 - **Vain**: Confident in their exceptional qualities, worth, or appearance, taking pleasure in others' \*\* admiration.
 - **Vindictive**: Does not forget wrongs suffered and pursues payback, often far beyond the measure of the offense.
 
->>> **Characters and Traits**: If a character' \*\*s actions temporarily deviate from or openly contradict their chosen Traits without narrative motivation (e.g., out of pure opportunism or to circumvent rules), the Game Master may intervene by reducing the affected Traits or suspending the award of roleplaying-related experience points.
+>>> **Characters and Traits**: Traits should not become an interpretive cage or a source of performance anxiety: if a character occasionally acts against their Traits in response to an extraordinary situation or a moral test, this enriches the story and must not be penalized.
+
+However, if a character consistently acts contrary to their Traits with no narrative justification, they receive no advancement checks for those Traits and the Game Master may suspend the award of experience points linked to roleplaying.
 
 If, on the other hand, this contrast arises from an authentic ethical dilemma, trauma, or profound personal maturation, we are facing a **Character Crisis**: a cathartic moment of transformation. In such a case, Game Master and player can agree on the gradual replacement of one or more Traits, an eventual change of the dominant Trait (beginning a new relationship with a different claiming Patron), or a transition toward a new reference archetype.
 
@@ -963,156 +988,178 @@ Role-playing is not merely escapism or tactical simulation; it can constitute an
 \archetipotitle{The Hero}
 The courageous character who overcomes obstacles to achieve a goal, often transforming themselves in the process.
 
-- **Recommended Traits:** Courageous, Stubborn, Loyal, Altruistic
-- **Contradictory Traits:** Cowardly, Cynical, Avaricious, Indecisive
+- **Recommended Traits:** Courageous, Stubborn, Ambitious, Loyal
+- **Discouraged Traits:** Cowardly, Indecisive, Dishonest
+- **Contradictory Traits:** Cynical, Cruel, Dissolute
 - **Aligned Patrons:** Gradh, Sumkjr, Efrem, Ljust, Lynx, Orlaith
 
 \archetipotitle{The Mentor}
 The wise guide who provides knowledge, insight, and support to others, often to the Hero.
 
-- **Recommended Traits:** Patient, Compassionate, Altruistic, Kind
-- **Contradictory Traits:** Impulsive, Arrogant, Cruel, Dissolute
-- **Aligned Patrons:** Atmos, Ljust, Shayalia, Thaft, Ledyal
+- **Recommended Traits:** Patient, Kind, Cautious, Compassionate
+- **Discouraged Traits:** Impulsive, Arrogant, Vindictive
+- **Contradictory Traits:** Cruel, Dishonest, Greedy
+- **Aligned Patrons:** Ljust, Thaft, Ledyal, Atmos, Shayalia
 
 \archetipotitle{The Threshold Guardian}
 The tester who challenges the protagonist to verify their worthiness and commitment.
 
-- **Recommended Traits:** Uncompromising, Stubborn, Suspicious, Cautious
-- **Contradictory Traits:** Kind, Altruistic, Impulsive, Dissolute
-- **Aligned Patrons:** Krondal, Atmos, Atherim, Sixiser, Efrem
+- **Recommended Traits:** Uncompromising, Suspicious, Cautious, Patient
+- **Discouraged Traits:** Impulsive, Compassionate, Altruistic
+- **Contradictory Traits:** Cowardly, Indecisive, Dishonest
+- **Aligned Patrons:** Atmos, Krondal, Sixiser, Atherim, Efrem
 
 \archetipotitle{The Herald}
 The messenger who brings challenges and announces significant change, often initiating the adventure.
 
-- **Recommended Traits:** Enthusiastic, Curious, Impulsive, Extroverted
-- **Contradictory Traits:** Patient, Cautious, Indecisive, Avaricious
-- **Aligned Patrons:** Nethergal, Nedraf, Lynx, Sumkjr
+- **Recommended Traits:** Enthusiastic, Extroverted, Curious, Courageous
+- **Discouraged Traits:** Cautious, Indecisive, Suspicious
+- **Contradictory Traits:** Cowardly, Cynical, Dishonest
+- **Aligned Patrons:** Nethergal, Sumkjr, Lynx, Nedraf
 
 \archetipotitle{The Shapeshifter}
 The character whose loyalty and true nature are constantly in question.
 
-- **Recommended Traits:** Dishonest, Impulsive, Curious, Dissolute
-- **Contradictory Traits:** Loyal, Uncompromising, Patient, Cautious
+- **Recommended Traits:** Dishonest, Arrogant, Impulsive, Ambitious
+- **Discouraged Traits:** Loyal, Altruistic, Kind
+- **Contradictory Traits:** Uncompromising, Cautious, Patient
 - **Aligned Patrons:** Calicante, Orudjs, Tazher, Tàhil, Torbiorn, Laydel, Belevon
 
 \archetipotitle{The Shadow}
 The dark reflection of the character, representing rejected or feared aspects of the self.
 
-- **Recommended Traits:** Cruel, Vindictive, Envious, Ambitious
-- **Contradictory Traits:** Compassionate, Altruistic, Kind, Loyal
+- **Recommended Traits:** Cruel, Vindictive, Cynical, Arrogant
+- **Discouraged Traits:** Compassionate, Kind, Altruistic
+- **Contradictory Traits:** Loyal, Patient, Enthusiastic
 - **Aligned Patrons:** Calicante, Cattalm, Tàhil, Shayalia, Torbiorn, Laydel, Tazher, Rezh
 
 \archetipotitle{The Trickster}
 The disruptive force that challenges the status quo through wit, humor, and unconventional methods.
 
-- **Recommended Traits:** Curious, Impulsive, Dishonest, Dissolute
-- **Contradictory Traits:** Uncompromising, Patient, Cautious, Loyal
-- **Aligned Patrons:** Belevon, Ledyal, Nihar, Orudjs
+- **Recommended Traits:** Impulsive, Curious, Dishonest, Enthusiastic
+- **Discouraged Traits:** Cautious, Patient, Uncompromising
+- **Contradictory Traits:** Loyal, Altruistic, Compassionate
+- **Aligned Patrons:** Orudjs, Ledyal
 
 \archetipotitle{The Ally}
 The faithful companion who provides support, loyalty, and companionship on the journey.
 
-- **Recommended Traits:** Loyal, Kind, Altruistic, Patient
-- **Contradictory Traits:** Dishonest, Cruel, Envious, Arrogant
-- **Aligned Patrons:** Ljust, Sumkjr, Gradh, Atherim, Thaft
+- **Recommended Traits:** Loyal, Courageous, Altruistic, Kind
+- **Discouraged Traits:** Dishonest, Envious, Cruel
+- **Contradictory Traits:** Vindictive, Arrogant, Greedy
+- **Aligned Patrons:** Ljust, Sumkjr, Gradh, Thaft, Atherim
 
 \archetipotitle{The Innocent}
 The pure, optimistic character who seeks happiness and believes in the inherent goodness of others.
 
-- **Recommended Traits:** Kind, Altruistic, Compassionate, Enthusiastic
-- **Contradictory Traits:** Cynical, Suspicious, Cruel, Vindictive
-- **Aligned Patrons:** Gaya, Ledyal, Atherim, Sumkjr
+- **Recommended Traits:** Kind, Enthusiastic, Altruistic, Curious
+- **Discouraged Traits:** Cynical, Suspicious, Vindictive
+- **Contradictory Traits:** Cruel, Dishonest, Dissolute
+- **Aligned Patrons:** Ledyal, Sumkjr, Gaya, Atherim
 
 \archetipotitle{The Sage}
 The keeper of knowledge who has accumulated wisdom through study, observation, and contemplation.
 
-- **Recommended Traits:** Curious, Patient, Cautious, Indecisive
-- **Contradictory Traits:** Impulsive, Dissolute, Arrogant, Cruel
+- **Recommended Traits:** Cautious, Patient, Curious, Uncompromising
+- **Discouraged Traits:** Impulsive, Dishonest, Dissolute
+- **Contradictory Traits:** Indecisive, Cowardly, Arrogant
 - **Aligned Patrons:** Atmos, Nethergal, Sixiser
 
 \archetipotitle{The Ruler}
 The leader who seeks to create order, prosperity, and harmony for their people or group.
 
 - **Recommended Traits:** Ambitious, Uncompromising, Arrogant, Vain, Stubborn
-- **Contradictory Traits:** Indecisive, Cowardly, Dissolute, Impulsive
+- **Discouraged Traits:** Indecisive, Cowardly, Impulsive
+- **Contradictory Traits:** Altruistic, Compassionate, Kind
 - **Aligned Patrons:** Calicante, Erondil, Cattalm, Krondal, Tàhil, Orlaith
 
 \archetipotitle{The Creator}
 The innovator driven by imagination, striving to bring something new and lasting into existence.
 
-- **Recommended Traits:** Curious, Enthusiastic, Stubborn, Impulsive
-- **Contradictory Traits:** Cynical, Avaricious, Cowardly, Uncompromising
-- **Aligned Patrons:** Efrem, Erondil, Nethergal, Rezh
+- **Recommended Traits:** Curious, Enthusiastic, Ambitious, Patient
+- **Discouraged Traits:** Indecisive, Cowardly, Cynical
+- **Contradictory Traits:** Dissolute, Uncompromising, Vindictive
+- **Aligned Patrons:** Erondil, Efrem, Nethergal, Rezh
 
 \archetipotitle{The Caregiver}
 The nurturing protector who cares for and defends others.
 
 - **Recommended Traits:** Compassionate, Altruistic, Kind, Patient
-- **Contradictory Traits:** Cruel, Avaricious, Arrogant, Cynical
+- **Discouraged Traits:** Cruel, Greedy, Vindictive
+- **Contradictory Traits:** Arrogant, Dishonest, Dissolute
 - **Aligned Patrons:** Ljust, Ledyal, Atherim, Belevon, Sumkjr, Gaya, Thaft
 
 \archetipotitle{The Magician}
 The transformer who seeks to understand fundamental laws and create meaningful transformation.
 
-- **Recommended Traits:** Curious, Ambitious, Patient, Cautious
-- **Contradictory Traits:** Indecisive, Impulsive, Dissolute, Cowardly
-- **Aligned Patrons:** Nethergal, Krondal, Atmos, Erondil
+- **Recommended Traits:** Curious, Ambitious, Arrogant, Uncompromising
+- **Discouraged Traits:** Cowardly, Indecisive, Impulsive
+- **Contradictory Traits:** Altruistic, Compassionate, Loyal
+- **Aligned Patrons:** Erondil, Nethergal, Krondal, Atmos
 
 \archetipotitle{The Outlaw}
 The rebel character who defies established norms and fights against constraints.
 
-- **Recommended Traits:** Courageous, Stubborn, Impulsive, Uncompromising
-- **Contradictory Traits:** Cautious, Patient, Kind, Indecisive
+- **Recommended Traits:** Courageous, Impulsive, Arrogant, Vindictive
+- **Discouraged Traits:** Cautious, Patient, Loyal
+- **Contradictory Traits:** Altruistic, Compassionate, Kind
 - **Aligned Patrons:** Lynx, Tàhil, Gradh, Orlaith, Calicante, Laydel
 
 \archetipotitle{The Lover}
 The passionate character who seeks deep connection, intimacy, and meaningful relationships.
 
 - **Recommended Traits:** Compassionate, Enthusiastic, Impulsive, Dissolute, Vain
-- **Contradictory Traits:** Cynical, Cold, Cruel, Avaricious
-- **Aligned Patrons:** Ledyal, Shayalia, Orudjs
+- **Discouraged Traits:** Suspicious, Cynical, Arrogant
+- **Contradictory Traits:** Cautious, Uncompromising, Greedy
+- **Aligned Patrons:** Shayalia, Ledyal, Orudjs
 
 \archetipotitle{The Jester}
 The character who lives in the moment and uses humor and levity to illuminate truths.
 
-- **Recommended Traits:** Enthusiastic, Impulsive, Curious, Extroverted
-- **Contradictory Traits:** Patient, Cautious, Uncompromising, Cynical
-- **Aligned Patrons:** Ledyal, Nihar, Nethergal, Sumkjr
+- **Recommended Traits:** Enthusiastic, Extroverted, Impulsive, Curious
+- **Discouraged Traits:** Cautious, Suspicious, Uncompromising
+- **Contradictory Traits:** Cruel, Vindictive, Arrogant
+- **Aligned Patrons:** Nethergal, Sumkjr, Ledyal
 
 \archetipotitle{The Everyman}
 The regular character who represents ordinary people and seeks connection, belonging, and community.
 
-- **Recommended Traits:** Loyal, Kind, Patient, Cautious
-- **Contradictory Traits:** Arrogant, Ambitious, Cruel, Dissolute
-- **Aligned Patrons:** Thaft, Efrem, Atmos
+- **Recommended Traits:** Loyal, Kind, Cautious, Indecisive
+- **Discouraged Traits:** Arrogant, Ambitious, Dissolute
+- **Contradictory Traits:** Cruel, Vindictive, Dishonest
+- **Aligned Patrons:** Efrem, Thaft, Atmos
 
 \archetipotitle{The Explorer}
 The wanderer driven by a desire for discovery, freedom, and new experiences.
 
-- **Recommended Traits:** Curious, Courageous, Enthusiastic, Extroverted
-- **Contradictory Traits:** Cautious, Patient, Indecisive, Avaricious
-- **Aligned Patrons:** Lynx, Nedraf, Nihar, Sumkjr, Ledyal
+- **Recommended Traits:** Curious, Courageous, Impulsive, Enthusiastic
+- **Discouraged Traits:** Cautious, Indecisive, Suspicious
+- **Contradictory Traits:** Cowardly, Cynical, Greedy
+- **Aligned Patrons:** Nihar, Nedraf, Ledyal, Sumkjr
 
 \archetipotitle{The Martyr}
 The character who sacrifices themselves and gives everything for a cause or for others.
 
-- **Recommended Traits:** Altruistic, Compassionate, Loyal, Stubborn
-- **Contradictory Traits:** Avaricious, Cowardly, Cruel, Ambitious
+- **Recommended Traits:** Altruistic, Courageous, Uncompromising, Stubborn
+- **Discouraged Traits:** Arrogant, Greedy, Ambitious
+- **Contradictory Traits:** Cynical, Cruel, Dishonest
 - **Aligned Patrons:** Ljust, Sumkjr, Atherim, Lynx, Nedraf
 
 \archetipotitle{The Tyrant}
 The authoritarian leader who rules through fear, oppression, and absolute control.
 
-- **Recommended Traits:** Cruel, Arrogant, Ambitious, Uncompromising
-- **Contradictory Traits:** Compassionate, Altruistic, Kind, Patient
-- **Aligned Patrons:** Torbiorn, Cattalm, Calicante, Rezh, Tàhil, Tazher
+- **Recommended Traits:** Cruel, Arrogant, Vindictive, Greedy
+- **Discouraged Traits:** Compassionate, Altruistic, Kind
+- **Contradictory Traits:** Indecisive, Cowardly, Loyal
+- **Aligned Patrons:** Calicante, Tàhil, Tazher, Torbiorn, Rezh
 
 \archetipotitle{The Hermit}
 The seeker of truth who withdraws from society to pursue deeper knowledge and understanding.
 
-- **Recommended Traits:** Patient, Cautious, Curious, Indecisive
-- **Contradictory Traits:** Extroverted, Enthusiastic, Impulsive, Dissolute
-- **Aligned Patrons:** Sixiser, Atmos, Efrem
+- **Recommended Traits:** Cautious, Patient, Uncompromising, Suspicious
+- **Discouraged Traits:** Extroverted, Impulsive, Enthusiastic
+- **Contradictory Traits:** Dissolute, Arrogant, Greedy
+- **Aligned Patrons:** Atmos, Sixiser, Efrem
 
 ## Archetypal Cycles and Character Development
 
@@ -1210,8 +1257,6 @@ In the character sheet, the initial Profession and acquired skills should be mar
 
 **Table: List of Professions and related Skills**
 
-| {\textwidth}{>{\raggedright}l|c|c|c|c} |
-
 | **Profession** | **1pt** | **2pts** | **2pts** | **3pts** |
 | --- | --- | --- | --- | --- |
 | **Acolyte** | Occult | History/Geography | Arcana | Religion |
@@ -1270,8 +1315,6 @@ The player increases by 1 the Ability Score related to the Profession or backgro
 >> **Profession**: Don' \*\*t underestimate the choice of Profession! Not everything can be solved with axes or magic. Knowing how to untangle knots, follow tracks, and recognize herbs or diseases makes a character an expert and can define a profession. You should not define a character only by the Feats they have, but also by what they can do and how well they can do it. A low-level character who is an expert in survival will always be more useful than an expert fighter when it comes to crossing a desert.
 
 **Table: List of Skills and Related Ability Score for Use**
-
-	
 
 | **Strength** | **Dexterity** | **Intelligence** | **Wisdom** | **Charisma** |
 | --- | --- | --- | --- | --- |
@@ -1388,6 +1431,12 @@ Skills with a * suffer penalties due to the armor worn (page ).
 
 **Use Rope (DEX)**: With this skill, you are an expert in bindings and knots used to secure and restrain objects or people. 2 Actions.
 
+> There is only one way to train: the right way. (Carl Lewis)
+
+Wang Chi: Are you ready?
+
+Jack Burton: I was born ready! (Big Trouble in Little China, Film 1986)
+
 ## Active Skills
 
 **The character takes 1 point, at each level, to distribute among the Active Skills or attribute it to the Basic Skills**.
@@ -1399,12 +1448,6 @@ The **Active Skills** are: Magic Proficiency, Weapon Proficiency, Saving Throws 
 - **Saving Throws** represent a character' \*\*s physical and mental resistance.
 
 Attributing the Active Skills point to **Basic Skills** means distributing 4 additional points among at least 3 Basic Skills of your choice. Attributing the point to Saving Throws means increasing a Saving Throw by 1 point.
-
-> There is only one way to train: the right way. (Carl Lewis)
-
-Wang Chi: Are you ready?
-
-Jack Burton: I was born ready! (Big Trouble in Little China, Film 1986)
 
 ### Saving Throws
 
@@ -1438,6 +1481,12 @@ The higher the score in a weapon type, the more easily the character can use wea
 
 If the player has not assigned any points to **WP**, they can use without attack roll penalties only weapons grouped as Simple Weapons.
 
+>> **To specialize or not in a weapon**: The advantages of specializing in a Weapon List are concrete and tangible but they come with the limitation of not knowing how to use other weapons well.
+
+Consider the type of adventure, whether you will always have access to or can easily obtain your *preferred* weapons.
+
+Also consider whether the type of enemies you will face may have resistances or not to the type of damage you cause. Creating an excellent archer when you' \*\*re almost always facing skeletons is not a good idea.
+
 **Simple Weapons** are: Dagger, Light Mace, Spiked Mace, Staff, Crossbow (Light), Javelin
 
 Using a **Weapon without knowing the Weapon List it belongs to**, or that is not a **Simple Weapon**, imposes a -1d6 penalty to the Attack Roll.
@@ -1451,12 +1500,6 @@ With at least 3 points in Weapon Proficiency and 1 in Strength, you can use **He
 Using **Armor without adequate proficiency** prevents the use of the Dexterity value in Defense, and the bonus conferred by the armor to Defense is reduced by 1.
 
 Using a **Shield without adequate proficiency** worsens the Attack Roll by 1, and the shield confers a maximum Defense bonus of 1.
-
->> **To specialize or not in a weapon**: The advantages of specializing in a Weapon List are concrete and tangible but they come with the limitation of not knowing how to use other weapons well.
-
-Consider the type of adventure, whether you will always have access to or can easily obtain your *preferred* weapons.
-
-Also consider whether the type of enemies you will face may have resistances or not to the type of damage you cause. Creating an excellent archer when you' \*\*re almost always facing skeletons is not a good idea.
 
 ### Magic Proficiency
 
@@ -1493,8 +1536,6 @@ Each point attributed to Base Proficiencies or Weapon or Magic Proficiency allow
 **4th level**: +1 Weapon Proficiency, Feat: Cautious Spellcaster (+2 Reflex, +1 Fortitude, **Intelligence**)
 
 ***Total***: +2 WP, +2 MP, +4 Reflex Saving Throw, +6 Fortitude Saving Throw, +6 Will Saving Throw
-
-> Do you have any idea what a great power you hold in your hands? (Morla, Neverending Story)
 
 ---
 
@@ -1551,7 +1592,7 @@ If you have no points in Weapon Proficiency, you can only use simple weapons (p.
 
 Hit Points are equal to 8 + Constitution, add 3 if you have put 1 point in Weapon Proficiency (WP).
 
-At this point, choose the Traits (p. ). Do it carefully, you are building your character and Traits outline the character with strong brushstrokes. Remember that they will be fundamental for the automatic assignment of the claiming Patron (p. ).
+At this point, choose the Traits (p. ). Do it carefully, you are building your character and Traits outline the character with strong brushstrokes. If your group uses the optional Character Archetypes rule (p. ), you can start by choosing a guiding archetype to naturally steer the selection of your initial Traits. Remember that they will be fundamental for the automatic assignment of the claiming Patron (p. ).
 
 In the character sheet, in the Traits box, where there is the Patron column, write all Patrons that share that Trait, without interpreting the note as allegiance or choice. Highlight the Patron whose Guide Trait corresponds to your dominant Trait; in case of a tie, apply the procedure described in the chapter Traits. Only the claiming Patron can receive your formal allegiance and grant you powers linked to Traits.
 
@@ -1629,8 +1670,6 @@ I love it when a plan comes together! (Colonel John *Hannibal* Smith, A-Team)
 - Embrace failure. Failing with style is much better than a boring victory.
 - Make sure your character is always concerned with something more than just their life.
 - Don' \*\*t be afraid to argue with other characters, but always make sure not to get personal with the players.
-
----
 
 # Rules for Proficiencies
 
@@ -1811,7 +1850,7 @@ If you want to take these values, ask the Game Master, who will tell you whether
 
 ### Helping Another in Checks
 
-You can help a friend in a check by giving them support and suggestions. The helper must make the **same check** with a +1d6 bonus, if they succeed they get no effects but grant a +1 to the companion' \*\*s check. If they execute a Critical Success then the bonus is +2. The helper performs the check as a Reaction in the round in which the actual check is performed.
+You can help a friend in a check by giving them support and suggestions. The helper must make the **same check** with a +1d6 bonus, if they succeed they get no effects but grant a +1 to the companion' \*\*s check. If they execute a Critical Success then the bonus is +2. The helper performs the check as a Reaction in the round in which the actual check is performed. Making this *check* costs the helper their Reaction.
 
 Multiple characters can help the same character; bonuses of this type are cumulative up to a bonus equal to one-fourth of the difficulty to beat (e.g. +6 in the case of difficulty 25).
 
@@ -2128,8 +2167,6 @@ The character who executes an Attack Action and Casts a Spell in the same round 
 
 **Table: Actions per Round**
 
-	
-
 | **What to do** | **Actions** |
 | --- | --- |
 | Execute an attack | 1 |
@@ -2238,8 +2275,6 @@ If not indicated in the opponent' \*\*s sheet, **reach** is equal to half the sp
 
 **Reach indicates how far you can hit in melee.**
 
----
-
 ## Life and Death
 
 > Whoever doesn' \*\*t know death, doesn' \*\*t know life. (Grand Hotel, film 1932)
@@ -2251,7 +2286,7 @@ Weapon damage is calculated as the sum of the weapon die, Strength (or Dexterity
 When a creature reaches 0 (zero) Hit Points, they are considered unconscious, meaning Helpless and Unable to do anything. Magical Healing (Spell, Potion\ldots) will restore consciousness and the healed Hit Points. A First Aid check (page ) (DC 12) can be used to restore consciousness at 1 Hit Point.
 If left unconscious after an hour, if nothing has happened to change the situation, the character can make a Fortitude Saving Throw at DC 15; if successful, they return to 1 Hit Point; if they fail, they go to -1 and become dying.
 
-A dying character has negative Hit Points (-1 or less) and is unconscious and helpless. They will continue to lose 1 Hit Point per round until the value reaches double their Constitution +10 and the character will die, if not healed.
+A dying character has negative Hit Points (-1 or less) and is unconscious and helpless. They will continue to lose 1 Hit Point per round until the value reaches -(10 + 2 x Constitution), at which point the character dies if not healed.
 
 A healing magic (spell or potion), of any healing amount, will bring them to 1 Hit Point; subsequent healings will function normally.
 
@@ -2314,11 +2349,11 @@ Every hour you recover, with a minimum of 1 Hit Point, your Constitution value.
 
 Unless otherwise indicated, whenever a character takes damage that lowers Maximum Hit Points, in addition to lowering these, they must also subtract them from current Hit Points. A character, when healed, cannot exceed the current Maximum Hit Points.
 
-Every 8 hours of rest, a creature recovers 1d4 + Constitution Maximum Hit Points, with a minimum of 1, up to once every 24 hours.
+Every 8 hours of rest, a creature recovers 1d4 + Constitution of Maximum Hit Points, with a minimum of 1, up to once every 24 hours.
 
 ---
 
-## Attack Roll and Defense
+# Attack Roll and Defense
 
 > Always apply the right force, never too much never too little. (Kano Jigoro)
 
@@ -2360,6 +2395,8 @@ If modifiers and circumstances bring the inflicted damage to be zero or negative
 This rule applies to the modifiers of the weapon damage which indeed cannot bring the total damage to be less than 1; if there are magical protections or damage reductions, this can become zero and therefore you won' \*\*t wound the opponent (but if it becomes negative you don' \*\*t heal them!).
 
 When you make the Attack Roll, make sure you' \*\*ve counted all the modifiers known to you and remember that for every 6 rolled (in the 3d6 of the Attack Roll), you must roll another one and continue rolling as long as you continue to roll 6 with the die.
+
+*Henry Justice Ford*
 
 You can **remove 4** or multiples from your attack to roll one more d6. The choice is to be made in the most desperate situations where only luck can resolve the duel. You remove the value from the Weapon Proficiency score or from Strength or Dexterity, not from scores given by Abilities, Weapon Lists, or magic bonuses.
 
@@ -2405,6 +2442,8 @@ With **one Action** the character can execute a **single Attack Roll**.
 With **two Actions** the character can make up to **two Attack Rolls**. **If they want to make 3 or more attacks they must use 3 Actions**.
 
 Each single arrow, dart, dagger or thrown ranged weapon counts as one attack.
+
+Characters who cannot make multiple attacks can use their remaining Actions to move, try to flank with a companion, defend themselves, or retrieve an object.
 
 The first attack Action has no penalty while the second attack Action has -5 to the Attack Roll. Subsequent Attack Rolls will cumulate -5 to hit, so a third attack will have -10 and a fourth attack -15...
 
@@ -2477,6 +2516,8 @@ The first attack uses the full Attack Roll bonus; subsequent attacks accumulate 
 
 The damage bonus given by Strength on the secondary weapon is halved. If the secondary weapon is not **Light**, the Attack Roll has an additional -3 penalty to hit (e.g., 0,-8,-10,-18...).
 
+*Note: The -3 applies only to attacks made with the secondary weapon. In the example, 0 is the first attack (primary weapon), -8 the second (secondary weapon: -5 for multiple attack, -3 for non-Light weapon), -10 the third (primary weapon), -18 the fourth (secondary weapon: -15 for multiple attack, -3 for non-Light weapon).*
+
 It' \*\*s possible to use the secondary weapon to improve your Defense by one point, but you cannot make attacks with that weapon.
 
 ## Charge
@@ -2484,6 +2525,8 @@ It' \*\*s possible to use the secondary weapon to improve your Defense by one po
 The opponent must be within 2 Movement Actions (usually 18 or 12 meters) and not less than 3 meters away; the terrain must not be difficult (see also Rhino, page ). You must run until you are at melee distance.
 
 You get a +1d6 to your Attack Roll, -4 to Defense until the beginning of your next round; the attack after the first takes a -10 penalty to hit, and any subsequent attack takes -15, -20...
+
+*Note: The attack progression during a Charge (+1d6, -10, -15, -20...) differs from standard multiple attacks (0, -5, -10, -15...). This difference is intentional: making a second attack after a Charge is harder than in normal multiple attacks.*
 
 The movement and attack cost 2 Actions. No other penalties for having run are considered beyond those indicated.
 
@@ -2531,6 +2574,8 @@ When both creatures are caught by surprise, to determine who is actually surpris
 
 A spellcaster who casts a spell while in combat (has an opponent in melee or is targeted from a distance) is considered Distracted if they are severely distracted, impeded, disturbed, bleeding, grappled, trying to hide the casting of magic, or have been wounded in the same round.
 
+>>> **Feel Free**: Try not to interrupt the game looking for the exact rule, let it flow, tell the players that for brevity you' \*\*re handling the situation in a certain way; there will be time later to remember the situation and find the right rule. Constantly interrupting the game breaks the *pathos* of the situation.
+
 ## Modifiers in Attack or Defense
 
 The best suggestion for managing chaotic combat situations is to think of them as a movie and evaluate the cinematic quality of the situation.
@@ -2550,8 +2595,6 @@ Grant a bonus or penalty ($\pm 1-2$) if not indicated otherwise whenever the pla
 | **+4** |  | Medium Cover |
 | **+1d6** | Invisible, Charge, Helpless opponent | |
 | **+8** |  | Full Cover |
-
->>> **Feel Free**: Try not to interrupt the game looking for the exact rule, let it flow, tell the players that for brevity you' \*\*re handling the situation in a certain way; there will be time later to remember the situation and find the right rule. Constantly interrupting the game breaks the *pathos* of the situation.
 
 When -1d6 is written, it means that you roll one die less (or two if it' \*\*s -2d6), similarly if there' \*\*s +1d6 written, you roll one more d6 and add it.
 
@@ -3535,13 +3578,17 @@ The **fourth time** you take this Feat, single Trait 12 requirement, Magic Check
 
 Constant training in spirit and body allows you to harden your skin and make it more difficult to wound. To benefit from these bonuses, you must not wear armor or shields or items that improve Defense. The listed capabilities do not stack with the Silver Crane Feat.
 
-The **first time** you take this Feat, your Defense is 10 + Constitution + 1/3 of points in Empty Fist + any other modifiers.
+The **first time** you take this Feat, your Defense is 10 + Constitution + 1/3 of your points in Empty Fist (rounded down) + any other modifiers. The +1 natural Defense from Empty Fist 5 adds to this formula.
 
 The **second time** you take this Feat, requirement Empty Fist 5, you acquire damage reduction (DR) of 1/-
 
 The **third time** you take this Feat, Requirement: Empty Fist 7, you automatically reduce Bleeding by 1 at the end of the round.
 
 The **fourth time** you take this Feat, requirement Empty Fist 8, you acquire damage reduction (DR) of 3/-
+
+The **fifth time** you take this Feat, requirement Empty Fist 13, you acquire damage reduction (DR) of 5/-.
+
+The DR of Armor of the Enchanted Mountain does not stack with that of Tough Hide: the higher one applies.
 
 The **fifth time** you take this Feat, requirement Empty Fist 13, you acquire damage reduction (DR) of 5/-
 
@@ -3816,9 +3863,9 @@ Make the Attack Roll with a penalty of -1d6; if you hit, you cause 2 critical da
 | **Sav. Throws**: | +2 Reflex, +1 Will |
 | **Ability Score**: | Intelligence or Dexterity |
 
-Debilitating Strike is an advanced form of sneak attack. Each Debilitating Strike lowers Strength or Dexterity (player' \*\*s choice) by how many times you have taken Sneak Attack.
+Debilitating Strike is an advanced form of sneak attack. When the strike lands, you deal normal attack damage without the extra critical damage of Sneak Attack, and you reduce the target' \*\*s Strength or Dexterity (player' \*\*s choice) by 1 for every two times you have taken Sneak Attack (rounding down).
 
-The opponent is allowed a Fortitude Saving Throw with DC equal to the Attack Roll. You cause the additional damage of the Sneak Attack or the loss of ability points.
+The opponent makes a Fortitude Saving Throw with DC equal to the Attack Roll: on a success they suffer only normal damage; on a failure they also suffer the ability reduction. The reduced ability score recovers 1 point per minute.
 
 ## Decipher Magical Writings
 
@@ -3943,7 +3990,7 @@ The **second time** you take the Feat, requirement Magic Proficiency 1, activati
 
 Your connection with the Patron is strong and energetic. You increase your Magic Points by 3 points.
 
-This Feat can be taken multiple times, and the total must be equal to or less than the sum of Traits common with the Patron/3.
+The first time you take this Feat, you need 2 common Traits. You can take it again when common Traits/3 is at least 2 (Traits 6), then at least 3 (Traits 9), 4 (Traits 12), 5 (Traits 15), 6 (Traits 18).
 
 This Feat does not stack with the Magic Battery Feat.
 
@@ -3984,7 +4031,7 @@ Your rage is such that it temporarily defeats death.
 
 The **first time** you take this Feat, when you drop below 0 Hit Points, you do not fall unconscious and begin to lose 1 hit point per round.
 
-A creature with Ferocity falls unconscious when it has a negative Hit Point score equal to twice its Constitution points and dies when its Hit Points drop to a negative score equal to three times its Constitution score+5 (CON*3+5)
+A creature with Ferocity falls unconscious when it has a negative Hit Point score equal to twice its Constitution score and dies when its Hit Points drop to **-(10 + 3 x CON)**. The death threshold of Ferocity stacks with the Hard to Kill Feat: the extra 3 Hit Points of tolerance raise the threshold to **-(13 + 3 x CON)**.
 
 The **second time** you take this Feat, requirement Weapon Proficiency 4, you can make your Strength increase by 2 and gain 6 temporary Hit Points for 1 minute. At the end of the encounter, your fatigue level increases by 1 for 10 minutes.
 
@@ -4014,7 +4061,7 @@ The first Attack Roll of the day has a bonus of +1d6 and causes a critical hit i
 
 Choose a Magic List; the DC of your spells' \*\* Saving Throws in that list increases by 1.
 
-This Feat can be taken multiple times on the same Magic List or on other lists, and the total must be equal to or less than MP/4.
+The first time you take this Feat, your Magic Proficiency must be 2. After that, you can take it once every 4 points of Magic Proficiency (MP 4, 8, 12, 16, 20).
 
 ## Focused Weapon
 
@@ -4313,7 +4360,7 @@ You can throw a second dagger as an Immediate Action following an Attack action 
 | **Sav. Throws**: | +2 Will, +1 Fortitude |
 | **Ability Score**: | Charisma or Wisdom |
 
-If your Traits are in common with a positive Patron, you can channel healing energy (healing/damaging effect on undead); if they are in common with a neutral or evil Patron, you can channel negative energy (damaging/healing effect on undead).
+If your Traits are in common with a positive Patron, you can channel positive energy (healing/damaging effect on undead); if they are in common with a negative Patron, you can channel negative energy (damaging/healing effect on undead). If your common Traits are with a neutral Patron, you must choose permanently, when you formally adhere, whether to channel positive or negative energy.
 
 This can be used a number of times per day equal to (sum of Traits in common with the Patron)/2.
 
@@ -4391,7 +4438,7 @@ The Magic Adept Feat allows you to cast higher-level spells, make it harder to r
 
 Each time you take this Feat, you *learn* one additional spell from the Book of Magic.
 
-This Feat can be taken multiple times as long as it is less than MP/2.
+The first time you take this Feat, your Magic Proficiency must be 1. You can take it again when MP/2 is at least 2 (MP 4), then at least 3 (MP 6), 4 (MP 8), and so on.
 
 ## Magic Battery
 
@@ -4575,7 +4622,7 @@ The **second time** you take this Feat, Dexterity 3 and Weapon Proficiency 7, th
 
 The **first time** you take this Feat, choose a Magic List and two Cantrips from this list. You can cast these two Cantrips without a Magic Check even if you are being Distracted or with armor limitations.
 
-Subsequent times you take this Feat, you can identify a Patron who has the Magic List you previously identified in their Privileged Lists.
+Feats 2, 3 and 4 can be taken multiple times. Spells of first level and higher are cast by paying Magic Points; otherwise they can be cast only once per day for each time you have taken Feat 4.
 
 The **second time** you take this Feat, identify two more Cantrips, or, if you are a Follower or Devotee, choose a first-level spell from the Patron' \*\*s Privileged List. Requirement: a common Trait with a score of 3.
 
@@ -4700,14 +4747,14 @@ You have an extraordinary ability to learn languages. For each point assigned to
 ## Power of the Patron
 
 
-| **Requirement**: | Sum of Common Traits with the Patron 1, being Devoted |
+| **Requirement**: | Sum of Common Traits with the Patron 1 |
 | --- | --- |
 | **Sav. Throws**: | +1 Fortitude, +2 Will |
 | **Ability Score**: | Ability modifier for spells or choice |
 
 Your faith in the Patron knows no limits or lapses of trust.
 
-Once a day for a single check, as a Reaction before making the check, use as a unique positive modifier the sum of Common Traits with the Patron. You can use this Feat on Saving Throws, Attack Rolls, and skill checks.
+Once a day you may use this Feat on three separate checks: one Saving Throw, one Attack Roll, and one Skill Check. As a Reaction before making each check, use the sum of Common Traits with the Patron as a single positive modifier.
 
 If all three checks succeed, it is likely that there will be a Manifestation of the Patron.
 
@@ -4776,7 +4823,7 @@ Each bonus attack beyond the first suffers a cumulative penalty: -2 to hit and -
 
 Your mind has no boundaries. You can learn two spells present in your Magic Tome, always respecting the limits of the maximum level of castable spells.
 
-This Feat can be taken multiple times and the total must be equal to or less than MP/4.
+The first time you take this Feat, your Magic Proficiency must be 3. You can take it again when MP/4 is at least 2 (MP 8), then at least 3 (MP 12), 4 (MP 16), 5 (MP 20).
 
 ## Psychic Energy
 
@@ -5022,13 +5069,17 @@ While performing a Movement Action, you can reduce the loading time of your cros
 
 To benefit from these bonuses, you must not wear armor or shields or magical items that improve Defense. The listed abilities cannot be combined with the Armor of the Enchanted Mountain Feat.
 
-The **first time** you take this Feat, your natural Defense increases by 1 + 1/3 of your Empty Fist points + Dexterity + any modifiers.
+The **first time** you take this Feat, your natural Defense increases by 1 + 1/3 of your Empty Fist points (rounded down) + any modifiers. The +1 natural Defense from Empty Fist 5 adds to this bonus.
 
 The **second time** you take this Feat, requirement Empty Fist List 4, your Initiative increases by 2 (only with unarmed attacks).
 
 The **third time** you take this Feat, requirement Empty Fist List 9 and Dexterity 2, you have a bonus to Will saving throws of 2 (cumulative).
 
-The **fourth time** you take this Feat, requirement Empty Fist List 11, your natural Defense and Initiative increase by 2 (cumulative).
+The **fourth time** you take this Feat, requirement Empty Fist List 11, your natural Defense and Initiative increase by 2 (the Initiative only with unarmed attacks).
+
+The **fifth time** you take this Feat, requirement Empty Fist List 13 and Dexterity 3, you have a +2 bonus to Reflex Saving Throws.
+
+These bonuses are active even when you are not fighting and are cumulative with the other bonuses listed.
 
 The **fifth time** you take this Feat, requirement Empty Fist List 13 and Dexterity 3, you have a bonus to Reflex saving throws of 2 (cumulative).
 
@@ -5487,69 +5538,118 @@ Power without wisdom is the most dangerous of combinations. (Elric di Melnibonè
 
 
 	
-
 	## Tree of Feats
 
 | **{Weapon Proficiency**} |
 | --- |
-| **WP 1:** Focused Weapon, Mighty Blows, Quick Draw, Ferocity, Dancing Scourge (Spinning Balls list), Fury, Improvise, My Skin, My Death Your Death (Strength 1), My Head is Harder, Truly Evil Person, The Bigger They Are The Harder They Fall, First Blood, Press On, This is my Weapon!, This is my Dagger, Retaliation (Follower), Second Skin, Precise Shot (Dexterity 3), Hit and Run (Dexterity 1), Archer on sauromount, Armed (Strength 3), Bloodhound (Intelligence 1, Wisdom 1), Tactician (Intelligence 1) |
-| **WP 2:** Reach, Weapon Artist, Two Weapon Fighting (Dexterity 2, Strength 1), Daredevil (Dexterity 1), Ready Defense, Infuriate (Charisma or Strength 2), Arrow Called Arrow Delivered, Iaijutsu, Opportunist, Perfectionist, Rapid Shot (Dexterity 3, Precise Shot), One Arm One Weapon |
-| **WP 3:** Sneak Attack, Quick, Clinical Eye, Hawk Eye, Parry, Shoot and Scoot (Crossbow list 3), Stay Down! |
-| **WP 4:** Double Portion (Two Weapon Fighting), I said FALL!, Blockhead (Crossbow list 4), One with the Bow, Ferocity (2), Perfectionist (2), Uncanny Dodge (2) |
-| **WP 5:** Deadly Strike, Forged in Fury, This is my Weapon! (2), Trap Dodging (2), Weapon Artist (2), One Arm One Weapon (2) |
-| **WP 6:** Coordinated Damage (Wisdom 2), Quick (2), Press On (2), Armed (2), Sneak Attack (2), My Skin (2), Iaijutsu (2), Parry (2), Tough Hide (2), Second Skin (2), Tactician (2, Intelligence 2) |
-| **WP 7:** Ferocity (3), One with the Bow (2, Dexterity 3) |
-| **WP 8:** Coordinated Damage (2, Intelligence 2), Uncanny Dodge (3, Dexterity 4) |
-| **WP 9:** Parry (3), Weapon Artist (3), One Arm One Weapon (3) |
-| **WP 10:** Sneak Attack (3), Bloodhound (2, Wisdom 2) |
-| **WP 11:** Ferocity (4), Second Skin (3) |
-| **WP 12:** Whirlwind Attack (Entertain 3), Debilitating Strike (Sneak Attack 3), Two Weapon Fighting (2, Dexterity 3), Sneak Attack (4), Iaijutsu (3), Tough Hide (3, Constitution 3) |
-| **WP 13:** Weapon Artist (4), One Arm One Weapon (4) |
-| **WP 15:** Whirlwind Attack (2, Entertain 5) |
-| **WP 16:** Bloodhound (3, Wisdom 3), Tough Hide (4) |
-| **WP 18:** Paralyzing Strike (Debilitating Strike, Sneak Attack 4), Two Weapon Fighting (3) |
-| **{Magic Proficiency**} |
-| **MP 1:** Magic Adept (repeatable MP/2), Pet/Familiar, Scribe, Decipher Magical Writings, Brew Potions, Combat Caster, Eyes of Magic, Magical Roots, Scholar (creation only), Extended Battery (Magic Adept), One Hit One Kill (Magic Adept), One with Magic (Magic Adept), Faithful (Devotee, Traits 2+, repeatable Traits/3), Laying on Hands (Devotee/Follower, Traits 3+), The Patron is with me (Devotee, Traits 2+), The Patron is my Weapon (Followers, Traits 1+), Turn Undead (Devotee/Follower, Traits 2+), Power of the Patron (Devotee, Traits 1+), Only Child (Constitution 0), Channel Energy (Laying on Hands, Traits 4+) |
-| **MP 2:** Focused (repeatable MP/4), One Belief, Animalia (1) - Beasts (Follower/Devotee Efrem/Shayalia), Pure Blood (Animalia, Devotee Efrem/Shayalia) |
-| **MP 3:** Magic Battery (repeatable MP/3), Elementalist, Prodigious (repeatable MP/4), Specialist (repeatable), Only Child (2, Common Trait 3) |
-| **MP 4:** Animalia (2) - Plants and Oozes, Laying on Hands (2, Traits 4), Infuse Magical Energy (2) |
-| **MP 5:** Powerful Magics (repeatable MP/4), The Patron is my Weapon (2, Traits 5, WP 1), Only Child (3, Common Trait 5) |
-| **MP 6:** Create Magic Items - level 3, Loaded Dice, Black Siphon (Follower/Devotee Tazher, Traits 6), Elementalist (2), The Patron is with me (2, Traits 6), Laying on Hands (3, Traits 6), One Belief (2), Combat Caster (2), Daughter of Shayalia (2, Common Traits 6), Elemental Form (Follower/Devotee, 3 spells 2 Elemental Lists) |
-| **MP 7:** Infuse Superior Magical Energy (2) |
-| **MP 8:** Cautious Caster, Infuse Magical Energy (3), Laying on Hands (4, Traits 8), Pure Blood (2), Armor of the Devoted (3, Single Trait 8) |
-| **MP 9:** Only Child (4, Common Trait 9) |
-| **MP 10:** Animalia (3) - Elementals, Laying on Hands (5, Traits 10), The Patron is my Weapon (3, Traits 10, WP 4), The Patron is my Weapon (4, Traits 10, WP 5) |
-| **MP 11:** Elemental Form (2), One Belief (3) |
-| **MP 12:** Create Magic Items (2) - level 5, Loaded Dice (2), The Patron is with me (3, Traits 12), Laying on Hands (6, Traits 12), Combat Caster (3), Pure Blood (3), Daughter of Shayalia (3, Common Traits 12), Armor of the Devoted (4, Single Trait 12) |
-| **MP 13:** The Patron is my Weapon (5, Traits 13, WP 6) |
-| **MP 14:** Elemental Form (3), One Belief (4) |
-| **MP 16:** Create Magic Items (3) - level 8, Animalia (4) - Monstrosities, The Patron is my Weapon (6, Traits 16) |
-| **MP 17:** One Belief (5) |
-| **MP 18:** Create Magic Items (4) - level 9 |
-| **MP 20:** One Belief (6) |
-| **{Mixed Feat (WP/MP)**} |
-| **WP 1, MP 1:** The Shield is my Friend, Psychic Energy, Armor of the Enchanted Mountain (Empty Fist list 1, Constitution 2, Wisdom 1) |
-| **WP 1, MP 2:** Infuse Magical Energy |
-| **WP 2, MP 2:** Warrior of Magic |
-| **WP 3, MP 3:** Warrior of Magic (2) |
-| **WP 4, MP 4:** Psychic Energy (2) |
-| **WP 4, MP 6:** Infuse Superior Magical Energy |
-| **WP 6, MP 9:** Warrior of Magic (3) |
-| **WP 9, MP 12:** Warrior of Magic (4) |
 
-**Derived chains (require previous abilities):**
+**WP 1:** Focused Weapon, Mighty Blows, Quick Draw, Ferocity, Dancing Scourge (Spinning Balls list), Fury, Improvise, My Skin, My Death Your Death (Strength 1), My Head is Harder, Truly Evil Person, The Bigger They Are The Harder They Fall, First Blood, Press On, This is my Weapon!, This is my Dagger, Retaliation (Follower), Second Skin, Precise Shot (Dexterity 3), Hit and Run (Dexterity 1), Archer on sauromount, Armed (Strength 3), Bloodhound (Intelligence 1, Wisdom 1), Tactician (Intelligence 1)
+
+**WP 2:** Reach, Weapon Artist, Two Weapon Fighting (Dexterity 2, Strength 1), Daredevil (Dexterity 1), Ready Defense, Infuriate (Charisma or Strength 2), Arrow Called Arrow Delivered, Iaijutsu, Opportunist, Perfectionist, Rapid Shot (Dexterity 3, Precise Shot), One Arm One Weapon
+
+	**WP 3:** Sneak Attack, Quick, Clinical Eye, Hawk Eye, Parry, Shoot and Scoot (Crossbow list 3), Stay Down!
+
+**WP 4:** Double Portion (Two Weapon Fighting), I said FALL!, Blockhead (Crossbow list 4), One with the Bow, Ferocity (2), Perfectionist (2), Uncanny Dodge (2)
+
+	**WP 5:** Deadly Strike, Forged in Fury, This is my Weapon! (2), Trap Dodging (2), Weapon Artist (2), One Arm One Weapon (2)
+
+	**WP 6:** Coordinated Damage (Wisdom 2), Quick (2), Press On (2), Armed (2), Sneak Attack (2), My Skin (2), Iaijutsu (2), Parry (2), Tough Hide (2), Second Skin (2), Tactician (2, Intelligence 2)
+
+	**WP 7:** Ferocity (3), One with the Bow (2, Dexterity 3)
+
+	**WP 8:** Coordinated Damage (2, Intelligence 2), Uncanny Dodge (3, Dexterity 4)
+
+	**WP 9:** Parry (3), Weapon Artist (3), One Arm One Weapon (3)
+
+	**WP 10:** Sneak Attack (3), Bloodhound (2, Wisdom 2)
+
+	**WP 11:** Ferocity (4), Second Skin (3)
+
+**WP 12:** Whirlwind Attack (Entertain 3), Debilitating Strike (Sneak Attack 3), Two Weapon Fighting (2, Dexterity 3), Sneak Attack (4), Iaijutsu (3), Tough Hide (3, Constitution 3)
+
+	**WP 13:** Weapon Artist (4), One Arm One Weapon (4)
+
+	**WP 15:** Whirlwind Attack (2, Entertain 5)
+
+	**WP 16:** Bloodhound (3, Wisdom 3), Tough Hide (4)
+
+| **WP 18:** Paralyzing Strike (Debilitating Strike, Sneak Attack 4), Two Weapon Fighting (3) |
+| --- |
+
+**{Magic Proficiency**}
+
+	**MP 1:** Magic Adept (repeatable MP/2), Pet/Familiar, Scribe, Decipher Magical Writings, Brew Potions, Combat Caster, Eyes of Magic, Magical Roots, Scholar (creation only), Extended Battery (Magic Adept), One Hit One Kill (Magic Adept), One with Magic (Magic Adept), Faithful (Devotee, Traits 2+, repeatable Traits/3), Laying on Hands (Devotee/Follower, Traits 3+), The Patron is with me (Devotee, Traits 2+), The Patron is my Weapon (Followers, Traits 1+), Turn Undead (Devotee/Follower, Traits 2+), Power of the Patron (Devotee, Traits 1+), Only Child (Constitution 0), Channel Energy (Laying on Hands, Traits 4+)
+
+	**MP 2:** Focused (repeatable MP/4), One Belief, Animalia (1) - Beasts (Follower/Devotee Efrem/Shayalia), Pure Blood (Animalia, Devotee Efrem/Shayalia)
+
+	**MP 3:** Magic Battery (repeatable MP/3), Elementalist, Prodigious (repeatable MP/4), Specialist (repeatable), Only Child (2, Common Trait 3)
+
+	**MP 4:** Animalia (2) - Plants and Oozes, Laying on Hands (2, Traits 4), Infuse Magical Energy (2)
+
+	**MP 5:** Powerful Magics (repeatable MP/4), The Patron is my Weapon (2, Traits 5, WP 1), Only Child (3, Common Trait 5)
+
+	**MP 6:** Create Magic Items - level 3, Loaded Dice, Black Siphon (Follower/Devotee Tazher, Traits 6), Elementalist (2), The Patron is with me (2, Traits 6), Laying on Hands (3, Traits 6), One Belief (2), Combat Caster (2), Daughter of Shayalia (2, Common Traits 6), Elemental Form (Follower/Devotee, 3 spells 2 Elemental Lists)
+
+	**MP 7:** Infuse Superior Magical Energy (2)
+
+	**MP 8:** Cautious Caster, Infuse Magical Energy (3), Laying on Hands (4, Traits 8), Pure Blood (2), Armor of the Devoted (3, Single Trait 8)
+
+	**MP 9:** Only Child (4, Common Trait 9)
+
+	**MP 10:** Animalia (3) - Elementals, Laying on Hands (5, Traits 10), The Patron is my Weapon (3, Traits 10, WP 4), The Patron is my Weapon (4, Traits 10, WP 5)
+
+	**MP 11:** Elemental Form (2), One Belief (3)
+
+	**MP 12:** Create Magic Items (2) - level 5, Loaded Dice (2), The Patron is with me (3, Traits 12), Laying on Hands (6, Traits 12), Combat Caster (3), Pure Blood (3), Daughter of Shayalia (3, Common Traits 12), Armor of the Devoted (4, Single Trait 12)
+
+	**MP 13:** The Patron is my Weapon (5, Traits 13, WP 6)
+
+	**MP 14:** Elemental Form (3), One Belief (4)
+
+	**MP 16:** Create Magic Items (3) - level 8, Animalia (4) - Monstrosities, The Patron is my Weapon (6, Traits 16)
+
+	**MP 17:** One Belief (5)
+
+	**MP 18:** Create Magic Items (4) - level 9
+
+| **MP 20:** One Belief (6) |
+| --- |
+
+**{Mixed Feat (WP/MP)**}
+
+	**WP 1, MP 1:** The Shield is my Friend, Psychic Energy, Armor of the Enchanted Mountain (Empty Fist list 1, Constitution 2, Wisdom 1)
+
+	**WP 1, MP 2:** Infuse Magical Energy
+
+	**WP 2, MP 2:** Warrior of Magic
+
+	**WP 3, MP 3:** Warrior of Magic (2)
+
+	**WP 4, MP 4:** Psychic Energy (2)
+
+	**WP 4, MP 6:** Infuse Superior Magical Energy
+
+	**WP 6, MP 9:** Warrior of Magic (3)
+
+	**WP 8, MP 10:** Warrior of Magic (4)
+
+	**Derived chains (require previous abilities):**
 - Psychic Strike (from Psychic Energy, Dexterity 1): levels with WP 2→3→7 (Wisdom 4)
 - Psychic Ray (from Psychic Strike, Wisdom 3): levels with WP 5→9
 	
 
-| **{With Patron**} |
-| --- |
-| **Armor of the Devoted:** Single Trait 4 (level 1), Single Trait 6 (level 2), Single Trait 8 (level 3), Single Trait 12 (level 4), being Devotee or Follower |
-| **Daughter of Shayalia:** Devotee/Follower Shayalia (level 1), Common Traits 6 (level 2), Common Traits 12 (level 3), Animalia taken 4 times (level 4) |
-| **Son of Tazher:** Devotee/Follower Tazher, Traits 10 |
-| **{Specific Weapon List**} |
+**{With Patron**}
 
-**Empty Fist List:**
+	**Armor of the Devoted:** Single Trait 4 (level 1), Single Trait 6 (level 2), Single Trait 8 (level 3), Single Trait 12 (level 4), being Devotee or Follower
+
+	**Daughter of Shayalia:** Devotee/Follower Shayalia (level 1), Common Traits 6 (level 2), Common Traits 12 (level 3), Animalia taken 4 times (level 4)
+
+| **Son of Tazher:** Devotee/Follower Tazher, Traits 10 |
+| --- |
+
+**{Specific Weapon List**}
+
+	**Empty Fist List:**
 - Armor of the Enchanted Mountain (EF 1, WP 1, Constitution 2, Wisdom 1): 5 progressive levels (EF 5, 7, 8, 13)
 - Silver Crane (EF 2, Dexterity 1): 5 progressive levels (EF 4, 9+Dex2, 11, 13+Dex3)
 - Phoenix Wings (EF 3, Silver Crane 1): 3 progressive levels (EF 6+SC3+IF1, EF 12+SC4+IF2)
@@ -5574,41 +5674,243 @@ Power without wisdom is the most dangerous of combinations. (Elric di Melnibonè
 
 | **{Feat without WP/CM requisite**} |
 | --- |
-| **Physical Characteristics** |
-| **Constitution -1:** Robust (2 levels) |
-| **Constitution 0:** Feign Death, Accelerated Healing (3 levels), Recovery, Stone Resilience (4 levels) |
-| **Constitution 1:** Colossus (4 levels), Immunity to Poisons (3 levels), Rhino (3 levels) |
-| **Constitution 2:** Tough Hide (4 levels, then requires WP) |
-| **Dexterity 1:** Lightning Reflexes (4 levels), Improved Initiative (2 times), Fast Step (repeatable) |
-| **Dexterity 2:** Juggler |
-| **Dexterity 3:** Trap Dodging (2 levels, then requires WP 5) |
+
+**Physical CharacteristicsConstitution -1:** Robust (2 levels)
+	**Constitution 0:** Feign Death, Accelerated Healing (3 levels), Recovery, Stone Resilience (4 levels)
+	**Constitution 1:** Colossus (4 levels), Immunity to Poisons (3 levels), Rhino (3 levels)
+	**Constitution 2:** Tough Hide (4 levels, then requires WP)
+	**Dexterity 1:** Lightning Reflexes (4 levels), Improved Initiative (2 times), Fast Step (repeatable)
+	**Dexterity 2:** Juggler
+	**Dexterity 3:** Trap Dodging (2 levels, then requires WP 5)
+
 | **Strength 0:** Spring (2 levels) |
-| **Mental Characteristics** |
-| **Wisdom 0:** Perceptive (max 3 times), Iron Will (4 levels) |
-| **Wisdom 1:** Healer (2 levels), Mental Wall (repeatable), Sure Step (2 levels + Trackless) |
+| --- |
+
+**Mental CharacteristicsWisdom 0:** Perceptive (max 3 times), Iron Will (4 levels)
+	**Wisdom 1:** Healer (2 levels), Mental Wall (repeatable), Sure Step (2 levels + Trackless)
+
 | **Intelligence -1:** Polyglot (creation only) |
-| **Specific Skills** |
-| **Characteristic -1:** Expert (4 levels) |
-| **Awareness 2:** Blind Fighting (3 levels: Awareness 2, 3, 5) |
-| **Knowledge 1:** Instinctive Knowledge |
-| **Ride 1:** Defend Mount |
-| **Charisma 2:** Inspire Courage (Entertain 1), Instill Fear |
-| **Entertain 4:** Inspire Courage (2), Instill Fear (2) |
-| **Entertain 6:** Versatile Litany (2 levels) |
-| **Entertain 12:** Inspire Courage (3), Instill Fear (3) |
-| **Stealth 1:** Silent Step (2 levels: Stealth 1, then Dexterity 3+Stealth 8) |
+| --- |
+
+**Specific SkillsCharacteristic -1:** Expert (4 levels)
+	**Awareness 2:** Blind Fighting (3 levels: Awareness 2, 3, 5)
+	**Knowledge 1:** Instinctive Knowledge
+	**Ride 1:** Defend Mount
+	**Charisma 2:** Inspire Courage (Entertain 1), Instill Fear
+	**Entertain 4:** Inspire Courage (2), Instill Fear (2)
+	**Entertain 6:** Versatile Litany (2 levels)
+	**Entertain 12:** Inspire Courage (3), Instill Fear (3)
+	**Stealth 1:** Silent Step (2 levels: Stealth 1, then Dexterity 3+Stealth 8)
+
 | **Ledyal Traits 8:** Healer (2) |
-| **No Prerequisites** |
+| --- |
+
+**No Prerequisites**
+
 | Hard to Kill, Lucky, One Body One Mind One Spirit (max 2 times) |
-| **Special Prerequisites** |
-| **Lucky + 6 Trait points:** Unlucky |
-| **Sure Step:** Trackless (for each environment) |
+
+**Special PrerequisitesLucky + 6 Trait points:** Unlucky
+	**Sure Step:** Trackless (for each environment)
 
 ---
 
 ## Feat Grouping by Style
 
 To facilitate the transition for those coming from other role-playing games with classes, the Feats are divided here for the most canonical classes. These are clearly just guidelines; in OBSS, the character can be built as preferred and as the story they live instructs them.
+
+### Fighter
+
+| Armed *(Str 3, WP 1/6)* |
+| Blind Fighting *(Awareness 2)* |
+| Colossus *(Con 1)* |
+| Opportunist *(WP 2)* |
+| Dancing Scourge *(WP 1, Spinning Balls weapon list)* |
+| Daredevil *(WP 2, Dex 1)* |
+| Deadly Strike *(WP 5)* |
+| Ferocity *(WP 1/4/7/11)* |
+| First Blood *(WP 1)* |
+| Press On *(WP 1/6)* |
+| Forged in Fury *(WP 5)* |
+| Fury *(WP 1)* |
+| Hard to Kill *(No specific requirement)* |
+| I said FALL! *(WP 4)* |
+| Iaijutsu *(WP 2/6/12)* |
+| Improved Initiative *(Int or Dex 1)* |
+| Instinctive Knowledge *(Knowledge 1)* |
+| Iron Will *(Wis 0)* |
+| Lightning Reflexes *(Dex 1)* |
+| Reach *(WP 2)* |
+| My Death Your Death *(WP 1, Str 1)* |
+| My Head is Harder *(WP 1)* |
+| My Skin *(WP 1/6)* |
+| One Arm, One Weapon *(WP 2/5/9/13)* |
+| Parry *(WP 3/6/9 or EF 2/4/6)* |
+| Mighty Blows *(WP 1)* |
+| Quick *(WP 3/6)* |
+| Recovery *(Con 0)* |
+| Rhino *(Con 1)* |
+| Robust *(Con -1)* |
+| Second Skin *(WP 1/6/11)* |
+| Stay Down! *(WP 3)* |
+| Stone Resilience *(Con 0)* |
+| The Bigger They Are, The Harder They Fall *(WP 1)* |
+| This is my Weapon! *(WP 1/5)* |
+| Tough Hide *(Con 2, then WP 6/12/16)* |
+| Truly Evil Person *(WP 1)* |
+| Two Weapon Fighting *(Dex 2, Str 1, WP 2/12/18)* |
+| Focused Weapon *(WP 1)* |
+| Weapon Artist *(WP 2/5/9/13)* |
+| Whirlwind Attack *(WP 12, Entertain 3 / WP 15, Entertain 5)* |
+
+### Rogue
+
+| Sneak Attack *(WP 3/6/10/12)* |
+| Debilitating Strike *(Sneak Attack 3, WP 12)* |
+| Paralyzing Strike *(Debilitating Strike, WP 18)* |
+| Quick Draw *(WP 1)* |
+| Opportunist *(WP 2)* |
+| Infuriate *(WP 2, Cha or Str 2)* |
+| Arrow Called, Arrow Delivered *(WP 2)* |
+| Juggler *(Dex 2)* |
+| Improvise *(WP 1)* |
+| Quick *(WP 3/6)* |
+| Clinical Eye *(WP 3)* |
+| Opportunist *(WP 2)* |
+| Silent Step *(Stealth 1)* |
+| Perceptive *(Wis 0)* |
+| This is my Dagger *(WP 1)* |
+| Trap Dodging *(Dex 2, then WP 5)* |
+| Uncanny Dodge *(Dex 3, then WP 4/8)* |
+| Hit and Run *(Dex 1, WP 1)* |
+
+### Paladin
+
+| Armor of the Devoted *(Devotee or Follower, Single Trait 4+)* |
+| The Patron is my Weapon *(Follower, Traits 1+)* |
+| Laying on Hands *(Devotee/Follower, Traits 3+, MP 1)* |
+| Channel Energy *(Laying on Hands, Traits 4+, MP 1)* |
+| The Shield is my Friend *(WP 1, MP 1)* |
+| Mental Wall *(Wis 1)* |
+| Retaliation *(WP 1, Patron Follower)* |
+
+### Bard
+
+| Loaded Dice *(MP 6)* |
+| Coordinated Damage *(WP 6, Wis 2 / WP 8, Int 2)* |
+| Blade Dance *(Graceful Weapons 2, Dex or Cha 1, Entertain 1)* |
+| Expert *(Characteristic -1)* |
+| Infuriate *(WP 2, Cha or Str 2)* |
+| Only Child *(Con 0)* |
+| Lucky *(No specific requirement)* |
+| Warrior of Magic *(WP 2, MP 2 / WP 3, MP 3 / WP 6, MP 9)* |
+| Combat Caster *(MP 1/6/12)* |
+| Inspire Courage *(Cha 2, Entertain 1)* |
+| Infuse Magical Energy *(WP 1, MP 2/4/8)* |
+| Infuse Superior Magical Energy *(WP 4, MP 6/7)* |
+| Instill Fear *(Cha 2)* |
+| Versatile Litany *(Entertain 6)* |
+| Polyglot *(Int -1, at creation)* |
+| Magical Roots *(MP 1)* |
+| Tactician *(WP 1, Int 1 / WP 6, Int 2)* |
+| Unlucky *(Lucky, Traits 6+)* |
+
+### Ranger
+
+| Two Weapon Fighting *(Dex 2, Str 1, WP 2/12/18)* |
+| Instinctive Knowledge *(Knowledge 1)* |
+| Defend Mount *(Ride 1)* |
+| Double Portion *(Two Weapon Fighting, WP 4)* |
+| Arrow Called, Arrow Delivered *(WP 2)* |
+| Hawk Eye *(WP 3)* |
+| Sure Step *(Wis 1)* |
+| Fast Step *(Dex 1)* |
+| Perfectionist *(WP 2/4)* |
+| The Bigger They Are, The Harder They Fall *(WP 1)* |
+| Bloodhound *(Int 1, Wis 1, WP 1/10/16)* |
+| Trackless *(Sure Step)* |
+| Shoot and Scoot *(Crossbow List 3)* |
+| Blockhead *(Crossbow List 4)* |
+| Precise Shot *(Dex 3, WP 1)* |
+| Rapid Shot *(Dex 3, Precise Shot, WP 2)* |
+| One with the Bow *(WP 4 / Dex 3, WP 7)* |
+
+### Druid
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Animalia *(MP 2, Follower/Devotee Efrem/Shayalia)* |
+| Brew Potions *(MP 1)* |
+| Elementalist *(MP 3, 4+ spells from Elemental Magic List)* |
+| Daughter of Shayalia *(Devotee/Follower Shayalia)* |
+| Elemental Form *(Follower/Devotee Erondil/Gaya/Efrem/Shayalia, 3+ spells from 2 different Elemental Lists, MP 6)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| Pure Blood *(Animalia, Devotee Efrem/Shayalia)* |
+
+### Cleric
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Armor of the Devoted *(Devotee/Follower, Single Trait 4+)* |
+| Scribe *(MP 1)* |
+| Faithful *(MP 1, Traits 2+, Devotee, repeatable Traits/3)* |
+| Healer *(Wis 1)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| The Patron is my Weapon *(Follower, Traits 1+)* |
+| Laying on Hands *(Devotee/Follower, Traits 3+, MP 1)* |
+| Channel Energy *(Laying on Hands, Traits 4+, MP 1)* |
+| Power of the Patron *(Devotee, Traits 1+)* |
+| Turn Undead *(Devotee/Follower, Traits 2+)* |
+| Specialist *(MP 3, repeatable)* |
+| One with Magic *(Magic Adept)* |
+
+### Wizard/Sorcerer
+
+| Magic Adept *(MP 1, repeatable MP/2)* |
+| Pet / Familiar *(MP 1)* |
+| Magic Battery *(MP 3, repeatable MP/3)* |
+| Extended Battery *(MP 1, Magic Adept)* |
+| Focused *(MP 2, repeatable MP/4)* |
+| Create Magic Items *(MP 6)* |
+| Loaded Dice *(MP 6)* |
+| Scribe *(MP 1)* |
+| Decipher Magical Writings *(MP 1)* |
+| Elementalist *(MP 3, 4+ spells from Elemental Magic List)* |
+| Son of Tazher *(Devotee/Follower Tazher, Traits 10)* |
+| Cautious Caster *(MP 8)* |
+| The Patron is with me *(Devotee, Traits 2+)* |
+| Powerful Magics *(MP 5, repeatable MP/4)* |
+| Eyes of Magic *(MP 1)* |
+| Prodigious *(MP 3, repeatable MP/4)* |
+| Robust *(Con -1)* |
+| Scholar *(MP 1, creation only)* |
+| Black Siphon *(MP 6, Follower/Devotee Tazher, Traits 6)* |
+| Specialist *(MP 3, repeatable)* |
+| One with Magic *(Magic Adept)* |
+| One Hit One Kill *(MP 1, Magic Adept)* |
+| One Belief *(MP 2)* |
+
+### Monk
+
+| Phoenix Wings *(EF 3, Silver Crane 1)* |
+| Armor of the Enchanted Mountain *(EF 1, WP 1, Con 2, Wis 1)* |
+| Psychic Strike *(Psychic Energy, Dex 1 / Wis 3, WP 2/3/7)* |
+| Psychic Energy *(Str 1, Wis 2, WP 1, MP 1 / WP 4, MP 4)* |
+| Feign Death *(Con 0)* |
+| Silver Crane *(EF 2, Dex 1)* |
+| Immunity to Poisons *(Con 1)* |
+| Spring *(Str 0)* |
+| Colossus *(Con 1)* |
+| Mental Wall *(Wis 1)* |
+| Fast Step *(Dex 1)* |
+| Iron Fist *(EF 3)* |
+| Powerful Fist *(EF 3)* |
+| Psychic Ray *(Psychic Strike, Wis 3, WP 5/9)* |
+| Storm of Fury *(EF 7, Dex 1, Str 1)* |
+| Iron Will *(Wis 0)* |
+
+## Examples of Character Building
+
+Here are some examples of characters according to standard fantasy conventions, take them as a starting point to build your own characters. Remember to add the Constitution value per level to Hit Points.
+
+	**Tank Fighter**
 
 | 		**Lv** | **Tank Fighter** |  |  | **Abilities** |
 | --- | --- | --- | --- | --- |
@@ -6132,7 +6434,7 @@ To facilitate the transition for those coming from other role-playing games with
 
 # Familiar
 
-> Mr. Wing' \*\*s grandson: There are three rules that you must follow. First of all, keep him out of the light. He hates bright light, especially sunlight. It' \*\*ll kill him. Second, don' \*\*t give him any water, not even to drink. But the most important rule, the rule you can never forget—no matter how much he cries, no matter how much he begs—never feed him after midnight. (Gremlins, Film, 1984)
+> Mr. Wing' \*\*s grandson: There are three rules that you must follow. First of all, keep him out of the light. He hates bright light, especially sunlight. It' \*\*ll kill him. Second, don' \*\*t give him any water, not even to drink. But the most important rule, the rule you can never forget, no matter how much he cries, no matter how much he begs, never feed him after midnight. (Gremlins, Film, 1984)
 
 Familiars are animals chosen by the character, through the Familiar Feat, to help them in adventures and for companionship. A familiar has a special bond with its master.
 
@@ -6504,7 +6806,7 @@ If the spellcaster is **Distracted**, tries to hide the casting of magic, is imp
 
 Casting a spell is not always sufficient; many times it is necessary for it to work well and indeed act beyond normal expectations. The spellcaster can decide to channel more energy into the spell casting, namely perform a Magic Check and rely on their abilities.
 
-The spellcaster rolls **3d6 + 1d4 for every three points of Magic Proficiency + spell ability modifier** plus any bonuses, Abilities, or penalties (armor, shields, criticals suffered). The number of additional d4s is equal to Magic Proficiency divided by 3, rounded down: for example, with MP 6, roll 3d6+2d4. The d6s follow the Explosion of 6; the d4s do not explode.
+The spellcaster rolls **3d6 + 1d4 for every three points of Magic Proficiency + spell ability modifier** plus any bonuses, Abilities, or penalties (armor, shields, criticals suffered). The number of additional d4s is equal to Magic Proficiency divided by 3, rounded down: for example, with MP 6, roll 3d6+2d4. The d6s follow the Explosion of 6; the d4s do not explode, and a 1 rolled on a d4 counts as 1.
 
 The spellcaster can reroll one rolled die in the Magic Check for every two times they have taken Magic Adept. This is to avoid the possibility of rolling three 1s.
 
@@ -6520,7 +6822,16 @@ Magic Checks, like all checks, follow the Golden Rules, page .
 
 For each critical hit or magic critical that has been suffered in the round, the Magic Check is made with an additional 4 penalty.. Any Critical Failures or Critical Successes are taken into account.
 
+If the Magic Check fails without a Magical Critical Failure:
+
+- if the check was **voluntary**, the spell still manifests itself, but you gain no Magical Critical Successes, you spend 1 additional Magic Point beyond the spell' \*\*s cost, and the casting Actions are still consumed. If you do not have that additional Magic Point, you are stunned for the following round;
+- if the check was **mandatory** (armor or Distracted), the spell does not manifest, the Magic Points are spent and the casting Actions are consumed.
+
+If you fail by 8 or more, or roll three 1s, the spell fails and you apply the Critical Failure table; the Magic Points are spent and the casting Actions are consumed.
+
 >>> **Participate**: Grant a +1d6 in the Magic Check, or allow ignoring a 1 rolled in the Magic Check, when the character declares with expertise and emotion the casting of the spell. If they say *I cast a fireball* they will not get advantages, but if with passion they declare *By the Flame of Genesis may Nedraf destroy you with his sacred flames. Burn unworthy ones. Fireball!* then yes!
+
+Always let participation and role-playing guide the character, involving the other players as well.
 
 ## Modifying the Magic Check
 
@@ -7020,6 +7331,26 @@ If you issue no commands, the creature only defends itself against hostile creat
 
 **For each Magic Critical Success** obtained in the Magic Check, the maximum duration doubles.
 
+- **Type**: various, construct, unaligned
+- **Ability**: Str 3 Dex 0 Con 0 Int -4 Wis -4 Cha -5
+- **Hit Points**: 10/20/40, **Defense:** 15, **Initiative:** +0
+- **Movement**: 6 m
+- **Saving Throws**: Fortitude +3, Reflex +1, Will 0
+- **Immune Damage**: Poison, Positive Energy, Negative Energy
+- **Immunity**: blinded, charmed, deafened, paralyzed, petrified, frightened
+- **Senses**: Blindsight 18 m (blind beyond this radius)
+- **Challenge**: none
+
+**Actions**
+
+*Slam. Melee Weapon Attack*: bonus equal to your spell attack modifier, reach 1 m.
+
+*Hit*: bludgeoning damage equal to 1d4 + 3 (Medium or smaller), 2d6 + 3 + your spellcasting ability modifier (Large), 2d12 + 3 + your spellcasting ability modifier (Huge).
+
+When an animated object drops to 0 Hit Points, it returns to its normal form as an object, and all excess damage is dealt to its original form.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can animate two additional objects.
+
 ### Anti-Magic Field
 
 | **List**: | Abjuration |
@@ -7250,9 +7581,9 @@ The spell doesn' \*\*t take into account every possible circumstance that might 
 | **Range**: | Self |
 | **Duration**: | Concentration, up to 10 minutes |
 
-A fragrance radiates from you in a 13-meter radius for the duration. While in this fragrance, you and your allies have Resistance to poison damage and +4 to Saving Throws to avoid or end effects that include the conditions of Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, or Stunned.
+A fragrance radiates from you in a 4-meter radius for the duration. While in this fragrance, you and your allies have Resistance to poison damage and +4 to Saving Throws to avoid or end effects that include the conditions of Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, or Stunned.
 
-**For each Magic Critical Success** obtained in the Magic Check, you expand the radius of the fragrance by 3 meters.
+**For each Magic Critical Success** obtained in the Magic Check, you expand the radius of the fragrance by 1 meter.
 
 ### Awaken
 
@@ -7337,7 +7668,7 @@ The remove curse spell (see description) ends this effect. At the Game Master' \
 
 Squirming, ebony tentacles fill a 6-meter square on ground that you can see within range. For the duration, these tentacles turn the ground in the area into difficult terrain.
 
-When a creature enters the affected area for the first time on a turn or starts its turn there, it must succeed on a Reflex Saving Throw or take 3d6 bludgeoning damage and be restrained by the tentacles until the spell ends. A creature that starts its turn in the area and is already restrained by the tentacles takes 3d6 bludgeoning damage. A creature restrained by the tentacles can use 2 Actions to make a new Saving Throw to escape for that round.
+When a creature enters the affected area for the first time on a turn or starts its turn there, it must succeed on a Reflex Saving Throw or take 3d6 bludgeoning damage and be restrained by the tentacles until the spell ends. A creature restrained by the tentacles can use 2 Actions to make a new Saving Throw to escape for that round.
 
 ### Blade Barrier
 
@@ -7348,7 +7679,7 @@ When a creature enters the affected area for the first time on a turn or starts 
 | **Range**: | 18 meters |
 | **Duration**: | 10 minutes |
 
-You create a vertical wall of whirling, razor-sharp blades made of magical energy. The wall appears within range and lasts for the duration. You can make a straight wall up to 30 meters long, 6 meters high, and 1 meter thick, or a ringed wall up to 18 meters in diameter, 6 meters high, and 1 meter thick. The wall provides total cover to creatures behind it, and its space is difficult terrain.
+You create a vertical wall of whirling, razor-sharp blades made of magical energy. The wall appears within range and lasts for the duration. You can make a straight wall up to 30 meters long, 6 meters high, and 1 meter thick, ora ringed wall up to 18 meters in diameter and 1 meter thick. The wall provides total cover to creatures behind it, and its space is difficult terrain.
 
 When a creature enters the wall' \*\*s area for the first time on a turn or starts its turn there, the creature must make a Reflex Saving Throw. On a failed save, the creature takes 6d10 slashing damage, or half as much on a successful save.
 
@@ -7420,6 +7751,7 @@ If the target is a nonmagical plant that isn' \*\*t a creature, such as a tree o
 | --- | --- |
 | **Level**: | 3, Rare |
 | **Time**: | 2 Actions |
+| **Range**: | Self |
 | **Duration**: | 1 minute |
 
 The target hit by the strike takes 3d8 Light damage and must succeed on a Fortitude Saving Throw or become Blinded until the spell ends. At the end of each of its turns, the blinded target can make a Saving Throw, ending the spell on itself on a success.
@@ -7629,7 +7961,7 @@ A sphere of negative energy with an 18-meter radius erupts from a point within r
 | **Range**: | Touch |
 | **Duration**: | 1 minute per Magic Proficiency |
 
-This spell works like invisibility, but affects all creatures touched by the caster who subsequently remain within 3 meters of them. Subjects who move beyond the circle of invisibility immediately become visible.
+This spell works like invisibility, but affects all creatures touched by the caster who subsequently remain within 3 meters of them. Subjects who move beyond the circle of invisibility immediately become visible, as do subjects who break the conditions required to maintain invisibility.
 
 **For each Magic Critical Success** obtained in the Magic Check, the radius increases by 1 meter.
 
@@ -8114,7 +8446,7 @@ You create food and water in containers within range, enough to sustain up to fi
 | **Level**: | 2, Uncommon |
 | **Time**: | 1 Action |
 | **Range**: | 30 meters plus 3 meters per level |
-| **Duration**: | 1 round plus 1 round per MP |
+| **Duration**: | 1 round per Magic Proficiency |
 
 You create an extradimensional hole 3 meters by 3 meters with a depth of 3 meters for every two points of MP up to a maximum of 9 meters. You must create the pit on a horizontal surface of sufficient size. Since it extends into another dimension, the pit has no weight and does not displace the original underlying material.
 
@@ -8423,12 +8755,12 @@ While you have this spell active, you will be Distracted when casting other spel
 | --- | --- |
 | **Level**: | 4, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 500 meters |
+| **Range**: | 150 meters |
 | **Duration**: | Instantaneous |
 
-You teleport yourself from your current location to any other spot within range. You arrive at exactly the desired location. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as *100 meters down* or *300 meters up to the northwest at a 45-degree angle*.
+You teleport yourself from your current location to any other spot within range. You arrive at exactly the desired location. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as *30 meters down* or *90 meters up to the northwest at a 45-degree angle*.
 
-You can bring along objects as long as their weight doesn' \*\*t exceed your Encumbrance capacity. You can also bring one willing creature of your size or smaller with equipment up to the limit of its carrying capacity. The creature must be within 3 meters of you when you cast this spell.
+You can bring along objects as long as their weight doesn' \*\*t exceed your Encumbrance capacity. You can also bring one willing creature of your size or smaller with equipment up to the limit of its carrying capacity. The creature must be within 1 meter of you when you cast this spell.
 
 If you would arrive in a place already occupied by an object or a creature, you and any creature traveling with you each take 4d6 force damage, and the spell fails to teleport you.
 
@@ -8791,6 +9123,19 @@ This spell allows you to move at an incredible pace. When you cast this spell, y
 
 **For each Critical Magical Success** obtained in the Magic Check, the duration increases by 1 round.
 
+### Extinguish Fire
+
+| **List**: | Transmutation |
+| --- | --- |
+| **Level**: | 2, Uncommon |
+| **Time**: | 2 Actions |
+| **Range**: | 18 meters |
+| **Duration**: | Instantaneous |
+
+You choose a nonmagical fire you can see within range that fits within a 3-meter cube. You extinguish the fire in that area. Alternatively, you can extinguish magical flames: make a contested check of your Magic Proficiency against the DC of the magical fire. On a success, the magical fire is extinguished for the spell' \*\*s duration.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can extinguish an additional 3-meter cube, or the magical fire is extinguished permanently.
+
 ### Eyebite
 
 | **List**: | Necromancy |
@@ -8855,10 +9200,10 @@ Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 tempo
 | --- | --- |
 | **Level**: | 3, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | Self (30-meter cone) |
+| **Range**: | Self (9-meter cone) |
 | **Duration**: | 1 minute |
 
-You project an illusory image of a creature' \*\*s worst fears. Each creature in a 30-meter cone must succeed on a Will Saving Throw or drop whatever it is holding and become Frightened for the duration of the spell.
+You project an illusory image of a creature' \*\*s worst fears. Each creature in a 9-meter cone must succeed on a Will Saving Throw or drop whatever it is holding and become Frightened for the duration of the spell.
 
 While frightened by this spell, a creature must, during each of its turns, move away from you via the safest route unless there is nowhere to move. If the creature ends its turn in a place where it doesn' \*\*t see you, it can make a Will Saving Throw. On a successful save, the spell ends for that creature.
 
@@ -8975,7 +9320,7 @@ You can increase the spell' \*\*s damage by 1d8 when you reach MP 5, MP 11, and 
 | --- | --- |
 | **Level**: | 2, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
 The caster chooses an area with a fire, at least 3 meters across, within range that is directly visible to them. By extinguishing the flames, they can create fireworks or smoke.
@@ -9163,7 +9508,7 @@ You create a 6-meter-radius sphere of fog centered on a point within range. The 
 | **Range**: | Touch |
 | **Duration**: | 1 day |
 
-You create a ward against magical travel that protects up to 3,700 square meters of floor space to a height of 9 m above the floor. For the duration, creatures can' \*\*t teleport into the area or use portals, such as that created by the gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, Ethereal Plane, or the Plane of Shadow.
+You create a ward against magical travel that protects up to 4,000 square meters of floor space to a height of 9 m above the floor. For the duration, creatures can' \*\*t teleport into the area or use portals, such as that created by the gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, Ethereal Plane, or the Plane of Shadow.
 
 In addition, the spell damages types of creatures that you choose when you cast it. Choose one or more of the following: celestials, elementals, fey, fiends, and undead. When a chosen creature enters the spell' \*\*s area for the first time on a turn or starts its turn there, the creature takes 5d10 radiant or void damage (your choice, when you cast this spell).
 
@@ -9678,6 +10023,8 @@ A willing creature you touch is imbued with bravery. Until the spell ends, the c
 | --- | --- |
 | **Level**: | 1, Uncommon |
 | **Time**: | 2 Actions |
+| **Range**: | 9 meters |
+| **Duration**: | Concentration, up to 1 minute |
 
 A creature within range of your choice that you can see perceives everything as hilariously funny and bursts into loud laughter as long as it is affected by this spell. The target must succeed on a Will Saving Throw or fall prone and lose 1 Action per round in subsequent rounds to laugh. Creatures with an Intelligence score of -2 or less ignore the effect.
 
@@ -9839,7 +10186,7 @@ Make a melee spell attack against a creature within reach. On a hit, the target 
 | --- | --- |
 | **Level**: | 5, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | 300 meters |
+| **Range**: | 90 meters |
 | **Duration**: | 10 minutes |
 
 A swarm of hungry locusts fills a 20-meter-radius sphere centered on a point you choose within range. The sphere spreads around corners. The sphere remains for the duration of the spell, and its area is lightly obscured. The sphere' \*\*s area is difficult terrain.
@@ -9857,7 +10204,7 @@ When the area appears, each creature in it must make a Fortitude Saving Throw. A
 | **Range**: | Touch |
 | **Duration**: | Until dispelled |
 
-You touch an object weighing 2.3 kg or less whose largest dimension is no more than 180 centimeters. The spell leaves a mark on the object' \*\*s surface and invisibly inscribes its name on the sapphire used as the material component. Each time you cast this spell, you must use a different sapphire.
+You touch an object weighing 5 kg or less whose largest dimension is no more than 180 centimeters. The spell leaves a mark on the object' \*\*s surface and invisibly inscribes its name on the sapphire used as the material component. Each time you cast this spell, you must use a different sapphire.
 
 At any time thereafter, you can use 2 Actions to speak the object' \*\*s name and crush the sapphire. The object instantly appears in your hand regardless of physical or planar distance separating you, and the spell ends.
 
@@ -10276,7 +10623,7 @@ This spell can' \*\*t locate an object if any thickness of lead, even a thin she
 | **Range**: | Touch |
 | **Duration**: | 1 hour |
 
-A creature' \*\*s movement increases by 3 meters until the end of the spell.
+A creature' \*\*s movement increases by 1 meter until the end of the spell.
 
 **For each Magic Critical Success** obtained in the Magic Check, you can target an additional creature.
 
@@ -10395,12 +10742,12 @@ You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic
 | --- | --- |
 | **Level**: | 7, Legendary |
 | **Time**: | 1 minute |
-| **Range**: | 300 meters |
+| **Range**: | 90 meters |
 | **Duration**: | 24 hours |
 
-Within range, you conjure an extradimensional dwelling that remains for the duration of the spell. You choose where its entrance is located. The entrance is a shimmering doorway 5 meters wide by 10 meters tall. You and any creature you designate when you cast the spell can enter the extradimensional dwelling as long as the portal remains open. You can open or close the portal if you are within 9 m of it. While closed, the portal is invisible.
+Within range, you conjure an extradimensional dwelling that remains for the duration of the spell. You choose where its entrance is located. The entrance is a shimmering doorway 1 meter wide by 3 meters tall. You and any creature you designate when you cast the spell can enter the extradimensional dwelling as long as the portal remains open. You can open or close the portal if you are within 9 m of it. While closed, the portal is invisible.
 
-Beyond the portal is a magnificent foyer with numerous chambers beyond. The atmosphere is clean, fresh, and warm. You can create as many floors as you like, but the space can' \*\*t exceed 50 cubes, each cube being 10 meters on each side. The place is furnished and decorated as you choose. It contains sufficient food to serve a nine-course banquet for up to 100 people. A staff of 100 near-transparent servants attends all who enter. You decide the visual appearance of these servants and their attire. They are completely obedient to your orders. Each servant can perform any task a normal human servant could perform, but they can' \*\*t attack or take any action that would directly harm another creature. Thus, the servants can fetch things, clean, mend, fold clothes, light fires, serve food, pour wine, and so on. The servants can go anywhere in the mansion but can' \*\*t leave it. Furnishings and other objects created by this spell dissipate into smoke if removed from the mansion. When the spell ends, any creatures inside the extradimensional space are expelled into the open spaces nearest to the entrance.
+Beyond the portal is a magnificent foyer with numerous chambers beyond. The atmosphere is clean, fresh, and warm. You can create as many floors as you like, but the space can' \*\*t exceed 50 cubes, each cube being 3 meters on each side. The place is furnished and decorated as you choose. It contains sufficient food to serve a nine-course banquet for up to 100 people. A staff of 100 near-transparent servants attends all who enter. You decide the visual appearance of these servants and their attire. They are completely obedient to your orders. Each servant can perform any task a normal human servant could perform, but they can' \*\*t attack or take any action that would directly harm another creature. Thus, the servants can fetch things, clean, mend, fold clothes, light fires, serve food, pour wine, and so on. The servants can go anywhere in the mansion but can' \*\*t leave it. Furnishings and other objects created by this spell dissipate into smoke if removed from the mansion. When the spell ends, any creatures inside the extradimensional space are expelled into the open spaces nearest to the entrance.
 
 **For each Magic Critical Success** obtained in the Magic Check, the duration doubles or you remove one month from the count to make it permanent.
 
@@ -10669,7 +11016,7 @@ For the duration of the spell, the touched creature leaves no tracks on the grou
 | **Range**: | 9 m |
 | **Duration**: | 1 hour |
 
-For the duration of the spell, a passage appears at a point within range that you can see, on a wooden, wall, or stone surface (such as a wall, ceiling, or floor) of your choice. Choose the opening' \*\*s dimensions: up to 3 meters wide, 6 meters tall, and 20 meters deep. The passage doesn' \*\*t create instability in the structure surrounding it.
+For the duration of the spell, a passage appears at a point within range that you can see, on a wooden, wall, or stone surface (such as a wall, ceiling, or floor) of your choice. Choose the opening' \*\*s dimensions: up to 1 meter wide, 2 meters tall, and 6 meters deep. The passage doesn' \*\*t create instability in the structure surrounding it.
 
 When the opening disappears, any creature or object still in the passage created by the spell is safely ejected to the nearest unoccupied space next to the surface where you cast the spell.
 
@@ -10722,6 +11069,26 @@ For each additional Action you dedicate to casting the spell, you can choose to 
 If you spend 1 Magic Point in casting the spell, the tendril becomes poisonous and if it hits causes 2 additional Poison damage.
 
 **For each Magic Critical Success** obtained in the Magic Check, the spell creates an additional tendril.
+
+### Plane Shift
+
+| **List**: | Invocation |
+| --- | --- |
+| **Level**: | 7, Legendary |
+| **Time**: | 1 Action |
+| **Range**: | Touch |
+| **Duration**: | Instantaneous |
+| **Component**: | a forked metal rod attuned to the destination plane (worth 250 gp) |
+
+You and up to eight willing creatures holding hands in a circle are transported to a different plane of existence. You can specify a general destination, such as the Bronze City or the Golden Colosseum.
+
+Alternatively, if you know the sequence of symbols of a teleportation circle on another plane, this spell can take you to that circle. If the circle is too small to hold all the creatures you transported, the excess creatures appear in the nearest free spaces around it.
+
+You can use this spell to banish an unwilling creature to another plane. Choose a creature within range and make a melee spell attack against it. On a hit, the creature must succeed on a Fortitude Saving Throw or be transported to a random location on the plane you specified. A creature transported in this way must find its own way back to your current plane of existence.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can transport two additional creatures or increase the precision of the arrival.
+
+**NOTE**: this spell is watched over by Lynx, who actively hunts down any caster who abuses planar travel.
 
 ### Plant Growth
 
@@ -10776,7 +11143,7 @@ The creature is limited in the actions it can perform by the nature of its new f
 | --- | --- |
 | **Level**: | 9, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
 You utter a word of power that forces one creature you can see within range to die instantly. If the creature you choose has 100 Hit Points or fewer, it dies. Otherwise, the spell has no effect.
@@ -10787,7 +11154,7 @@ You utter a word of power that forces one creature you can see within range to d
 | --- | --- |
 | **Level**: | 8, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 minute |
 
 You speak a word of power that can overwhelm the mind of one creature you can see within range. If the target has 150 Hit Points or fewer, it is stunned for 2d4 rounds. Otherwise, the spell has no effect.
@@ -10833,8 +11200,8 @@ This spell is a minor magical trick that novice spellcasters use for practice. Y
 
 - You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, a faint musical note, or an odd odor.
 - You instantaneously light or snuff out a candle, a torch, or a small campfire.
-- You instantaneously clean or soil an object no larger than 1 meter on a side.
-- You chill, warm, or flavor up to 1 cubic meter of nonliving material for 1 hour.
+- You instantaneously clean or soil an object no larger than 30 cm on a side.
+- You chill, warm, or flavor up to a 30 cm cube of nonliving material for 1 hour.
 - You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.
 - You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.
 
@@ -10999,7 +11366,7 @@ All nonmagical food and drink within a 3-meter-radius sphere centered on a point
 | --- | --- |
 | **Level**: | 1, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 minute |
 
 A black beam of debilitating energy shoots from your finger toward a creature within range. Make a ranged spell attack against the target. On a hit, the target, when attacking with a weapon that uses Strength as a modifier, will roll twice for damage taking the lower result until the end of the spell. A creature cannot be affected by more than one Ray of Enfeeblement per day.
@@ -11012,10 +11379,10 @@ A black beam of debilitating energy shoots from your finger toward a creature wi
 | --- | --- |
 | **Level**: | 0, Common |
 | **Time**: | 1 Action |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
-A frigid beam of blue light strikes a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 10 meters until the start of your next turn.
+A frigid beam of blue light strikes a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 3 meters until the start of your next turn.
 
 You can increase the spell' \*\*s damage by 1d8 when you reach MP 5, MP 11, and MP 17, but it costs 2 Actions to cast it empowered and 2 Magic Points. You also need to have taken Magic Adept a number of times equal to the enhancements you want to apply.
 
@@ -11181,6 +11548,25 @@ The caster gains 2 Temporary Hit Points for each point of Magic Proficiency poss
 The unmodified scores of physical characteristics (Strength, Dexterity, and Constitution) if lower than 2 become 2.
 
 For the entire duration of the spell, the caster is no longer able to cast spells.
+
+### Resurrection
+
+| **List**: | Necromancy |
+| --- | --- |
+| **Level**: | 7, Legendary |
+| **Time**: | 1 hour |
+| **Range**: | Touch |
+| **Duration**: | Instantaneous |
+
+You come into contact with a creature that has been dead for no more than a century, that did not die of old age, and that is not undead. If the creature' \*\*s soul is free and willing, the creature returns to life with all its Hit Points.
+
+This spell closes all mortal wounds and restores every missing part of the body. Bringing a creature back to life, however, imposes a heavy toll: the creature suffers a -4 penalty to all Attack Rolls, Saving Throws, and Skill Checks. Each time the creature completes a night' \*\*s rest, the penalty decreases by 1 until it disappears.
+
+The spell cannot bring back to life creatures that died of old age, nor create a new soul if the original is not free or is unwilling to return.
+
+**For each Magic Critical Success** obtained in the Magic Check, the resurrected creature suffers no penalty, or it can be brought back to life even if it died longer ago (up to 1,000 years per critical success).
+
+**NOTE**: only a Patron or a caster of very high level and Trait score can cast this spell.
 
 ### Reverse Gravity
 
@@ -11435,7 +11821,7 @@ A sudden loud ringing noise, very intense, erupts from a point of your choice wi
 
 An invisible barrier of magical force appears to protect you. Until the beginning of your next round, you have a +1 bonus to Defense and take no damage from the first Arcane dart and Eldritch Blast that hits you in the round.
 
-If cast by spending 1 Magic Point, the Defense bonus increases to +2, and the casting time becomes a Reaction. By spending 2 Magic Points, in addition to the previous modifications, the target becomes any creature within 6 meters.
+If cast by spending 1 Magic Point, the Defense bonus increases to +2, and the casting time becomes a Reaction. By spending 1 Magic Point, in addition to the previous modifications, the target becomes any creature within 6 meters.
 
 **For each Critical Magical Success** obtained in the Magic Check, you increase the duration by 1 round.
 
@@ -11588,7 +11974,7 @@ You give the semblance of life and Intelligence to a corpse at range, chosen by 
 | --- | --- |
 | **Level**: | 3, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | Self (30-meter radius) |
+| **Range**: | Self (9-meter radius) |
 | **Duration**: | 10 minutes |
 
 You imbue plants within 9 m of you with sentience and limited mobility, giving them the ability to communicate with you and follow simple commands. You can question plants about events that occurred in the spell' \*\*s area within the last day, gaining information about creatures that have passed, weather, and other circumstances. You can also transform difficult terrain caused by plant growth (such as bushes and thick underbrush) into ordinary terrain for the duration of the spell.
@@ -11682,19 +12068,19 @@ So, for example, you could shape a large stone into a weapon, idol, or coffin, o
 - **Spell List**:: Earth
 - **Level**:: 5, Uncommon - Very Rare
 - **Casting Time**:: 2 Actions
-- **Range**:: 150 meters
+- **Range**:: 45 meters
 - **Duration**:: Instantaneous
 
-This spell transforms any type of natural rock into an equal volume of mud. Magical stone is not affected by the spell. The spell affects up to 2 cubes of 10x10x10 meters. The depth of mud created cannot exceed 10 meters. Creatures unable to fly, levitate, or otherwise free themselves from the mud sink up to their waist or chest; such creatures are restrained and the terrain becomes doubly difficult. Creatures large enough to walk on the bottom of the mud pool can wade through the area as difficult terrain.
+This spell transforms any type of natural rock into an equal volume of mud. Magical stone is not affected by the spell. The spell affects up to 2 cubes of 3x3x3 meters. The depth of mud created cannot exceed 3 meters. Creatures unable to fly, levitate, or otherwise free themselves from the mud sink up to their waist or chest; such creatures are restrained and the terrain becomes doubly difficult. Creatures large enough to walk on the bottom of the mud pool can wade through the area as difficult terrain.
 
-If Stone to Mud is cast on the ceiling of a cave or tunnel, the mud falls to the floor and spreads out in a pool 3 meters deep. The falling mud and the resulting landslide inflict 8d6 bludgeoning damage to anyone caught directly beneath the area if they don' \*\*t halve the damage with a Reflex Saving Throw.
+If Stone to Mud is cast on the ceiling of a cave or tunnel, the mud falls to the floor and spreads out in a pool 1 meter deep. The falling mud and the resulting landslide inflict 8d6 bludgeoning damage to anyone caught directly beneath the area if they don' \*\*t halve the damage with a Reflex Saving Throw.
 
 Castles and large stone buildings are generally immune to the effects of the spell, as Stone to Mud doesn' \*\*t reach deep enough to undermine the foundations. However, smaller buildings often rest on foundations shallow enough to be damaged or even destroyed by the spell' \*\*s effects.
 
 The mud remains until a Dispel Magic or Mud to Stone spell is successfully used, which restores its substance, but not necessarily its form. Natural evaporation turns the mud into normal ground over several days depending on exposure to sun, wind, and natural drying.
 If a creature is in the mud when the Mud to Stone spell is cast, it can make a Reflex Saving Throw to free itself; otherwise, a Fortitude Saving Throw with Strength at DC 26 is required or 30 damage is taken to break the stone.
 
-**For each Magic Critical Success** obtained in the Magic Check, you affect an additional 10x10x10 meter cube.
+**For each Magic Critical Success** obtained in the Magic Check, you affect an additional 3x3x3 meter cube.
 
 ### Stoneskin
 
@@ -12249,7 +12635,7 @@ This spell grants the ability to move across any liquid surface (such as water, 
 | --- | --- |
 | **Level**: | 2, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 hour |
 
 You conjure a mass of thick, sticky webbing at a point of your choice within range. For the duration, the webs fill a 10-meter-radius sphere from the designated point. The webs are difficult terrain and lightly obscure their area.
@@ -12362,991 +12748,6 @@ You create a magical zone that guards against deception in a 3-meter radius sphe
 
 Next to each spell is indicated the Rarity and level of the spell.
 
-| **ABJURATION** |
-| --- |
-| Resistance, Common, 0 |
-| Alarm, Common, 1 |
-| Lesser Protection from Energy, Rare, 1 |
-| Mage Armor, Uncommon, 1 |
-| Remove Fear, Common, 1 |
-| Sanctuary, Common, 1 |
-| Arcane Lock, Common, 2 |
-| Close Portal, Rare, 2 |
-| Protection from Poison, Uncommon, 2 |
-| Warding Bond, Common, 2 |
-| Counterspell, Common, 3 |
-| Dispel Magic, Common, 3 |
-| Glyph of Warding, Common, 3 |
-| Magic Circle, Common, 3 |
-| Nondetection, Uncommon, 3 |
-| Protection from Energy, Common, 3 |
-| Remove Curse, Common, 3 |
-| Banishment, Common, 4 |
-| Freedom of Movement, Common, 4 |
-| Life Bubble, Uncommon, 4 |
-| Private Sanctum, Very Rare, 4 |
-| Dispel Evil and Good, Rare, 5 |
-| Greater Dispel Magic, Rare, 5 |
-| Forbiddance, Uncommon, 6 |
-| Globe of Invulnerability, Common, 6 |
-| Guards and Wards, Uncommon, 6 |
-| Symbol, Uncommon, 7 |
-| Anti-Magic Field, Rare, 8 |
-| Holy Aura, Common, 8 |
-| Mind Blank, Uncommon, 8 |
-| Imprisonment, Rare, 9 |
-| Prismatic Wall, Rare, 9 |
-| **AIR** |
-| Shocking Grasp, Common, 0 |
-| Elemental Weapon, Very Rare, 1 |
-| Feather Fall, Common, 1 |
-| Fog Cloud, Common, 1 |
-| Jump, Common, 1 |
-| Thunderwave, Common, 1 |
-| Glitterdust, Uncommon, 2 |
-| Gust of Wind, Common, 2 |
-| Levitate, Common, 2 |
-| Call Lightning, Common, 3 |
-| Fly, Common, 3 |
-| Lightning Bolt, Common, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Water Breathing, Common, 3 |
-| Wind Wall, Uncommon, 3 |
-| Air Walk, Uncommon, 4 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Life Bubble, Uncommon, 4 |
-| Conjure Elemental, Rare, 5 |
-| Chain Lightning, Rare, 6 |
-| Wind Walk, Uncommon, 6 |
-| Control Weather, Very Rare, 8 |
-| **ANIMALS AND PLANTS** |
-| Piercing Tendrils, Uncommon, 0 |
-| Poison Spray, Uncommon, 0 |
-| Shillelagh, Common, 0 |
-| Animal Friendship, Uncommon, 1 |
-| Entangle, Common, 1 |
-| Grease, Common, 1 |
-| Purify Food and Drink, Common, 1 |
-| Speak with Animals, Common, 1 |
-| Animal Messenger, Common, 2 |
-| Spike Growth, Common, 2 |
-| Barkskin, Common, 2 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Conjure Mount, Common, 2 |
-| Goodberry, Common, 2 |
-| Kyrin' \*\*s Acorn Barrage, Uncommon, 2 |
-| Locate Animals or Plants, Uncommon, 2 |
-| Pass without Trace, Common, 2 |
-| Web, Common, 2 |
-| Conjure Animals, Uncommon, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Plant Growth, Uncommon, 3 |
-| Speak with Plants, Rare, 3 |
-| Sticks to Snakes, Uncommon, 3 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Giant Insect, Uncommon, 4 |
-| Polymorph, Common, 4 |
-| Animal Barrier, Rare, 5 |
-| Antilife Shell, Uncommon, 5 |
-| Awaken, Rare, 5 |
-| Insect Plague, Rare, 5 |
-| Kyrin' \*\*s Chestnut Barrage, Very Rare, 5 |
-| Reincarnate, Rare, 5 |
-| Tree Stride, Rare, 5 |
-| Transport via Plants, Very Rare, 6 |
-| Wall of Thorns, Uncommon, 6 |
-| True Polymorph, Rare, 9 |
-| **CONJURATION** |
-| Acid Splash, Common, 0 |
-| Create Beer, Rare, 0 |
-| Mage Hand, Common, 0 |
-| Floating Disk, Common, 1 |
-| Invisible Cook, Common, 1 |
-| Create Pit, Uncommon, 2 |
-| Greater Blessing, Uncommon, 2 |
-| Misty Step, Rare, 2 |
-| Spiritual Weapon, Common, 2 |
-| Create Food and Water, Common, 3 |
-| Supreme Blessing, Rare, 3 |
-| Black Tentacles, Uncommon, 4 |
-| Dimension Door, Common, 4 |
-| Teleportation Circle, Uncommon, 5 |
-| Blade Barrier, Common, 6 |
-| Instant Summons, Rare, 6 |
-| Sunbeam, Uncommon, 6 |
-| Word of Retreat, Rare, 6 |
-| Limited Wish, Very Rare, 7 |
-| Magnificent Mansion, Legendary, 7 |
-| Teleport, Common, 7 |
-| Maze, Rare, 8 |
-| Wish, Legendary, 9 |
-| **DIVINATION** |
-| Guidance, Common, 0 |
-| True Strike, Common, 0 |
-| Comprehend Languages, Common, 1 |
-| Detect Poison and Disease, Uncommon, 1 |
-| Know Traits, Legendary, 1 |
-| Augury, Common, 2 |
-| Comprehend Writings, Uncommon, 2 |
-| Detect Plants, Uncommon, 2 |
-| Detect Thoughts, Rare, 2 |
-| Find Traps, Common, 2 |
-| Locate Object, Common, 2 |
-| See Invisibility, Common, 2 |
-| Clairvoyance, Common, 3 |
-| Tongues, Common, 3 |
-| Arcane Eye, Common, 4 |
-| Locate Creature, Common, 4 |
-| Commune, Rare, 5 |
-| Commune with Nature, Very Rare, 5 |
-| Legend Lore, Common, 5 |
-| Scrying, Rare, 5 |
-| Telepathic Bond, Rare, 5 |
-| Divination, Rare, 6 |
-| Find the Path, Uncommon, 6 |
-| Speak with Creatures, Rare, 6 |
-| Stone Tell, Rare, 6 |
-| True Seeing, Rare, 6 |
-| Foresight, Uncommon, 9 |
-| **EARTH** |
-| Mending, Common, 0 |
-| Eithne' \*\*s Mud Ball, Uncommon, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Kyrin' \*\*s Earth Reading, Uncommon, 2 |
-| Pass without Trace, Common, 2 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Meld into Stone, Common, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Stone Shape, Common, 4 |
-| Stoneskin, Uncommon, 4 |
-| Conjure Elemental, Rare, 5 |
-| Passwall, Uncommon, 5 |
-| Stone to Mud - Mud to Stone, Uncommon - Very Rare, 5 |
-| Flesh to Stone - Stone to Flesh, Uncommon - Rare, 6 |
-| Move Earth, Uncommon, 6 |
-| Stone Tell, Rare, 6 |
-| Transport via Plants, Very Rare, 6 |
-| Earthquake, Very Rare, 8 |
-| Meteor Swarm, Legendary, 9 |
-| **ENCHANTMENT** |
-| Finger, Rare, 0 |
-| Vicious Mockery, Common, 0 |
-| Bane, Common, 1 |
-| Charm Person, Common, 1 |
-| Command, Common, 1 |
-| Heroism, Uncommon, 1 |
-| Hideous Laughter, Uncommon, 1 |
-| Sleep, Common, 1 |
-| Calm Emotions, Common, 2 |
-| Enthrall, Common, 2 |
-| Hold Person, Common, 2 |
-| Suggestion, Rare, 2 |
-| Zone of Truth, Uncommon, 2 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Compulsion, Uncommon, 4 |
-| Confusion, Common, 4 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Greater Hold Person, Uncommon, 4 |
-| Dominate Person, Uncommon, 5 |
-| Geas, Rare, 5 |
-| Hold Monster, Common, 5 |
-| Modify Memory, Very Rare, 5 |
-| Mass Suggestion, Very Rare, 6 |
-| Antipathy/Sympathy, Rare, 8 |
-| Contagious Confusion, Very Rare, 8 |
-| Dominate Monster, Uncommon, 8 |
-| Feeblemind, Rare, 8 |
-| Irresistible Dance, Legendary, 8 |
-| Power Word Stun, Uncommon, 8 |
-| Power Word Kill, Rare, 9 |
-| **EVOCATION** |
-| Cattalm' \*\*s Slap, Uncommon, 1 |
-| Dancing Lights, Uncommon, 1 |
-| Darkness, Common, 1 |
-| Eldritch Blast, Common, 1 |
-| Guiding Bolt, Uncommon, 1 |
-| Luminescence, Uncommon, 1 |
-| Searing Smite, Rare, 1 |
-| Unseen Servant, Common, 1 |
-| Laydel' \*\*s Tear, Very Rare/Common, 2 |
-| Prayer, Uncommon, 3 |
-| Shimmering Smite, Uncommon, 2 |
-| Blinding Smite, Rare, 3 |
-| Daylight, Common, 3 |
-| Sending, Common, 3 |
-| Tiny Hut, Uncommon, 3 |
-| Faithful Hound, Rare, 4 |
-| Secret Chest, Rare, 4 |
-| Arcane Hand, Uncommon, 5 |
-| Hallow, Rare, 5 |
-| Wall of Force, Common, 5 |
-| Wall of Stone, Common, 5 |
-| Circle of Death, Very Rare, 6 |
-| Contingency, Uncommon, 6 |
-| Heroes' \*\* Feast, Uncommon, 6 |
-| Arcane Sword, Rare, 7 |
-| Prismatic Spray, Rare, 7 |
-| Sunburst, Rare, 8 |
-| **FIRE** |
-| Produce Flame, Common, 0 |
-| Burning Wave, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Fire Bolt, Common, 1 |
-| Fire Master, Uncommon, 2 |
-| Flame Blade, Common, 2 |
-| Flamethrower, Rare, 2 |
-| Flaming Sphere, Common, 2 |
-| Glitterdust, Uncommon, 2 |
-| Heat Metal, Uncommon, 2 |
-| Scorching Ray, Common, 2 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Fireball, Common, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Fire Shield, Uncommon, 4 |
-| Wall of Fire, Common, 4 |
-| Conjure Elemental, Rare, 5 |
-| Flame Strike, Common, 5 |
-| Delayed Blast Fireball, Rare, 7 |
-| Fire Storm, Rare, 7 |
-| Incendiary Cloud, Rare, 8 |
-| Meteor Swarm, Legendary, 9 |
-| **HEALING** |
-| Cure Wounds, Common, 1 |
-| Aid, Uncommon, 2 |
-| Lesser Restoration, Common, 2 |
-| Prayer of Healing, Common, 2 |
-| Remove Disease, Common, 2 |
-| Blessing of Life, Rare, 3 |
-| Destroy Undead, Uncommon, 3 |
-| Neutralize Poison, Common, 3 |
-| Revivify, Very Rare, 3 |
-| Vigor, Rare, 4 |
-| Greater Restoration, Uncommon, 5 |
-| Heal, Rare, 6 |
-| Mass Heal, Legendary, 9 |
-| **ILLUSION** |
-| Color Spray, Common, 1 |
-| Disguise Self, Common, 1 |
-| Illusory Script, Common, 1 |
-| Silent Image, Common, 1 |
-| Ventriloquism, Common, 1 |
-| Arcanist' \*\*s Magic Aura, Uncommon, 2 |
-| Blur, Common, 2 |
-| Invisibility, Common, 2 |
-| Magic Mouth, Common, 2 |
-| Mirror Image, Common, 2 |
-| Silence, Common, 2 |
-| Circle of Invisibility, Uncommon, 3 |
-| Fear, Uncommon, 3 |
-| Hypnotic Pattern, Common, 3 |
-| Major Image, Common, 3 |
-| Phantom Steed, Common, 3 |
-| Greater Invisibility, Uncommon, 4 |
-| Hallucinatory Terrain, Uncommon, 4 |
-| Phantasmal Killer, Uncommon, 4 |
-| Creation, Rare, 5 |
-| Dream, Uncommon, 5 |
-| Mislead, Uncommon, 5 |
-| Seeming, Uncommon, 5 |
-| Programmed Illusion, Uncommon, 6 |
-| Arcane Mirage, Rare, 7 |
-| Project Image, Uncommon, 7 |
-| Weird, Rare, 9 |
-| **INVOCATION** |
-| Divine Favor, Uncommon, 1 |
-| Branding Smite, Common, 2 |
-| Shatter, Common, 2 |
-| Forcecage, Rare, 6 |
-| Divine Word, Very Rare, 7 |
-| **NECROMANCY** |
-| Chill Touch, Common, 0 |
-| Cry of Pain, Rare, 1 |
-| False Life, Common, 1 |
-| Ray of Enfeeblement, Common, 1 |
-| Aid, Uncommon, 2 |
-| Blindness/Deafness, Common, 2 |
-| Death Ray, Rare, 2 |
-| Gentle Repose, Uncommon, 2 |
-| Inflict Wounds, Common, 2 |
-| Animate Dead, Common, 3 |
-| Apparent Death, Uncommon, 3 |
-| Bestow Curse, Uncommon, 3 |
-| Greater Blindness/Deafness, Uncommon, 3 |
-| Revivify, Very Rare, 3 |
-| Speak with Dead, Rare, 3 |
-| Vampiric Touch, Rare, 3 |
-| Blight, Uncommon, 4 |
-| Death Ward, Uncommon, 4 |
-| Contagion, Uncommon, 5 |
-| Create Undead, Uncommon, 6 |
-| Eyebite, Very Rare, 6 |
-| Finger of Death, Rare, 6 |
-| Harm, Uncommon, 6 |
-| Magic Jar, Very Rare, 6 |
-| **TRANSMUTATION** |
-| Message, Common, 0 |
-| Expeditious Retreat, Uncommon, 1 |
-| Longstrider, Very Rare, 1 |
-| Alter Self, Uncommon, 2 |
-| Catnap, Legendary, 2 |
-| Clumsiness, Rare, 2 |
-| Darkvision, Common, 2 |
-| Enhanced Ability, Common, 2 |
-| Enlarge/Reduce, Common, 2 |
-| Knock, Common, 2 |
-| Magic Weapon, Common, 2 |
-| Rope Trick, Common, 2 |
-| Spider Climb, Uncommon, 2 |
-| Blink, Uncommon, 3 |
-| Gaseous Form, Uncommon, 3 |
-| Haste, Uncommon, 3 |
-| Slow, Uncommon, 3 |
-| Fabricate, Common, 4 |
-| Animate Objects, Common, 5 |
-| Telekinesis, Uncommon, 5 |
-| Disintegrate, Uncommon, 6 |
-| Restser' \*\*s Furious Transformation, Very Rare, 6 |
-| Etherealness, Rare, 7 |
-| Regenerate, Legendary, 7 |
-| Reverse Gravity, Rare, 7 |
-| Sequester, Rare, 7 |
-| Statue, Rare, 7 |
-| Glibness, Rare, 8 |
-| Shapechange, Rare, 9 |
-| Time Stop, Very Rare, 9 |
-| **WATER** |
-| Ray of Frost, Common, 0 |
-| Create or Destroy Water, Common, 1 |
-| Cure Wounds, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Fog Cloud, Common, 1 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Neutralize Poison, Common, 3 |
-| Sleet Storm, Very Rare, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Water Breathing, Common, 3 |
-| Water Walk, Common, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Control Water, Common, 4 |
-| Fire Shield, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Cloudkill, Rare, 5 |
-| Cone of Cold, Common, 5 |
-| Conjure Elemental, Rare, 5 |
-| Freezing Sphere, Rare, 6 |
-| Wall of Ice, Common, 6 |
-| Control Weather, Very Rare, 8 |
-| **UNIVERSAL** |
-| Arcane Mark, Common, 0 |
-| Druidcraft, Uncommon, 0 |
-| Ljust' \*\*s Tear, Uncommon, 0 |
-| Minor Illusion, Common, 0 |
-| Prestidigitation, Common, 0 |
-| Sacred Flame, Common, 0 |
-| Shield, Common, 0 |
-| Thaumaturgy, Uncommon, 0 |
-| Arcane dart, Common, 1 |
-| Bless, Common, 1 |
-| CTRLC+CTRLV, Very Rare, 1 |
-| Detect Magic, Common, 1 |
-| Identify, Common, 1 |
-| Lesser Bestow Curse, Common, 1 |
-| Light, Common, 1 |
-| Read Magic, Common, 1 |
-| Bless Water, Common, 2 |
-| Continual Flame, Legendary, 2 |
-
-## Spells by Level
-
-Listed are spells in order by level and alphabetically. See Chapter Magic Item Generation (page ) to generate random Tomes.
-
-| **Level 0 - Cantrips** |
-| --- |
-| Acid Splash, Common, 0 |
-| Arcane Mark, Common, 0 |
-| Aura of Purity, Unknown, 0 |
-| Chill Touch, Common, 0 |
-| Create Beer, Rare, 0 |
-| Druidcraft, Uncommon, 0 |
-| Efrem' \*\*s Blessings, Unknown, 0 |
-| Finger, Rare, 0 |
-| Guidance, Common, 0 |
-| Ledyal' \*\*s Blessing, Unknown, 0 |
-| Ljust' \*\*s Tear, Uncommon, 0 |
-| Mage Hand, Common, 0 |
-| Mending, Common, 0 |
-| Message, Common, 0 |
-| Minor Illusion, Common, 0 |
-| Piercing Tendrils, Uncommon, 0 |
-| Poison Spray, Uncommon, 0 |
-| Prestidigitation, Common, 0 |
-| Produce Flame, Common, 0 |
-| Ray of Frost, Common, 0 |
-| Resistance, Common, 0 |
-| Sacred Flame, Common, 0 |
-| Shield, Common, 0 |
-| Shillelagh, Common, 0 |
-| Shocking Grasp, Common, 0 |
-| Thaumaturgy, Uncommon, 0 |
-| True Strike, Common, 0 |
-| Vicious Mockery, Common, 0 |
-| **Level 1** |
-| Alarm, Common, 1 |
-| Animal Friendship, Uncommon, 1 |
-| Arcane dart, Common, 1 |
-| Bane, Common, 1 |
-| Bless, Common, 1 |
-| Burning Wave, Common, 1 |
-| Cattalm' \*\*s Slap, Uncommon, 1 |
-| Charm Person, Common, 1 |
-| Color Spray, Common, 1 |
-| Command, Common, 1 |
-| Comprehend Languages, Common, 1 |
-| Create or Destroy Water, Common, 1 |
-| Cry of Pain, Rare, 1 |
-| CTRLC+CTRLV, Very Rare, 1 |
-| Cure Wounds, Common, 1 |
-| Dancing Lights, Uncommon, 1 |
-| Darkness, Common, 1 |
-| Detect Magic, Common, 1 |
-| Detect Poison and Disease, Uncommon, 1 |
-| Disguise Self, Common, 1 |
-| Divine Favor, Uncommon, 1 |
-| Eithne' \*\*s Mud Ball, Uncommon, 1 |
-| Eldritch Blast, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Entangle, Common, 1 |
-| Expeditious Retreat, Uncommon, 1 |
-| False Life, Common, 1 |
-| Feather Fall, Common, 1 |
-| Fire Bolt, Common, 1 |
-| Floating Disk, Common, 1 |
-| Fog Cloud, Common, 1 |
-| Grease, Common, 1 |
-| Guiding Bolt, Uncommon, 1 |
-| Heroism, Uncommon, 1 |
-| Hideous Laughter, Uncommon, 1 |
-| Identify, Common, 1 |
-| Illusory Script, Common, 1 |
-| Invisible Cook, Common, 1 |
-| Jump, Common, 1 |
-| Know Traits, Legendary, 1 |
-| Lesser Bestow Curse, Common, 1 |
-| Lesser Protection from Energy, Rare, 1 |
-| Light, Common, 1 |
-| Longstrider, Very Rare, 1 |
-| Luminescence, Uncommon, 1 |
-| Mage Armor, Uncommon, 1 |
-| Purify Food and Drink, Common, 1 |
-| Ray of Enfeeblement, Common, 1 |
-| Read Magic, Common, 1 |
-| Remove Fear, Common, 1 |
-| Sanctuary, Common, 1 |
-| Searing Smite, Rare, 1 |
-| Silent Image, Common, 1 |
-| Sleep, Common, 1 |
-| Speak with Animals, Common, 1 |
-| Thunderwave, Common, 1 |
-| Unseen Servant, Common, 1 |
-| Ventriloquism, Common, 1 |
-| **Level 2** |
-| Aid, Uncommon, 2 |
-| Alter Self, Uncommon, 2 |
-| Animal Messenger, Common, 2 |
-| Arcane Lock, Common, 2 |
-| Arcanist' \*\*s Magic Aura, Uncommon, 2 |
-| Augury, Common, 2 |
-| Barkskin, Common, 2 |
-| Bless Water, Common, 2 |
-| Blindness/Deafness, Common, 2 |
-| Blur, Common, 2 |
-| Branding Smite, Common, 2 |
-| Calm Emotions, Common, 2 |
-| Catnap, Legendary, 2 |
-| Close Portal, Rare, 2 |
-| Clumsiness, Rare, 2 |
-| Comprehend Writings, Uncommon, 2 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Conjure Mount, Common, 2 |
-| Continual Flame, Legendary, 2 |
-| Create Pit, Uncommon, 2 |
-| Darkvision, Common, 2 |
-| Death Ray, Rare, 2 |
-| Detect Plants, Uncommon, 2 |
-| Detect Thoughts, Rare, 2 |
-| Enhanced Ability, Common, 2 |
-| Enlarge/Reduce, Common, 2 |
-| Enthrall, Common, 2 |
-| Find Traps, Common, 2 |
-| Fire Master, Uncommon, 2 |
-| Flame Blade, Common, 2 |
-| Flamethrower, Rare, 2 |
-| Flaming Sphere, Common, 2 |
-| Gentle Repose, Uncommon, 2 |
-| Glitterdust, Uncommon, 2 |
-| Goodberry, Common, 2 |
-| Greater Blessing, Uncommon, 2 |
-| Gust of Wind, Common, 2 |
-| Heat Metal, Uncommon, 2 |
-| Hold Person, Common, 2 |
-| Inflict Wounds, Common, 2 |
-| Invisibility, Common, 2 |
-| Knock, Common, 2 |
-| Kyrin' \*\*s Acorn Barrage, Uncommon, 2 |
-| Kyrin' \*\*s Earth Reading, Uncommon, 2 |
-| Laydel' \*\*s Tear, Very Rare/Common, 2 |
-| Lesser Restoration, Common, 2 |
-| Levitate, Common, 2 |
-| Locate Animals or Plants, Uncommon, 2 |
-| Locate Object, Common, 2 |
-| Magic Mouth, Common, 2 |
-| Magic Weapon, Common, 2 |
-| Mirror Image, Common, 2 |
-| Misty Step, Rare, 2 |
-| Pass without Trace, Common, 2 |
-| Prayer of Healing, Common, 2 |
-| Protection from Poison, Uncommon, 2 |
-| Remove Disease, Common, 2 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Rope Trick, Common, 2 |
-| Scorching Ray, Common, 2 |
-| See Invisibility, Common, 2 |
-| Shatter, Common, 2 |
-| Shimmering Smite, Uncommon, 2 |
-| Silence, Common, 2 |
-| Spider Climb, Uncommon, 2 |
-| Spike Growth, Common, 2 |
-| Spiritual Weapon, Common, 2 |
-| Suggestion, Rare, 2 |
-| Warding Bond, Common, 2 |
-| Web, Common, 2 |
-| Zone of Truth, Uncommon, 2 |
-| **Level 3** |
-| Animate Dead, Common, 3 |
-| Apparent Death, Uncommon, 3 |
-| Bestow Curse, Uncommon, 3 |
-| Blessing of Life, Rare, 3 |
-| Blinding Smite, Rare, 3 |
-| Blink, Uncommon, 3 |
-| Call Lightning, Common, 3 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Circle of Invisibility, Uncommon, 3 |
-| Clairvoyance, Common, 3 |
-| Conjure Animals, Uncommon, 3 |
-| Counterspell, Common, 3 |
-| Create Food and Water, Common, 3 |
-| Daylight, Common, 3 |
-| Destroy Undead, Uncommon, 3 |
-| Dispel Magic, Common, 3 |
-| Fear, Uncommon, 3 |
-| Fireball, Common, 3 |
-| Fly, Common, 3 |
-| Gaseous Form, Uncommon, 3 |
-| Glyph of Warding, Common, 3 |
-| Greater Blindness/Deafness, Uncommon, 3 |
-| Haste, Uncommon, 3 |
-| Hypnotic Pattern, Common, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Lightning Bolt, Common, 3 |
-| Magic Circle, Common, 3 |
-| Major Image, Common, 3 |
-| Meld into Stone, Common, 3 |
-| Nondetection, Uncommon, 3 |
-| Phantom Steed, Common, 3 |
-| Plant Growth, Uncommon, 3 |
-| Prayer, Uncommon, 3 |
-| Protection from Energy, Common, 3 |
-| Remove Curse, Common, 3 |
-| Neutralize Poison, Common, 3 |
-| Revivify, Very Rare, 3 |
-| Sending, Common, 3 |
-| Sleet Storm, Very Rare, 3 |
-| Slow, Uncommon, 3 |
-| Speak with Dead, Rare, 3 |
-| Speak with Plants, Rare, 3 |
-| Sticks to Snakes, Uncommon, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Supreme Blessing, Rare, 3 |
-| Tiny Hut, Uncommon, 3 |
-| Tongues, Common, 3 |
-| Vampiric Touch, Rare, 3 |
-| Water Breathing, Common, 3 |
-| Water Walk, Common, 3 |
-| Wind Wall, Uncommon, 3 |
-| **Level 4** |
-| Air Walk, Uncommon, 4 |
-| Arcane Eye, Common, 4 |
-| Banishment, Common, 4 |
-| Black Tentacles, Uncommon, 4 |
-| Blight, Uncommon, 4 |
-| Compulsion, Uncommon, 4 |
-| Confusion, Common, 4 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Control Water, Common, 4 |
-| Death Ward, Uncommon, 4 |
-| Dimension Door, Common, 4 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Fabricate, Common, 4 |
-| Faithful Hound, Rare, 4 |
-| Fire Shield, Uncommon, 4 |
-| Freedom of Movement, Common, 4 |
-| Giant Insect, Uncommon, 4 |
-| Greater Hold Person, Uncommon, 4 |
-| Greater Invisibility, Uncommon, 4 |
-| Hallucinatory Terrain, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Life Bubble, Uncommon, 4 |
-| Locate Creature, Common, 4 |
-| Phantasmal Killer, Uncommon, 4 |
-| Polymorph, Common, 4 |
-| Private Sanctum, Very Rare, 4 |
-| Secret Chest, Rare, 4 |
-| Stone Shape, Common, 4 |
-| Stoneskin, Uncommon, 4 |
-| Vigor, Rare, 4 |
-| Wall of Fire, Common, 4 |
-| **Level 5** |
-| Animate Objects, Common, 5 |
-| Animal Barrier, Rare, 5 |
-| Antilife Shell, Uncommon, 5 |
-| Arcane Hand, Uncommon, 5 |
-| Awaken, Rare, 5 |
-| Cloudkill, Rare, 5 |
-| Commune, Rare, 5 |
-| Commune with Nature, Very Rare, 5 |
-| Cone of Cold, Common, 5 |
-| Conjure Elemental, Rare, 5 |
-| Contagion, Uncommon, 5 |
-| Creation, Rare, 5 |
-| Dispel Evil and Good, Rare, 5 |
-| Dominate Person, Uncommon, 5 |
-| Dream, Uncommon, 5 |
-| Flame Strike, Common, 5 |
-| Geas, Rare, 5 |
-| Greater Dispel Magic, Rare, 5 |
-| Greater Restoration, Uncommon, 5 |
-| Hallow, Rare, 5 |
-| Hold Monster, Common, 5 |
-| Insect Plague, Rare, 5 |
-| Kyrin' \*\*s Chestnut Barrage, Very Rare, 5 |
-| Legend Lore, Common, 5 |
-| Mislead, Uncommon, 5 |
-| Modify Memory, Very Rare, 5 |
-| Passwall, Uncommon, 5 |
-| Reincarnate, Rare, 5 |
-| Scrying, Rare, 5 |
-| Seeming, Uncommon, 5 |
-| Stone to Mud - Mud to Stone, Uncommon - Very Rare, 5 |
-| Telekinesis, Uncommon, 5 |
-| Telepathic Bond, Rare, 5 |
-| Teleportation Circle, Uncommon, 5 |
-| Tree Stride, Rare, 5 |
-| Wall of Force, Common, 5 |
-| Wall of Stone, Common, 5 |
-| **Level 6** |
-| Blade Barrier, Common, 6 |
-| Chain Lightning, Rare, 6 |
-| Circle of Death, Very Rare, 6 |
-| Contingency, Uncommon, 6 |
-| Create Undead, Uncommon, 6 |
-| Disintegrate, Uncommon, 6 |
-| Divination, Rare, 6 |
-| Eyebite, Very Rare, 6 |
-| Find the Path, Uncommon, 6 |
-| Finger of Death, Rare, 6 |
-| Flesh to Stone - Stone to Flesh, Uncommon - Rare, 6 |
-| Forbiddance, Uncommon, 6 |
-| Forcecage, Rare, 6 |
-| Freezing Sphere, Rare, 6 |
-| Globe of Invulnerability, Common, 6 |
-| Guards and Wards, Uncommon, 6 |
-| Harm, Uncommon, 6 |
-| Heal, Rare, 6 |
-| Heroes' \*\* Feast, Uncommon, 6 |
-| Instant Summons, Rare, 6 |
-| Magic Jar, Very Rare, 6 |
-| Mass Suggestion, Very Rare, 6 |
-| Move Earth, Uncommon, 6 |
-| Programmed Illusion, Uncommon, 6 |
-| Restser' \*\*s Furious Transformation, Very Rare, 6 |
-| Speak with Creatures, Rare, 6 |
-| Stone Tell, Rare, 6 |
-| Sunbeam, Uncommon, 6 |
-| Transport via Plants, Very Rare, 6 |
-| True Seeing, Rare, 6 |
-| Wall of Ice, Common, 6 |
-| Wall of Thorns, Uncommon, 6 |
-| Wind Walk, Uncommon, 6 |
-| Word of Retreat, Rare, 6 |
-| **Level 7** |
-| Arcane Mirage, Rare, 7 |
-| Arcane Sword, Rare, 7 |
-| Delayed Blast Fireball, Rare, 7 |
-| Divine Word, Very Rare, 7 |
-| Etherealness, Rare, 7 |
-| Fire Storm, Rare, 7 |
-| Limited Wish, Very Rare, 7 |
-| Magnificent Mansion, Legendary, 7 |
-| Prismatic Spray, Rare, 7 |
-| Project Image, Uncommon, 7 |
-| Regenerate, Legendary, 7 |
-| Reverse Gravity, Rare, 7 |
-| Sequester, Rare, 7 |
-| Statue, Rare, 7 |
-| Symbol, Uncommon, 7 |
-| Teleport, Common, 7 |
-| **Level 8** |
-| Anti-Magic Field, Rare, 8 |
-| Antipathy/Sympathy, Rare, 8 |
-| Contagious Confusion, Very Rare, 8 |
-| Control Weather, Very Rare, 8 |
-| Dominate Monster, Uncommon, 8 |
-| Earthquake, Very Rare, 8 |
-| Feeblemind, Rare, 8 |
-| Glibness, Rare, 8 |
-| Holy Aura, Common, 8 |
-| Incendiary Cloud, Rare, 8 |
-| Irresistible Dance, Legendary, 8 |
-| Maze, Rare, 8 |
-| Mind Blank, Uncommon, 8 |
-| Power Word Stun, Uncommon, 8 |
-| Sunburst, Rare, 8 |
-| **Level 9** |
-| Foresight, Uncommon, 9 |
-| Imprisonment, Rare, 9 |
-| Mass Heal, Legendary, 9 |
-| Meteor Swarm, Legendary, 9 |
-| Power Word Kill, Rare, 9 |
-| Prismatic Wall, Rare, 9 |
-| Shapechange, Rare, 9 |
-| Time Stop, Very Rare, 9 |
-| True Polymorph, Rare, 9 |
-| Weird, Rare, 9 |
-| Wish, Legendary, 9 |
-
----
-
-# Optional - Iconic Abilities
-
-> Life has become immeasurably better since I have been forced to stop taking it seriously. (Daniel Day Lewis)
-
-These abilities represent the pinnacle of a character, not intended as the final abilities of the 20th level, but as abilities tied to the way of roleplaying, to the type of character that has been created and developed. These abilities should only be given to characters who have been taken from first to at least the 15th level; it is a recognition to the player.
-
-Each character can have only one iconic ability, an ability that distinguishes heroes, capable of actions at the limit and beyond human. Players are encouraged to create new Iconic Abilities based on character development.
-
-### A Light Against the Darkness
-
-**Suggested Requirements**: Patron Ljust, Sumkjr
-
-Once a day you emit sacred light around you for 60 minutes that gives you +1d6 to Saving Throws and Attack Rolls against Devotees and Followers not of your Patron. You can channel the light 1 time per day and all creatures who are Followers or Devotees of other Patrons within 10 meters of you must make a Fortitude Saving Throw at DC 10 + sum of Traits in common with the Patron + Wisdom or be stunned for 2d6 rounds.
-
-### The Smith
-
-**Suggested Requirements**: skill in metalworking
-
-Your abilities to work with weapons and armor are legendary.
-Any armor you make encumbers and weighs as a lower category; weapons do damage of a higher dice category.
-
-### The Oracle of War
-
-**Suggested Requirements**: master melee fighting
-
-Every weapon in your hands is lethal. The weapon die doubles as does the damage caused by Strength. E.g. a longsword does 2d8 damage and if you have Strength +3 the total damage becomes 2d8+6
-
-### The Fearless Hero
-
-**Suggested Requirements**: brave and resolute
-
-Once per adversary you can ignore (for 1d4 rounds) the conditions that afflict you as a Reaction.
-
-### Mindmaster
-
-**Suggested Requirements**: an adventurous life managed with intelligence and cold blood
-
-You can use the score in a mental Ability Score (Intelligence, Wisdom, or Charisma) instead of a physical one (Strength, Dexterity, Constitution) for all checks.
-
-### On a Pale Saurovall
-
-**Suggested Requirements**: not fear death, having killed many opponents
-
-You are the closest thing to death your enemies will ever see.
-When you kill an enemy all opponents (who can have seen the scene) within 10m radius must make a Will Saving Throw with DC equal to your Attack Roll, cost one Reaction, or be affected as by the Fear spell. This ability can be used 3 times per day.
-
-### The Magical Fury
-
-**Suggested Requirements**: a life dedicated to explosive magic
-
-You are capable of unleashing hell with magic. The difficulty (DC) of each of your spells increases by 2, when you make a Magic Check you roll 3d6 more and ignore 2 dice rolled.
-
-### The Shadow
-
-**Suggested Requirements**: a life dedicated to hiding and surprising enemies
-
-Three times a day you can teleport onto the shadow of another creature within 30 meters. Cost 1 Reaction.
-
-### The Mother
-
-**Suggested Requirements**: spent more time in animal form than your own
-
-You have the innate ability to leave footprints of any animal, compatible with your size, even if you are not transformed. You can speak with any animal as if you were always under the effect of the Speak with Animals spell.
-
-### The Dead
-
-**Suggested Requirements**: a life always on the brink of death
-
-Three times a day when your Hit Points drop below 1, with a Reaction Action you recover 3d12 Hit Points. This ability can be used even when Hit Points are negative or you should be directly dead.
-
-### The Hunter
-
-**Suggested Requirements**: a life dedicated to hunting and pursuing
-
-Your Survival checks have a +2d6 bonus. The first hit against an opponent automatically gets 2 criticals.
-
----
-
-# Cosmology
-
-> It' \*\*s easier to dominate those who believe in nothing (The Neverending Story, Gmork)
-
-You believe that there is one God. Good! Even the demons believe that—and shudder! (James the Just 2:19)
-
->>> **The Patrons**: In OBSS, deities are different from traditional gods in roleplaying games.
-
-The deities, the Patrons, love getting their hands dirty, involving themselves in the affairs of the creatures who worship them; for them it is a constant contest to gain more believers, acolytes, and mortals who resemble them in their Traits.
-
-The Patrons were created as a \hrefhttps://www.merriam-webster.com/dictionary/paroxysmparoxysm of the mortal spirit, where everything is an excess. Like spirits freed from Pandora' \*\*s box, their sole purpose is to drive their Traits toward total dominion, making them the most common and pervasive among all creatures, especially the most powerful.
-
-In the beginning was nothingness, which contained everything within itself.
-
-The Energy of the Patrons of Genesis, springing from the most primordial urges, exploded in all its power without restraint.
-
-Manifested as two tongues of a single flame, Ljust and Calicante are the infinite source of infinite energy.
-
-Ljust is positive energy, warmth, light, life, and syntropy; Calicante is negative energy, icy hatred, destruction, death, and entropy.
-
-**Ljust** is the embodiment of all that light and life bring forth. She represents the purity of love, the protection of life, respect for others, curiosity for the new, the unyielding desire to improve, and the strength to fight courageously for the common good. She is the vital surge of change, the chaos that evolves without destroying.
-
-**Calicante** is the representation of darkness, hatred, rage, and violence. Calicante is vengeance and cold destruction; he holds no care for any living form, but rather uses them, exploits them, and only occasionally tolerates their existence. He takes sadistic delight in suffering. He is the entropy that annihilates and finds pleasure in doing so.
-
-**Atmos** is the witness, he who marks the passage of time and transcribes every deed on Earth and among the Patrons of Genesis. An entity born of creation to forestall absolute destruction. He watches over and records the works of the Genesis Patrons, the deities who brought forth creation.
-
-A fourth being was present, whose true name never reached us, but whom we know as the *Omniessence*, the firstborn of the Genesis Patrons.
-
-The Firstborn of the Genesis Patrons, wandering inquisitively throughout the cosmos, arrived on Earth and was captured, by means still unknown, by the Freten Corporation.
-Captured, torn to pieces, and wired into machines to siphon his eternal energy. How this was achieved remains one of history' \*\*s deepest unsolved mysteries.
-
-When Freten' \*\*s first reactor went online, a *breach* tore open; thus the Genesis Patrons discovered what had occurred, and Calicante' \*\*s wrath was boundless and absolute.
-
-His will and fury were so overwhelming that Ljust could not intervene in time, unable to halt the indiscriminate slaughter of innocents and the near destruction of an entire world.
-
-What took place during that fateful year can still be seen in the ruins and desolation covering the face of the Earth.
-
-Ljust finally succeeded, through supreme sacrifice, in placating Calicante, who recalled his destructive manifestations.
-
-The death of the first Patron tore open countless rifts and fractures in reality—Portals leading to other worlds and foreign planes. Portals that opened and closed continuously, shifting location without warning. In each of these Portals lingered a fragment of their slain child.
-
-Yet the dismemberment of the Omniessence did not scatter only raw energy through the breaches: the consciousness and spirit of the Firstborn shattered into twenty-six primordial fragments, which fell like invisible dust across all of the Earth, taking deep root in the souls of mortal creatures. Thus were born the **26 Traits**: sparks of the original divine essence harbored within the hearts of the living. When a mortal manifests, cultivates, and elevates one of these Traits, their soul begins to resonate at the exact metaphysical frequency of the divine fragment they carry within, inevitably drawing the attention, resonance, and craving of the kindred Patron.
-
-Ljust and Calicante chose to turn our world, Earth, into their cosmic playground, where they would entertain their future divine offspring, the Patrons.
-
-By mutual agreement, they begot a Patron to oversee these breaches: an entity capable of perceiving, opening, and sealing them. Thus was created **Lynx**, the Guardian of Portals.
-
-Lynx watches over the cosmic void, planar pathways, and the portals that—fueled by the perpetual clash of chaos and order, light and dark—fracture the boundary between Earth and the Beyond.
-
-Lynx senses them, tracks their appearance and fading, and traverses the non-space to seal the most dangerous breaches, though for every portal closed, another tears open. Lynx stripped the Magic Lists of planar travel spells to shield Earth and the younger Patrons from outer horrors.
-
-Lynx is both guardian and jailer of the world.
-
-Atmos, anxious for the balance of Earth, channeled the primordial energies of the Genesis Patrons to forge a power capable of checking future deities.
-
-The first created by Atmos, with Ljust' \*\*s aid and Calicante' \*\*s contribution, was **Gradh**, Patron of Humanity (and all thinking races), sworn to defend mortals against foreign horrors and overbearing Patrons. Gradh reconciles within himself the genesis dualism: Ljust' \*\*s instinct to heal, guard, and nurture, and Calicante' \*\*s relentless thirst for vengeance and battle.
-
-He charges headlong into combat, protects the weak, and defends life, yet hesitates not to unleash devastating fury against tyrants who torment innocents. Gradh mingles freely among ordinary folk, feeling out of place both in divine courts and among common mortals—Human among Patrons, Patron among Humans. He is the guardian who protects us from the gods, the true child of Earth and the Genesis Patrons.
-
-The tongues of divine power were too raw and chaotic for Atmos to master alone. Drawing upon the unrefined essence of the Genesis Patrons, he fashioned other entities—the Second Coming—each carrying varying reflections of Ljust and Calicante. These Patrons proved less transcendent and more *human*, born of raw emotion. They whisper to rulers, establish faiths, and maneuver mortal pawns who petition their favor.
-
-Other spirits traced their origin directly to the First Coming or the cataclysmic wake of the early upheavals: entities shaped by the anguish of the earth, primordial wrath, or ancient forces predating Atmos' \*\*s craftsmanship. Still others arose as direct echoes of the Omniessence' \*\*s death, personifying the harsh realities of survival.
-
-In this uneasy peace, Patrons pursue a single grand obsession: making their Traits dominant over all others, ensuring as many mortals as possible reflect their nature.
-
-Should a Patron intervene directly with catastrophic force, they risk provoking Gradh' \*\*s wrath or Atmos' \*\*s decree. Yet through subtle signs, curses, and mortal champions, their influence permeates nature and civilized lands alike.
-
-From this divine friction arise strange mutations, unnatural blights, and cursed lands where nothing grows, while mortal rulers sell their allegiances to deities simply to survive another day.
-
-## The Judgment of the Hundred Years and the Year of Magical Darkness
-
-Every hundred years, the divine balance is weighed: Atmos summons the Patrons to evaluate whose Traits have flourished most across the world. The Patron whose Traits dominate the mortal sphere is granted greater planar authority for the ensuing century.
-
-During the year preceding the Judgment, magical anomalies multiply, divine rivalries intensify, and mortal champions are pushed into decisive conflicts that echo far beyond their personal destinies.
-
-## Patrons
-
-> Conan: What gods do you pray to?
-
-Subotai: I pray to the four winds... and you?
-
-Conan: To Crom... but I seldom pray to him, he doesn' \*\*t listen. (Conan the Barbarian, 1982 film)
-
-As the body without the spirit is dead, so faith without deeds is dead. (James the Just 2:26. Editor' \*\*s note: Referring to Trait scores linked to the Patron...)
-
-All creatures, even those who do not wield magic, feel the subtle pull of these Patrons.
-
-Relationship with a Patron does not stem from blind worship, but from **spiritual affinity**: the Patron recognizes and **claims** the character according to their dominant Trait (the highest-scored Trait among the initial five). A character does not freely choose their claiming Patron.
-
-As characters grow through adventures, deepening their Traits, they feel more keenly the Patron' \*\*s presence and granted gifts.
-
-One need not swear formal allegiance, nor be a Follower or Devotee, to receive powers: the bond of kinship exists in one' \*\*s very nature.
-
-A Patron rewards mortals whose lives reflect their Traits, granting boons in recognition of this alignment. The powers listed under *Traits in Common* are cumulative and apply solely to the claiming Patron. Unless noted otherwise, each power is usable once per day and costs 2 Actions. When a spell is granted as a Patron power, it manifests without Magic Checks or armor penalties.
-
-Each **Patron favors one or more energy forms**: a Follower may channel these energy forms in their spellcasting at base Magic Point cost. A Devotee' \*\*s spells actively manifest using one of the Patron' \*\*s energy forms. Furthermore, each Patron lists *Privileged Lists* (p. ), in which Followers and Devotees gain casting advantages.
-
-Energy forms are categorized as positive, neutral, or negative. Every Patron possesses a metaphysical **Polarity**—positive, neutral, or negative—indicated on their profile. **This is not a simplistic moral judgment**: a neutral Patron can be fiercely protective, and a positive Patron can be terrifyingly demanding.
-
-A neutral Patron is not inherently evil: their power represents balance, synthesis, or cosmic realities (earth, stone, metals, planar void) outside the moral dialectic of Ljust and Calicante. For game effects distinguishing positive and negative energy, a Follower or Devotee of a neutral Patron chooses upon formal allegiance whether to channel positive or negative energy; this choice remains permanent while bound to that Patron.
-
-A Patron' \*\*s entry details their **Manifestation**: the dramatic visual and sensory phenomenon occurring when a character acts in extraordinary alignment with the Patron' \*\*s Traits. This display is atmospheric and imposing, leaving witnesses in awe, and typically awards an immediate check in a Trait linked to the Patron. One need not be a Devotee; an epic deed honoring the Trait suffices.
-
-The entry also notes the Patron' \*\*s **Preferred Weapon**. Wielding it confers no innate bonus unless the character takes the The Patron is my Weapon Feat (p. ); the choice is an expression of personal devotion.
-
-Under the preferred weapon lies the Patron' \*\*s **Rule**: the spiritual taboo and behavioral code that a Devotee strives to uphold. Straying from this path triggers the consequences outlined in the Dissonances Table.
-
-A character may formally choose to bind themselves to their claiming Patron. With at least **2 distinct Traits** in common, they may become a **Devotee**; with at least **1 Trait** in common, they may become a **Follower**. Formal adherence is optional and mutually exclusive: one cannot be both Follower and Devotee, nor belong to two Patrons at once. The listed **Advantage** applies solely to Devotees.
-
-For the Genesis Patrons (**Ljust** and **Calicante**), special rules apply: one can only become their Follower or Devotee with at least **4 distinct Traits in common**, one of which must be the **dominant Trait**.
-
->> **Devotees and Followers**: Becoming a Devotee or Follower is entirely your choice. It should be embraced as a rich roleplaying opportunity, never as a mechanical straitjacket. Being a Devotee does not mean surrendering your free will; rather, it reflects a character who has found an echo of their deepest ideals in a higher power.
-
-### Dissonances and Straying from the Path
-
-A Devotee accepts the Patron' \*\*s Rule as a sacred compact. A **dissonance** is a significant departure from that code. It is never a mechanical failure on the player' \*\*s part, nor is it purely negative: it often arises from genuine crisis of conscience, moral growth, rebellion, or tragic necessity.
-
-Dissonances do not bind Followers (who have taken no sacred vow), unless the player voluntarily chooses to explore them. They are narrative catalysts designed to dramatize the tension between mortal agency and divine expectation. The Game Master must never use them punitively, but rather to present compelling dramatic crossroads.
-
-**Dissonance Degrees Table**
-
-| **Minor**: Oversight, momentary doubt, impulsive contradiction. Manifests as an ominous sign, an uneasy dream, or divine silence. No mechanical penalty. The player may mark a check in the Trait that guided the choice; the scene remains purely narrative. |
-| --- |
-| **Significant**: Deliberate choice violating the Rule out of conscience, fear, or pressing need. The Patron temporarily withdraws the Devotee Advantage (retaining Trait-based powers) and sends a challenge, vision, or emissary. The character chooses whether to seek atonement, evolve, or accept the breach. |
-| **Profound**: Repeated violations, public defiance, or grave harm inflicted on the Patron' \*\*s core cause. The Patron suspends divine boons and calls forth a Character Crisis. The character may seek reconciliation, alter their Traits (potentially altering their claiming Patron), or formally renounce the bond. This crossroads deepens the story rather than halting it. |
-| **Severance**: Outright renunciation, betrayal of the sacred cause, or cosmic breach. The Patron withdraws completely. The character loses formal standing and may proceed without divine ties or alter their dominant Trait to be claimed anew. This is not a punishment, but a profound transformation. |
-
-**Mechanical Consequences of Severance**: In the event of Severance, the character loses all powers granted by the Patron (including Trait-based tiers) at the following dawn. They retain all mundane capabilities, mundane items, and Feats not tied to the Patron. Until a new Patron claims them, they receive no divine powers; once their Traits evolve and a new Patron claims them, powers resume under normal rules.
-
-**Positive Straying**: A breach can be profoundly heroic: a Devotee of Tàhil sparing an innocent, a Devotee of Orlaith defying a corrupt order, or a Devotee of Sumkjr telling a falsehood to protect a child. The Patron may respond with tests or estrangement, yet the character gains a Trait check in their emergent virtue, potentially drawing the gaze of a more noble deity.
-
-**Coercion and Force Majeure**: Deeds forced upon a character through mental domination, magical compulsion, or overwhelming force majeure do not constitute a dissonance: deities weigh the soul' \*\*s genuine intent.
-
-**Table Safety**: Dissonances remain optional narrative tools. If any divine taboo touches a player' \*\*s personal boundary, it should be rewritten during Session Zero. The Game Master always consults the player before transforming a dramatic moment into a mechanical dissonance, employing the group' \*\*s safety tools described in Safety and well-being at the table (p. ).
-
-**Energy - Elements Table**
-
 | **Positive** (+1) | **Neutral** (0) | **Negative** (-1) |
 | --- | --- | --- |
 | Pos. Energy | Fire | Neg. Energy |
@@ -13378,7 +12779,7 @@ Her patience is not passivity, but the stubborn strength of one who continues to
 - **Ability Score**(Devotee): Wisdom or Charisma
 - **Guide Trait**: Compassionate; **Complementary Traits**: Stubborn, Courageous, Extroverted, Altruistic, Loyal, Patient
 - **Manifestation**: golden light floods the spellcaster.
-- **Sum of Traits in common at 5 points**: you can cast the Light spell as a Reaction, 3 times a day
+- **Sum of Traits in common at 5 points**: you can cast the Light spell as a Reaction, 3 times a day. While the light is active, a hostile creature within 3 meters has -1 to Attack Rolls against you.
 - **Sum of Traits in common at 10 points**: you gain a +2 to Fortitude Saving Throws
 - **Sum of Traits in common at 15 points**: an armor of light protects you, you gain a +2 to all Saving Throws and Defense, the effect is permanent.
 - **Sum of Traits in common at 20 points**: you can cast the Sunbeam spell. 1 time per day.
@@ -13419,10 +12820,10 @@ His selfishness is Ambitious and Arrogant: Calicante wants everything to belong 
 - **Ability Score**: Strength or Dexterity
 - **Guide Trait**: Ambitious; **Complementary Traits**: Dishonest, Vindictive, Cynical, Dissolute, Arrogant, Greedy
 - **Manifestation**: sword dripping with black blood
-- **Sum of Traits in common at 5 points**: You can cast the Darkness spell. Once a day
+- **Sum of Traits in common at 5 points**: You can cast the Darkness spell. Once a day. For 1 minute you can see through magical darkness, including that which you create.
 - **Sum of Traits in common at 10 points**: Your weapon is shrouded in shadow. You gain a +2 to Attack Roll and +1d4 damage from Void for 2d6 rounds, Once a day.
 - **Sum of Traits in common at 15 points**: You create 4 Void darts, each dart does 2d6 damage, hits automatically within 18 meters. Once a day.
-- **Sum of Traits in common at 20 points**: You create a zone of protective energy around you within a 3-meter radius, you halve all damage you receive, it is not possible to recover Hit Points in the area. Duration 10 consecutive minutes, 1 time per day.
+- **Sum of Traits in common at 20 points**: You create a zone of protective energy around you within a 3-meter radius, you halve all damage (the halving applies only once, before DR and resistances, and does not stack with other percentage reductions) you receive, it is not possible to recover Hit Points in the area. Duration 10 consecutive minutes, 1 time per day.
 - **Polarity: Negative**: Negative Energy, Void
 - **Advantage**: +2 ST against Enchantment List
 - **Privileged Magic Lists**: Fire, Necromancy
@@ -13477,12 +12878,12 @@ His solitude is a consequence of his role as guardian, not an additional Trait. 
 - **Ability Score**: Dexterity or Intelligence
 - **Guide Trait**: Stubborn; **Complementary Traits**: Courageous, Cynical, Uncompromising, Vindictive, Extroverted, Vain
 - **Manifestation**: as if the panorama no longer had a horizon
-- **Sum of Traits in common at 5 points**: Once a day you can perform an extra Move Action
+- **Sum of Traits in common at 5 points**: Once a day you can perform an extra Move Action and ignore difficult terrain for that movement. You also sense the direction of the nearest Portal within 1 km.
 - **Sum of Traits in common at 10 points**: You can cast Dimension Door once per day
 - **Sum of Traits in common at 15 points**: You can cast the spell Banishment, once per day, DC 30.
 - **Sum of Traits in common at 20 points**: You can teleport for 500km per day (even multiple teleports or teleported subjects as long as the total sum does not exceed 500km)
 - **Polarity: Neutral**: Fire, Electricity
-- **Advantage**: You are considered one size larger when others try to move or push you
+- **Advantage**: You are considered one size larger when others try to move or push you. You have +2 to Defense against pushes, trips, and grapples.
 - **Privileged Magic Lists**: Conjuration, Water
 - **Preferred Weapon**: Short Sword
 - **Rule**: Do not leave an unexplored environment
@@ -13510,7 +12911,7 @@ Gradh is Vain and Arrogant in his certainty that he can defend what he loves, bu
 - **Ability Score**: Strength
 - **Guide Trait**: Courageous; **Complementary Traits**: Vain, Arrogant, Kind, Envious, Loyal, Suspicious
 - **Manifestation**: two spirals, one black as shadow and one bright as a spark, surround your weapon intertwining
-- **Sum of Traits in common at 5 points**: You can cast the spell Cure Wounds from 3 Magic Points, but it causes you 1d6 damage. Once per day
+- **Sum of Traits in common at 5 points**: You can cast the spell Cure Wounds from 3 Magic Points, but it causes you 1d6 damage. Once per day. For 1 minute, your next attack against a fiend or an undead deals +1d6 damage.
 - **Sum of Traits in common at 10 points**: For 10 consecutive minutes, you have a bonus of +1d6 to Reflex and Fortitude Saving Throws. Once per day.
 - **Sum of Traits in common at 15 points**: You emit an aura that grants all your companions within a 3-meter radius a +2 to Saving Throws. Once per day, for 30 consecutive minutes
 - **Sum of Traits in common at 20 points**: You cast the spell Fireball. The spell causes 60 negative energy damage. DC 25 Reflex to halve. Twice per day
@@ -13573,9 +12974,9 @@ Belevon' \*\*s compassion, patience, and altruism are often a mask: he knows how
 - **Sum of Traits in common at 5 points**: You can cast the spell Prestidigitation, 3 times per day.
 - **Sum of Traits in common at 10 points**: You acquire the ability to cast the spell Major Image once per day.
 - **Sum of Traits in common at 15 points**: You can cast the spell Phantasmal Killer. Once per day
-- **Sum of Traits in common at 20 points**: By touching an object, you learn in broad terms the history of who created it. Once per day. Costs 3 Actions.
+- **Sum of Traits in common at 20 points**: By touching an object, you learn in broad terms the history of who created it and of its last owners. Once per day. For 1 minute you sense the direction of its current owner. Costs 3 Actions.
 - **Polarity: Neutral**: Fire, Sound
-- **Advantage**: See Lucky Feat
+- **Advantage**: You gain the Lucky Feat for free. If you already have it, you may use it one additional time per day.
 - **Privileged Magic Lists**: Illusion
 - **Preferred Weapon**: Light spear
 - **Rule**: Haggle on the price whether buying or selling
@@ -13602,8 +13003,8 @@ Cattalm is in no hurry: he lets calamity mature and chaos do the work for him. H
 - **Ability Score**: Strength
 - **Guide Trait**: Cynical; **Complementary Traits**: Arrogant, Ambitious, Uncompromising, Dissolute, Suspicious, Patient
 - **Manifestation**: the rumble of thunder
-- **Sum of Traits in common at 5 points**: Through your weapons, you weaken the designated opponent. Following a critical hit, you can increase the fatigue by one level. Once per day as a Reaction.
-- **Sum of Traits in common at 10 points**: Your touch putrefies food (up to 50kg/Encumbrance 10) and water (a cube with a 10m edge). Once per day
+- **Sum of Traits in common at 5 points**: Through your weapons, you weaken the designated opponent. Following a critical hit, once per day you can also deal +1d6 Void damage to a nonmagical structure or object. Following a critical hit, you can increase the fatigue by one level. Once per day as a Reaction.
+- **Sum of Traits in common at 10 points**: Your touch putrefies food (up to 50kg/Encumbrance 10) and water (a cube with a 10m edge). In addition, you can deal 2d6 Void damage to a living creature you touch; Fortitude Saving Throw DC 10 + Sum of Common Traits halves. Once per day
 - **Sum of Traits in common at 15 points**: Your gaze blinds with anger. You cast the spell Confusion, but the only possible result is that the targets attack random subjects. DC 25. Once per day
 - **Sum of Traits in common at 20 points**: You cast the spell Cone of Cold 60 damage, but the damage is from Void. DC 25. Once per day
 - **Polarity: Negative**: Negative Energy, Void
@@ -13636,7 +13037,7 @@ Efrem is Loyal to nature and Patient in defending it. His Caution may make him I
 - **Manifestation**: spirals of leaves wrap around the weapon
 - **Sum of Traits in common at 5 points**: Your touch makes non-magical animals docile. Will Saving Throw 20 to resist. 3 times per day. Cost 2 Actions.
 - **Sum of Traits in common at 10 points**: You gain a +1d6 to all Survival checks made in a natural environment.
-- **Sum of Traits in common at 15 points**: You can cast the spell Goodberry once per day. Each berry heals 1d6 Hit Points and removes non-magical diseases or poisons.
+- **Sum of Traits in common at 15 points**: You can cast the spell Goodberry once per day. Create a number of berries equal to your level; the berries last 24 hours. Each berry heals 1d6 Hit Points and removes non-magical diseases or poisons.
 - **Sum of Traits in common at 20 points**: Your touch is that of the master. You can tame even magical creatures like Aberrations or Dragons that you touch. Will Saving Throw DC 30. Once per day. Cost 2 Actions
 - **Polarity: Neutral**: Electricity, Sound
 - **Advantage**: +1d6 to Handle Animal
@@ -13665,7 +13066,7 @@ Erondil compassionately protects the works entrusted to his care and is loyal to
 - **Sum of Traits in common 5 points**: You no longer fear falls. You can cast the spell Feather Fall 3 times per day, only on yourself.
 - **Sum of Traits in common at 10 points**: Your touch shapes stone. You can cast the spell Passwall once per day.
 - **Sum of Traits in common at 15 points**: You can hurl the spell Lightning Bolt from your hands. Reflex Saving Throw DC 30 to halve. Cost 2 Actions.
-- **Sum of Traits in common at 20 points**: You are able to create a very deep pit (1km) beneath your opponent (size up to large). Reflex Saving Throw 30 or fall every round for 100 meters. Once per day. After 1 minute, the pit closes with whoever is inside. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: You are able to create a very deep pit (1km) beneath your opponent (size up to large). If it fails, it takes 10d6 crushing damage and is buried; a Strength or Digging check DC 20 frees it. Flying or teleporting out ends the effect. If it succeeds, it remains on the surface. Reflex Saving Throw 30 or fall every round for 100 meters. Once per day. After 1 minute, the pit closes with whoever is inside. Cost 2 Actions.
 - **Polarity: Neutral**: Sound, Electricity
 - **Advantage**: Reduction 10 to Electricity damage
 - **Privileged Magic Lists**: Air, Earth
@@ -13698,7 +13099,7 @@ Gaya' \*\*s generosity appears when she shares the beauty of her works, and her 
 - **Ability Score**: Intelligence
 - **Guide Trait**: Altruistic; **Complementary Traits**: Kind, Suspicious, Cynical, Envious, Dishonest, Arrogant
 - **Manifestation**: spirals of fire and water envelop the caster
-- **Sum of Traits in common at 5 points**: You can create up to 5 liters of water or 1 liter of good quality liquor. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 5 points**: You can create up to 5 liters of water or 1 liter of good quality liquor. Once per day. You can also purify up to 5 liters of nonmagical water and make a spoiled ration edible. Cost 2 Actions.
 - **Sum of Traits in common at 10 points**: Your metabolism does not fear cold. You resist magical cold damage and are immune to natural cold.
 - **Sum of Traits in common at 15 points**: You can breathe underwater as you breathe air. You resist non-magical fire damage
 - **Sum of Traits in common at 20 points**: You generate a rain of fire. You cast the spell Flame Strike, DC 25 once per day. You resist magical fire damage.
@@ -13805,11 +13206,11 @@ Nethergal is patient in gathering information and stubborn in completing every m
 - **Guide Trait**: Extroverted; **Complementary Traits**: Curious, Stubborn, Vain, Vindictive, Arrogant, Patient
 - **Manifestation**: cascade of feathers, a goose in flight
 - **Sum of Traits in common at 5 points**: You can send a message of up to 144 characters to a subject you can see within 50 meters without being heard/seen. Once per hour. Cost 1 Action. The subject must understand the language used.
-- **Sum of Traits in common at 10 points**: By placing your hand on a book, you learn its contents as if you had read it. One book per week. You lose the knowledge thus acquired after a week. Time 1 round. The written language of the tome must be known.
+- **Sum of Traits in common at 10 points**: By placing your hand on a book, you learn its contents as if you had read it. Once per day; you retain the knowledge for one week, or permanently if you transcribe the information onto a suitable medium.. Time 1 round. The written language of the tome must be known.
 - **Sum of Traits in common at 15 points**: You can fly, like the homonymous spell, 1 hour per day. Cost 2 Actions.
 - **Sum of Traits in common at 20 points**: You understand all writing that is not magical or encoded.
 - **Polarity: Neutral**: Electricity, Sound
-- **Advantage**: you always know where magnetic north is
+- **Advantage**: you always know where magnetic north is and have +1d6 to Orientation checks; you never get lost in natural environments.
 - **Privileged Magic Lists**: Transmutation, Air
 - **Preferred Weapon**: Light crossbow
 - **Rule**: Do not destroy a book or letter
@@ -13861,10 +13262,10 @@ Behind his cheerfulness, Nihar hides envy of those who gain glory without effort
 - **Ability Score**: Intelligence
 - **Guide Trait**: Curious; **Complementary Traits**: Courageous, Compassionate, Vain, Envious, Greedy, Cruel
 - **Manifestation**: the sound of a toast or the uncorking of a bottle
-- **Sum of Traits in common at 5 points**: You can turn water into wine. One liter per day. Cost 2 Actions. 2 times per day.
+- **Sum of Traits in common at 5 points**: You can turn water into wine. One liter per day. Cost 2 Actions. 2 times per day. A creature that drinks your wine and converses with you for 10 minutes gains +1 to Entertain and Persuasion checks against you for 1 hour..
 - **Sum of Traits in common at 10 points**: An Immediate Action, you get a bonus of +2d6 to a Proficiency check in that round. 3 times per day.
-- **Sum of Traits in common at 15 points**: Your light weapon always causes critical damage when you hit. The bonus is always active.
-- **Sum of Traits in common at 20 points**: The delicacies you prepare are excellent. Anyone who fills up with a dish prepared by you recovers 2d6 Hit Points and is cured of even magical poisons. Max 6 people per day. 0.5 hours of preparation per person.
+- **Sum of Traits in common at 15 points**: The delicacies you prepare are excellent. Anyone who fills up with a dish prepared by you recovers 2d6 Hit Points and is cured of even magical poisons. Max 6 people per day. 0.5 hours of preparation per person.
+- **Sum of Traits in common at 20 points**: Your light weapon always causes critical damage when you hit. The bonus is always active.
 - **Polarity: Positive**: Positive Energy, Fire
 - **Advantage**: Damage Reduction 1 to non-magical damage (DR 1-magic)
 - **Privileged Magic Lists**: Enchantment, Divination
@@ -13895,7 +13296,7 @@ Orudjs' \*\*s compassion is an act that lets him win trust, while his impulsiven
 - **Ability Score**: Charisma
 - **Guide Trait**: Impulsive; **Complementary Traits**: Dissolute, Ambitious, Indecisive, Cruel, Compassionate, Dishonest
 - **Manifestation**: the sound of a deep and contagious laugh
-- **Sum of Traits in common at 5 points**: Your eloquence is already legendary. +2 to Entertain checks.
+- **Sum of Traits in common at 5 points**: Your eloquence is already legendary. +2 to Entertain checks. Once per day you can change your appearance as with the Disguise Self spell for 1 hour..
 - **Sum of Traits in common at 10 points**: You can cast Silent Image 3 times per day.
 - **Sum of Traits in common at 15 points**: Your eloquence is already legendary. +1d6 additional to Entertain checks. You can cast Major Image once per day.
 - **Sum of Traits in common at 20 points**: Your voice is persuasive. A creature, identified by you, that listens to you for at least one minute must make a Will Saving Throw DC 30 or be under the influence of Dominate Person/Monster. Once per day
@@ -13921,7 +13322,7 @@ Orlaith demands order and justice in public, but can be dissolute in private lif
 - **Ability Score**: Strength
 - **Guide Trait**: Vain; **Complementary Traits**: Uncompromising, Courageous, Stubborn, Dissolute, Vindictive, Curious
 - **Manifestation**: the image of a scale, unbalanced.
-- **Sum of Traits in common at 5 points**: You summon 1 mastiff that obeys your commands. Duration 1 minute. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 5 points**: You summon 1 spiritual mastiff that obeys your commands; it has Hit Points equal to 10 + your level, uses your Attack Roll, and can flank you in melee. Duration 1 minute. Once per day. Cost 2 Actions.
 - **Sum of Traits in common at 10 points**: A pair of handcuffs manifests around the wrists of the creature (maximum large size) within 27 meters. Reflex Saving Throw DC 25 to cancel. Cost 2 Actions. Once per day. Strength/Escape Artist DC 20 to free oneself.
 - **Sum of Traits in common at 15 points**: You create a beam of Light 27 meters long and a few centimeters wide. Each creature crossed takes 8d6 damage, DC 25 Reflex to halve. Once per day. Cost 2 Actions.
 - **Sum of Traits in common at 20 points**: Your hearing is only for the truth. Around you for 3 meters, including yourself, Zone of Truth is always active.
@@ -13949,12 +13350,12 @@ Rezh is patient in pursuing profit and may be indecisive only when every choice 
 - **Ability Score**: Intelligence
 - **Guide Trait**: Greedy; **Complementary Traits**: Indecisive, Ambitious, Envious, Cruel, Cynical, Patient
 - **Manifestation**: a sound of falling coins surrounds the caster
-- **Sum of Traits in common at 5 points**: You are an expert in coins and gems, no counterfeiter can deceive you. +1d6 to Awareness and related Knowledge checks.
+- **Sum of Traits in common at 5 points**: You are an expert in coins and gems, no counterfeiter can deceive you. +1d6 to Awareness and related Knowledge checks regarding treasures, coins, and gems. Touching an object you know its market value and whether it is counterfeit. related Knowledge checks.
 - **Sum of Traits in common at 10 points**: You use gems as receptacles. You can discharge a spell of 3rd level or lower into a gem, which must have a minimum value of 10gp x spell level. The gem preserves the spell for 6 hours. To activate the gem, you use 2 actions, and the spell it contains is executed, consuming the gem.
-- **Sum of Traits in common at 15 points**: You can pull out 1 gold coin from your pockets whenever you want. Max 10 gp per day. Cost 1 Action.
+- **Sum of Traits in common at 15 points**: You can pull out 1 gold coin from your pockets whenever you want. Max 10 gp per day. Once per day you sense the direction of the most valuable treasure within 1 km and know whether it is protected by a trap or a spell.. Cost 1 Action.
 - **Sum of Traits in common at 20 points**: Your armor is covered with golden sparkle and gems. You gain +4 to Defense and +2d6 Fortitude Saving Throw for 1 hour. Cost 2 Actions, once per day.
 - **Polarity: Negative**: Void, Electricity
-- **Advantage**: when you find a treasure, increase its value by 1\%
+- **Advantage**: when you find a treasure, increase its value by 10\%
 - **Privileged Magic Lists**: Abjuration
 - **Preferred Weapon**: Sickle
 - **Rule**: Do not leave a treasure unguarded
@@ -13981,7 +13382,7 @@ Shayalia' \*\*s patience is the patience with which she plans revenge at length;
 - **Ability Score**: Charisma
 - **Guide Trait**: Dissolute; **Complementary Traits**: Cynical, Cruel, Vindictive, Patient, Compassionate, Vain
 - **Manifestation**: the Devotee is wrapped in a black velvet cloak
-- **Sum of Traits in common at 5 points**: Preparation time for potions is halved. In addition, healing potions you brew restore +1d6 extra Hit Points. Healing spells also affect animals and plants.
+- **Sum of Traits in common at 5 points**: Preparation time for potions is halved. In addition, +1d6 to Nature Knowledge checks and you recognize plants and natural poisons at a glance. healing potions you brew restore +1d6 extra Hit Points. Healing spells also affect animals and plants.
 - **Sum of Traits in common at 10 points**: Your touch revitalizes nature. In addition, your plant and nature-based spells have their range and area increased by 50\%. Your healing spells act on natural animals and plants in a maximized way.
 - **Sum of Traits in common at 15 points**: From your palm, you secrete poison. Your touch, or through a melee weapon, conveys the poison. Fortitude Saving Throw DC 25 or -2 to Wisdom and Dexterity for 10 minutes, a poisoned subject cannot be poisoned again for 24 hours. Cost 1 Action.
 - **Sum of Traits in common at 20 points**: Your touch is life for nature. You can heal magical animals and plants. You are immune to natural poisons. +1d6 Knowledge Nature.
@@ -14019,12 +13420,12 @@ The Devotees of Sixiser are often necromancers surrounded by undead and other si
 - **Ability Score**: Wisdom
 - **Guide Trait**: Cautious; **Complementary Traits**: Indecisive, Uncompromising, Impulsive, Dishonest, Cynical, Suspicious
 - **Manifestation**: two hands surrounding, as if to hide, the caster' \*\*s head
-- **Sum of Traits in common at 5 points**: you acquire low-light vision up to 9 meters, or 18 meters if already present.
+- **Sum of Traits in common at 5 points**: you acquire low-light vision up to 9 meters, or 18 meters if already present. In darkness you cannot be surprised and you have +2 to Saving Throws against Fear..
 - **Sum of Traits in common at 10 points**: you see in darkness even magical within 9 meters. You automatically detect non-magical traps within 3 meters of you.
 - **Sum of Traits in common at 15 points**: By touching an object, you are able to understand all its magical and non-magical properties, even if it is cursed. 3 times per day.
 - **Sum of Traits in common at 20 points**: You are able to animate a creature dead for no more than a day as an undead with a Challenge Rating of 1 (like zombie/skeleton depending on the state). Once per day. Cost 2 Actions.
 - **Polarity: Negative**: Electricity, Negative Energy
-- **Advantage**: immune to natural diseases
+- **Advantage**: immune to natural diseases and have +2 to Saving Throws against magical diseases and poisons.
 - **Privileged Magic Lists**: Necromancy
 - **Preferred Weapon**: Scythe
 - **Rule**: Do not trust
@@ -14100,7 +13501,7 @@ Tàhil is dishonest because he never promises what he intends to grant, arrogant
 - **Manifestation**: a thunder sound
 - **Sum of Traits in common at 5 points**: You can add 1d6 to an Attack Roll. Once per day, before making the Attack Roll, as an Immediate Action.
 - **Sum of Traits in common at 10 points**: Three times per day, before making the Attack Roll, you can declare to hit. Immediate Action
-- **Sum of Traits in common at 15 points**: One of your hits that lands causes at least one Critical Hit.
+- **Sum of Traits in common at 15 points**: Once per round, one of your hits that lands causes at least one Critical Hit.
 - **Sum of Traits in common at 20 points**: The weapon' \*\*s Critical die increases by one size.
 - **Polarity: Negative**: Fire, Void
 - **Advantage**: Damage reduction from Light 10
@@ -14131,8 +13532,8 @@ Tazher is patient while waiting from the shadows and indecisive only until he ha
 - **Guide Trait**: Dishonest; **Complementary Traits**: Ambitious, Patient, Cynical, Indecisive, Arrogant, Cruel
 - **Manifestation**: the Devotee' \*\*s shadow comes to life moving the weapon
 - **Sum of Traits in common at 5 points**: You gain +2 to Stealth checks. You can hide even with light cover and without penalty if moving at half speed.
-- **Sum of Traits in common at 10 points**: Your Darkvision becomes 6 meters.
-- **Sum of Traits in common at 15 points**: as long as you walk over shadows or in the dark (darkness) you are invisible. You can still be detected with light or divination spells.
+- **Sum of Traits in common at 10 points**: Your Darkvision becomes 6 meters (or increases by 6 meters if you already have Darkvision). In darkness you see blood trails and recent footprints as if illuminated..
+- **Sum of Traits in common at 15 points**: Invisibility ends if you attack or cast a spell and resumes if you return to an area of shadow or darkness. As long as you walk over shadows or in the dark (darkness) you are invisible. You can still be detected with light or divination spells.
 - **Sum of Traits in common at 20 points**: Darkness is no longer a problem. You see in darkness, even magical darkness, as if it were day. When you are in a fully lit environment, you are dazzled with a -2 to Attack Rolls.
 - **Polarity: Negative**: Void, Cold
 - **Advantage**: Darkvision 3 meters
@@ -14163,7 +13564,7 @@ Thaft avoids danger whenever possible and prefers to observe before acting, but 
 - **Sum of Traits in common at 5 points**: Your touch is lethal to the undead. One of your touches inflicts 2d6 damage to an undead. Cost 2 Actions including the touch. Up to 3 times per day.
 - **Sum of Traits in common at 10 points**: Your touch soothes. Once per day you can remove Blindness or Deafness; in addition, with a touch you can stabilize a dying creature at 0 Hit Points and heal them for 1d6 Hit Points, 3 times per day. Cost 2 Actions. Cost 2 Actions.
 - **Sum of Traits in common at 15 points**: An undead, with CR lower than the sum of your Traits in common, must make a Fortitude Saving Throw DC 30 or be destroyed if touched by your hand. Cost 2 Actions.
-- **Sum of Traits in common at 20 points**: Kill the creature you touch. Will Saving Throw DC 30 or death. Once per week. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: Kill the creature you touch. Will Saving Throw DC 30 or death. Undead, constructs, and creatures immune to death effects are immune. Once per week. Cost 2 Actions.
 - **Polarity: Neutral**: Sound, Electricity
 - **Advantage**: Damage reduction 5 to Void and Light
 - **Privileged Magic Lists**: Necromancy, Animals and plants
@@ -14756,8 +14157,6 @@ Wearing and removing armor is an operation that requires time and attention; doi
 
 **Donning armor hastily** results in a -1 penalty to the Defense provided by the Armor and an additional +1 penalty to Basic Proficiency checks.
 
----
-
 # Goods and Services
 
 ## Wealth, Money, and Equipment
@@ -14998,7 +14397,7 @@ Depending on the type of campaign, additional items such as firearms or alchemic
 
 **Colony of Flesh-Eating Beetles**: 3 gp, this glass jar contains carnivorous flesh-eating beetles. The beetles must be fed at least 125 grams of meat daily or they will die. When released onto a dead organism, they devour its flesh in 1d4 days, leaving only bones. Flesh-eating beetles eat only dead flesh and cannot harm living creatures. Once released, the beetles cannot be put back into the jar.
 
-**Rope**. A rope, usually 60 meters long, is made of hemp, has 2 Hit Points, and can be broken by succeeding on a Fortitude Saving Throw with Strength with DC 19. The thick version has 6 Hit Points, DC 22.
+**Rope**. A rope, usually 18 meters long, is made of hemp, has 2 Hit Points, and can be broken by succeeding on a Fortitude Saving Throw with Strength with DC 19. The thick version has 6 Hit Points, DC 22.
 
 **Spider Silk Rope** (15 m): 10 gp, this spider silk rope has 8 Hit Points and can be broken with a Fortitude Saving Throw with Strength with DC 23.
 
@@ -15063,7 +14462,7 @@ Once applied, the poison retains potency for 1 minute before drying.
 
 If the character chooses to purchase their starting equipment, they can purchase a kit at the indicated price, which is generally more convenient than purchasing individual items separately.
 
-**Adventurer' \*\*s Kit (18 gp)**. Includes a backpack, a crowbar, a hammer, 10 pitons, 10 torches, a tinderbox, a bedroll, 10 days of rations, and a waterskin. The kit also includes 50 meters of hemp rope tied to the backpack.
+**Adventurer' \*\*s Kit (18 gp)**. Includes a backpack, a crowbar, a hammer, 10 pitons, 10 torches, a tinderbox, a bedroll, 10 days of rations, and a waterskin. The kit also includes 15 meters of hemp rope tied to the backpack.
 
 **Hunter' \*\*s Kit (24 gp)**: contains a tinderbox, a belt pouch, a rope 18 m, a bedroll, a tarpaulin, a waterskin, an iron pot, trail rations (5 days), torches (10), and a backpack.
 
@@ -15071,11 +14470,11 @@ If the character chooses to purchase their starting equipment, they can purchase
 
 **Devotee' \*\*s Kit (30 gp)**: contains a tinderbox, a belt pouch, a Spell Component Pouch, candles (10), rope 18 m, a bedroll, an iron pot, a waterskin, trail rations (for 5 days), soap, a wooden holy symbol, an inexpensive sacred text, torches (10), and a backpack.
 
-**Dungeon Explorer' \*\*s Kit (24 gp)**: contains a set of basic tools for exploring ruins and abandoned cities including 2 candles, a crowbar, a piece of chalk, a hammer and 4 pitons, 60 meters of rope, a hooded lantern with 5 flasks of oil, 2 sacks, 2 torches, trail rations (for 3 days).
+**Dungeon Explorer' \*\*s Kit (24 gp)**: contains a set of basic tools for exploring ruins and abandoned cities including 2 candles, a crowbar, a piece of chalk, a hammer and 4 pitons, 18 meters of rope, a hooded lantern with 5 flasks of oil, 2 sacks, 2 torches, trail rations (for 3 days).
 
 **Entertainer' \*\*s Kit (60 gp**). Includes a backpack, a bedroll, 2 costumes, 5 candles, 5 days of rations, a waterskin, and a disguise kit.
 
-**Burglar' \*\*s Kit (24 gp)**. Includes a backpack, a bag with 1000 metal bearings, 10 meters of string, a bell, 5 candles, a crowbar, a hammer, 10 pitons, a hooded lantern, 2 flasks of oil, 5 days of rations, a tinderbox, and a waterskin. The kit also includes 50 meters of hemp rope tied to the backpack.
+**Burglar' \*\*s Kit (24 gp)**. Includes a backpack, a bag with 1000 metal bearings, 10 meters of string, a bell, 5 candles, a crowbar, a hammer, 10 pitons, a hooded lantern, 2 flasks of oil, 5 days of rations, a tinderbox, and a waterskin. The kit also includes 15 meters of hemp rope tied to the backpack.
 
 **Scholar' \*\*s Kit (60 gp)**. Includes a backpack, a book of study, a bottle of ink, a quill, 10 sheets of parchment, a sand pouch, and a small knife.
 
@@ -15107,15 +14506,15 @@ If the character makes a check using specific tools or implements, they receive 
 | Thieves' \*\* Tools/Forgery kit | 25 gp | 1 | Herbalism kit | 5 gp | 1 |
 | Dice | 1 sp | - | Deck of Cards | 5 sp | - |
 | Poisoner' \*\*s kit | 50 gp | 1 | Alchemist' \*\*s supplies | 50 gp | 2 |
-
-| **Item** | **Cost** | **Enc.** | **Item** | **Cost** | **Enc.** |
-| --- | --- | --- | --- | --- | --- |
 | Calligrapher' \*\*s supplies | 10 gp | 1 | Brewer' \*\*s supplies | 20 gp | 2 |
 | Cobbler' \*\*s tools | 5 gp | 2 | Cartographer' \*\*s tools | 15 gp | 2 |
 | Leatherworker' \*\*s tools | 5 gp | 2 | Mason' \*\*s tools | 10 gp | 2 |
 | Smith' \*\*s tools | 20 gp | 3 | Carpenter' \*\*s tools | 8 gp | 2 |
 | Jeweler' \*\*s tools | 25 gp | 1 | Woodcarver' \*\*s tools | 1 gp | 2 |
 | Tinker' \*\*s tools | 50 gp | 2 | Painter' \*\*s supplies | 10 gp | 1 |
+
+| **Item** | **Cost** | **Enc.** | **Item** | **Cost** | **Enc.** |
+| --- | --- | --- | --- | --- | --- |
 | Glassblower' \*\*s tools | 30 gp | 2 | Weaver' \*\*s tools | 1 gp | 2 |
 | Potter' \*\*s tools | 10 gp | 2 | Cook' \*\*s utensils | 1 gp | 2 |
 | Navigator' \*\*s tools | 25 gp | 2 | Lyre | 30 gp | 1 |
@@ -15291,7 +14690,7 @@ When the effect of the bitter aid wears off, your level of fatigue increases by 
 The Standard Backpack\textregistered \space is a list of items that I have noted over time, adding everything that I needed during adventures.
 Take it as a guide to understand what objects to have with you, don' \*\*t mark them all down otherwise the Game Master will seriously start looking at the Encumbrance rules!
 
-This is the content of the adventurer' \*\*s backpack: belt, 3 candles, 6 torches, Tinderbox, 7 dry rations, 2-person tent, waterskin, rolled mattress, sleeping bag, tarpaulin, tent, 60 meters of rope, net, metal mirror, crowbar, compass, 3 lamp oil, ink, chalk, charcoal, hook, shovel, fishhook, rags, 2m metal cable, whistle, 6 empty potion vials, marbles, brass bell, 1kg of flour in a small bag, 3 wedges, 12 meters of metal chain, 2 manacles, 8 pitons, hammer, pulley, grappling hook, bandolier.
+This is the content of the adventurer' \*\*s backpack: belt, 3 candles, 6 torches, Tinderbox, 7 dry rations, 2-person tent, waterskin, rolled mattress, sleeping bag, tarpaulin, tent, 18 meters of rope, net, metal mirror, crowbar, compass, 3 lamp oil, ink, chalk, charcoal, hook, shovel, fishhook, rags, 2m metal cable, whistle, 6 empty potion vials, marbles, brass bell, 1kg of flour in a small bag, 3 wedges, 12 meters of metal chain, 2 manacles, 8 pitons, hammer, pulley, grappling hook, bandolier.
 
 ## Expenses and Lifestyle
 
@@ -15426,8 +14825,6 @@ Dragonhide armors cost 10 times an armor of that type, but do not require more t
 
 Dragonhide has 10 Hit Points per 2.5 cm of thickness and Hardness 10. Usually dragonhide is 1.25 to 2.5 cm thick.
 
----
-
 # Breaking In and Entering
 
 > In a man' \*\*s life, there eventually comes a day when, to go where he must go, if there are no doors or windows, he has to break through the wall. (Bernard Malamud)
@@ -15529,8 +14926,6 @@ Creatures of Size larger or smaller than Medium have bonuses or penalties given 
 | Tiny | -8 | Gargantuan | +12 |
 | Small | -4 | Colossal | +16 |
 | Medium | +0 |  | A **crowbar** or a **portable battering ram** increases the character' \*\*s chance of breaking down a door by +1d6. |
-
----
 
 # Environment
 
@@ -16319,6 +15714,22 @@ A Reflex Saving Throw DC 14 is required or suffer 2d6 slashing damage.
 
 **Finger Slicer, DC 14**: this trap is very subtle. It presents with a hole about 1 cm in diameter and 7 cm deep. Anything that touches the bottom will trigger the trap, causing 2d4 damage to the finger/object inserted. The blade might also be poisoned.
 
+| **CR:** 1 | **Finger Slicer (table entry)** |
+| --- | --- |
+| **Type:** | mechanical |
+| **Survival:** | DC 17 |
+| **Dis. Dev.:** | DC 14 |
+| **Activator:** | position |
+| **Reset:** | manual |
+| **Effect:** | severs the first phalanx (1d8+1) |
+| **CR:** 6 | **Poisoned Arrow** |
+| **Type:** | mechanical |
+| **Survival:** | DC 25 |
+| **Dis. Dev.:** | DC 20 |
+| **Activator:** | position |
+| **Reset:** | none |
+| **Effect:** | 6 arrows, ranged attack 18 meters +10 (1d6 plus 1d6 Poison) |
+
 ---
 
 # Adventure Hazards
@@ -16474,7 +15885,7 @@ A **sudden noise** grants an Awareness check at DC 15, or equal to the opponent'
 
 ---
 
-## Adventures and Traps
+# Adventures and Traps
 
 > Whoever sets the trap in the same place will never catch any iguana. (African Proverb)
 
@@ -16846,20 +16257,6 @@ Here are additional traps for your enjoyment.
 | **Activator:** | proximity (Alarm) |
 | **Reset:** | none |
 | **Effect:** | like Cone of Cold dealing 9d6 damage. Reflex ST DC 22 to halve |
-| **CR:** 8 | **Crushing Walls** |
-| **Type:** | mechanical |
-| **Survival:** | DC 29 |
-| **Dis. Dev.:** | DC 25 |
-| **Activator:** | pressure plate |
-| **Reset:** | manual |
-| **Effect:** | Walls close in 3 rounds. 4d10+10 crushing damage. Reflex DC 18 for half. |
-| **CR:** 9 | **Illusory Bridge** |
-| **Type:** | magical |
-| **Survival:** | DC 31 |
-| **Dis. Dev.:** | DC 28 |
-| **Activator:** | touch |
-| **Reset:** | automatic |
-| **Effect:** | Bridge disappears. 20m fall (6d6 damage). Will DC 19 to disbelieve. |
 | **CR:** 9 | **Teleport Maze** |
 | **Type:** | magical |
 | **Survival:** | DC 31 |
@@ -16881,13 +16278,6 @@ Here are additional traps for your enjoyment.
 | **Activator:** | proximity (Alarm) |
 | **Reset:** | none |
 | **Effect:** | like the spell Chain Lightning. DC 22. |
-| **CR:** 8 | **Flame Jet** |
-| **Type:** | magical |
-| **Survival:** | DC 28 |
-| **Dis. Dev.:** | DC 24 |
-| **Activator:** | tripwire |
-| **Reset:** | repairable |
-| **Effect:** | 9m cone of fire. 5d6 fire damage. Reflex DC 16 for half. |
 | **CR:** 15 | **Inferno of Fire** |
 | **Type:** | magical |
 | **Survival:** | DC 31 |
@@ -17331,8 +16721,6 @@ Examples of Diseases:
 
 **T Plague**: 1 minute, Fortitude ST 30, 2 hours, 3 successes, perform 3 consecutive successes otherwise you are transformed into a zombie of equal CR. It is transmitted through contact.
 
----
-
 # Movement and Transport
 
 > My left foot works perfectly fine, but I still couldn' \*\*t walk if I didn' \*\*t have the right one! (Madagascar 3 - Europe' \*\*s Most Wanted, Film)
@@ -17624,8 +17012,6 @@ A flying creature that is damaged in a single blow by half of its maximum Hit Po
 ### Hovering
 
 Hovering (**Hover**) is the ability that allows one to remain floating in the air, at the desired height, even if one does not move or is unconscious.
-
----
 
 # Mastering
 
@@ -18704,21 +18090,20 @@ Roll 1d8 to determine if you find a Wand or Staff or Rod.
 
 ### Manuals, Tomes and Scrolls
 
-| **3d6** | **Scroll Rarity** | **Spells on Scroll** |
-| 3-11 | Common | 1d4 |
-| 12-13 | UnCommon | 1d6 |
-| 14-16 | Rare | 1d8 |
-| 17 | Very Rare | 1d10 |
-| 18 | Legendary | 2d6 |
+| **4d6** | **Scroll Rarity** | **Spells on Scroll** |
+| 4-14 | Common | 1d4 |
+| 15-18 | UnCommon | 1d6 |
+| 19-22 | Rare | 1d8 |
+| 23 | Very Rare | 1d10 |
+| 24 | Legendary | 2d6 |
 
-| **3d6** | **Spell Level** |
-|---|---|
-| 3-9 | 1 |
-| 10-11 | 2 |
-| 12-15 | 3 |
-| 16 | 4 |
-| 17 | 5 |
-| 18 | 6 |
+| **4d6** | **Spell Level** |
+| 4-12 | 1 |
+| 13-16 | 2 |
+| 17-21 | 3 |
+| 22 | 4 |
+| 23 | 5 |
+| 24 | 6 |
 
 | **Manuals, Tomes and Scrolls** | **3d6** |
 | --- | --- |
@@ -19024,7 +18409,7 @@ this **gem** hanging from a gold chain is red and brilliant. The wearer recovers
 
 **Aura:** Strong abjuration; **Cost:** 32000 gp
 
-**Requirements:** Create Magic Items 3, Mental Shield; **Rarity:** Very Rare
+**Requirements:** Create Magic Items 3, Mind Blank; **Rarity:** Very Rare
 
 the bearer of this copper **amulet** becomes immune to possession and domination spells.
 
@@ -19036,7 +18421,7 @@ this engraved **gem** hanging from a chain appears to be of little value. If a c
 
 **Aura:** Moderate transmutation; **Cost:** 8000 gp
 
-**Requirements:** Create Magic Items 2, Bear' \*\*s Endurance; **Rarity:** Rare
+**Requirements:** Create Magic Items 2, Enhanced Ability; **Rarity:** Rare
 
 while wearing this **amulet**, your Constitution score becomes 19. This amulet has no effect on you if your Constitution is already 19 or higher.
 
@@ -19060,7 +18445,7 @@ while wearing this **amulet** you have a +2 to Fortitude Saving Throws.
 
 **Aura:** Strong abjuration; **Cost:** 20000 gp
 
-**Requirements:** Create Magic Items 3, Mental Shield; **Rarity:** Rare
+**Requirements:** Create Magic Items 3, Mind Blank; **Rarity:** Rare
 
 while wearing this **amulet** you are hidden from divination magic. You cannot be targeted by these magics or perceived through magical scrying sensors.
 
@@ -19457,6 +18842,22 @@ To be used as a vehicle, the apparatus requires a pilot. When the apparatus door
 
 These **shields** are very solid and often bear the emblem of a ram or bull. When the wearer of a battering shield makes an attack with the shield as part of a Charge, the shield' \*\*s Defense bonus applies to Attack Rolls and damage. This does not stack with any other enhancement that the shield possesses. This ability is not applicable to light shields.
 
+### Cursed Weapon
+
+**Aura:** Weak transmutation; **Cost:** variable
+
+**Rarity:** Uncommon
+
+This **weapon** appears to be a magic weapon with bonuses to Attack Rolls and damage. Once wielded in combat, however, its true nature is revealed: it imposes a penalty to hit and to damage. This curse persists until the weapon is removed by the Remove Curse spell. The weapon cannot be voluntarily left behind or discarded.
+
+### Cursed Armor
+
+**Aura:** Weak abjuration; **Cost:** variable
+
+**Rarity:** Uncommon
+
+This **armor** looks like magic armor that grants a bonus to Defense. Once worn, however, its true nature manifests: it imposes a penalty to Defense instead of a bonus. The armor attaches itself to the wearer' \*\*s body and cannot be removed without the Remove Curse spell. Wearing the cursed armor may also cause other negative effects at the Game Master' \*\*s discretion.
+
 ### Magic Weapons
 
 **Cost:** 1800 gp
@@ -19538,7 +18939,11 @@ this **wand** has 7 charges for the following properties. The wand regains 1 spe
 
 *hold monster* (5 charges) or *Hold Person* (2 charges).
 
-while wielding this **wand**, with two actions you can spend 1 charge to cast detect magic through it. This wand has 7 charges, and recovers 1d3 spent charges every morning at dawn.
+### Wand of Detect Magic
+
+**Rarity:** Uncommon; **Cost:** 1500 gp
+
+While holding this **wand**, with two Actions you can spend 1 charge to cast the Detect Magic spell through it. This wand has 7 charges and recovers 1d3 spent charges every morning at dawn.
 
 ### Wand of Secret Door Detection
 
@@ -21972,6 +21377,16 @@ this glass **jar**, 7.5 centimeters in diameter, contains 1d4 + 1 doses of a thi
 
 When you attack a creature with this magic **weapon** and score a critical on the Attack Roll, the target, except for constructs and undead, takes additional critical damage and the wielder regains 1d6 Hit Points.
 
+### Dimensional Hole
+
+**Rarity:** Rare; **Cost:** 10000 gp
+
+This elegant black **fabric**, soft as silk, folds down to the size of a handkerchief. It unfolds into a circular layer 1 meter in diameter. You can use 1 round to unfold a dimensional hole and place it over or against a solid surface, on which it creates a 3-meter-deep opening. Any creature small enough can use the Dimensional Hole to pass through the wall or surface it is applied to, provided that surface is less than 3 meters thick.
+
+You can use 1 round to close a dimensional hole by taking hold of the fabric' \*\*s edges and folding it again. Folding the fabric closes the hole, and any creature or object inside is expelled with a 50\% chance of emerging from either side.
+
+Placing a dimensional hole inside the extradimensional space created by a bag of holding, portable hole, handy haversack, or similar item instantly destroys both items and opens a gate to the Astral Plane. The gate originates at the point where one item was placed inside the other. Any creature within 3 meters of the gate is sucked through and deposited in a random location on the Astral Plane. The gate then closes. It is one-way and cannot be reopened.
+
 ### Portable Hole
 
 **Rarity:** Rare; **Cost:** 10000 gp
@@ -22715,8 +22130,6 @@ Children of were-creatures have a 33\% chance, per were-parent, of being natural
 Lycanthropy is an ancient and powerful curse and is not easy to remove.
 If wounded by a were-creature, they must make a Saving Throw as described by the monster' \*\*s description. If the initial Saving Throw fails, then a Remove Curse opposed at DC 21 + level of the creature itself is required.
 
----
-
 # The Earth
 
 > So the Earth is truly round. But I never imagined it was blue. Why do men who live on such a beautiful planet do nothing but fight among themselves? (Nadia - The Secret of Blue Water)
@@ -22962,8 +22375,6 @@ Devotees and Followers believe that their spirit will reunite with the Patron, m
 Others still believe that each spirit incarnates 4 times before being judged by the Patrons of Genesis and sent to the plane assigned to it.
 
 The truth is not for us to know.
-
----
 
 ## The Secular Cycles
 
@@ -23502,6 +22913,9 @@ Roll 1d4 for the first digit and a d12 for the second digit. Cooking times can b
 | 211 | Hypersensitive optic nerves |
 | 212 | Juicy fingertips |
 | 31 | Nose with sensory bristles |
+
+| **6d12** | **Parts** |
+| --- | --- |
 | 32 | Retractable flight membrane |
 | 33 | Magical adrenaline gland |
 | 34 | Layered scarred skin |
@@ -23552,14 +22966,14 @@ Roll 1d4 for the first digit and a d12 for the second digit. Cooking times can b
 | 52 | Fingertips: +2 to Search or Traps for 1d6 hours |
 | 53 | Claws: 1d6 damage for 1d6 hours |
 | 54 | Boneless: can shrink by 2 sizes |
-| 72 | Acid breath (2d6 damage in cone, 4 meters, DC 10+LV) 1xT, 1d4 Hours |
-
-| **d12-4** | **Effects** |
 | 61 | Cold immunity for 1d4 hours |
 | 62 | Gaseous form for 1 hour |
 | 63 | Healed for 3d6 Hit Points |
 | 64 | See invisible for 1d4 Turns |
 | 71 | Benign parasite absorbs poison and dies |
+| 72 | Acid breath (2d6 damage in cone, 4 meters, DC 10+LV) 1xT, 1d4 Hours |
+
+| **d12-4** | **Effects** |
 | 73 | Fire breath (see acid breath) |
 | 74 | Recover 1d6 Magic Points |
 | 81 | Immunity to optical illusions and dazzlement for 1d6 hours |
@@ -25751,7 +25165,7 @@ See Ancient Black Dragon Description.
 
 ***Spells.*** The Black Knight has Magic Proficiency 7. Its spellcasting ability is Charisma. The Black Knight knows the following spells:
 
-level 1 (4 slots): *Command,  Arcane dart, Shield*
+level 1 (4 slots): *Command, Arcane dart, Burning Wave, Shield*
 
 level 2 (3 slots): *Hold Person, Magic Weapon*
 
@@ -25807,7 +25221,7 @@ The pudding can eat through 5-cm-thick, nonmagical wood or metal in 1 round.
 
 **Actions*Pseudopod.** Melee Weapon Attack*: +6 to hit, reach 1 m, one target.
 
-*Hit:* 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reduces its Defense to 0.
+*Hit:* 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reaches -5.
 
 **Reactions*Split.*** When a Medium or larger pudding takes lightning or slashing damage, it splits into two new puddings of at least 10 hit points each. Each new pudding has half the original pudding' \*\*s hit points, rounded down. New puddings are one size smaller than the original pudding.
 
@@ -28127,7 +27541,7 @@ Ghasts are Ghouls with a deeper connection to the Void. A ghast' \*\*s paralysis
 
 ***Possession (Recharge 6).*** One humanoid, within 1 meter and visible to the ghost, must succeed on a Will Saving Throw DC 15 or be possessed by the ghost; the ghost then disappears, and the target is incapacitated and loses control of its body. The ghost now controls the body but doesn' \*\*t deprive the target of awareness. The ghost can' \*\*t be targeted by attacks, spells, or other effects, except those that turn undead, and it retains its Traits, Intelligence, Wisdom, Charisma, and immunity to being charmed and frightened. It otherwise uses the possessed target' \*\*s statistics, but doesn' \*\*t gain access to the target' \*\*s knowledge or proficiencies.
 
-The possession lasts until the body drops to 0 Hit Points, the ghost ends it as an Immediate Action, or the ghost is turned or forced out by an effect like the Dispel Good and Evil spell. When the possession ends, the ghost reappears in an unoccupied space within 1 meter of the body. The target is immune to this ghost' \*\*s Possession for 24 hours after succeeding on the Saving Throw or after the possession ends.
+The possession lasts until the body drops to 0 Hit Points, the ghost ends it as an Immediate Action, or the ghost is turned or forced out by a magical effect. When the possession ends, the ghost reappears in an unoccupied space within 1 meter of the body. The target is immune to this ghost' \*\*s Possession for 24 hours after succeeding on the Saving Throw or after the possession ends.
 
 ***Horrifying Visage.*** Each non-undead creature within 18 meters of the ghost that can see it must succeed on a Will Saving Throw DC 15 or be frightened for 1 minute. If the Saving Throw fails by 5 or more, the target also ages by 1d4 x 10 years. A frightened target can repeat the Saving Throw at the end of each of its rounds, ending the effect on itself on a success. If a target' \*\*s Saving Throw is successful and the effect ends for it, the target is immune to the ghost' \*\*s Horrifying Visage for the next 24 hours. Through the Greater Restoration spell, 1 year of aging can be recovered, but only if cast within 24 hours of the aging effect.
 
@@ -28600,7 +28014,7 @@ The ooze can eat through 5-cm-thick, nonmagical metal in 1 round.
 
 **Actions*Pseudopod.** Melee Weapon Attack*: +4 to hit, reach 1 m, one target.
 
-*Hit:* 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage. If the target is wearing metal armor, it is partially dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reduces its Defense to 0.
+*Hit:* 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage. If the target is wearing metal armor, it is partially dissolved and takes a permanent and cumulative -1 penalty to the Defense it offers. The armor is destroyed if the penalty reaches -6.
 
 | **Ecology** |
 | --- |
@@ -28968,7 +28382,7 @@ Harpies are markedly different depending on the region where they live. Some res
 ### Hell Hound
 
 - **Size/Type**: Medium fiend, evil
-- **Ability**: Str 3 Dex 1 Con 2 Int 0 Wis 1 Cha -2
+- **Ability**: Str 3 Dex 1 Con 2 Int -2 Wis 1 Cha -2
 - **Hit Points**: \resizedown{{{70, **Defense:** 17, **Initiative:** +1}
 - **Movement**: 15 m
 - **S. Throws**: \resizedown{{{Fortitude +5, Reflex +4, Will +4}
@@ -29266,13 +28680,13 @@ A typical horned devil reaches the considerable height of 2.7 meters, has wings 
 ### Hungry Coins
 
 - **Size/Type**: Tiny aberration, strongly evil
-- **Ability**: Str -3 Dex 1 Con 3 Int -2 Wis 0 Cha -1
-- **Hit Points**: \resizedown{{{24, **Defense:** 13, **Initiative:** +1}
-- **Movement**: 3 m
-- **S. Throws**: \resizedown{{{Fortitude +3, Reflex +3, Will +3}
+- **Ability**: Str -3 Dex 3 Con 0 Int -5 Wis 0 Cha -4
+- **Hit Points**: \resizedown{{{24, **Defense:** 15, **Initiative:** +1}
+- **Movement**: 6 m, climb 6 m
+- **S. Throws**: \resizedown{{{Fortitude +3, Reflex +5, Will +3}
 - **Skills**: Awareness +3
-- **Dam. Imm.**: Cold, Poison, Electricity, from Void
-- **Immunities**: charmed, petrified, frightened
+- **Dam. Imm.**: Poison
+- **Immunities**: blinded, charmed, deafened, paralyzed, petrified, fatigued, frightened
 - **Challenge**: 1/2 (100 XP)
 
 Hungry Coins always attack in groups of at least 8 coins, those held in hand for counting...
@@ -30238,7 +29652,7 @@ She might be mistaken for a small white mouse, but La Topi is much more. Clever,
 - **Size/Type**: Medium monstrosity (shapechanger), neutral
 - **Ability**: Str 3 Dex 1 Con 2 Int -2 Wis 1 Cha -1
 - **Hit Points**: \resizedown{{{51, **Defense:** 15, **Initiative:** +1}
-- **Movement**: 15 meters
+- **Movement**: 5 m
 - **S. Throws**: \resizedown{{{Fortitude +4, Reflex +3, Will +3}
 - **Skills**: Stealth +5
 - **Dam. Imm.**: Acid
@@ -30275,7 +29689,7 @@ Mimics are believed to be the result of an alchemist' \*\*s attempt to bring an 
 
 Although mimics are not intrinsically evil, some sages suggest that they attack men and other intelligent creatures more for amusement than for sustenance. The desire to deceive others is part of their being, and their surprise attacks represent the culmination of this desire.
 
-A typical mimic has a volume of 0.2 cubic meters (1 m by 1 m by 0.2 m) and weighs about 400 kg. Legends and stories tell of larger mimics, with the ability to take the form of houses, ships, or entire underground complexes that they garnish with treasures (both real and fake) to lure their unsuspecting food inside.
+A typical mimic has a volume of 2 cubic meters (1 m by 1 m by 2 m) and weighs about 450 kg. Legends and stories tell of larger mimics, with the ability to take the form of houses, ships, or entire underground complexes that they garnish with treasures (both real and fake) to lure their unsuspecting food inside.
 
 ### Minotaur
 
@@ -31147,7 +30561,7 @@ Pit fiends gather armies, transforming lemures into true devils and aim to conqu
 
 At will: *Know Traits*, *Invisibility* (self only)
 
-3/day: *Blade Barrier, Flame Strike, Dispel Good and Evil*
+3/day: *Blade Barrier, Flame Strike*
 
 1/day: *Commune, Control Weather, Insect Plague*
 
@@ -31476,7 +30890,7 @@ Intelligent despite their appearance, remorhazes understand the language of Gian
 
 *Hit:* 5 (1d8 + 1) piercing damage.
 
-***Antennae.*** The rust monster corrodes nonmagical ferrous metal objects it can see within 3 meters of it. If the object isn' \*\*t being worn or carried, the rust monster' \*\*s touch destroys a 1-meter cube of it. If the object is being worn or carried by a creature, the creature can make a Reflex Saving Throw DC 13 to avoid the rust monster' \*\*s touch.
+***Antennae.*** The rust monster corrodes nonmagical ferrous metal objects it can see within 3 meters of it. If the object isn' \*\*t being worn or carried, the rust monster' \*\*s touch destroys a 30-centimeter cube of it. If the object is being worn or carried by a creature, the creature can make a Reflex Saving Throw DC 13 to avoid the rust monster' \*\*s touch.
 
 If the object touched is metal armor or a metal shield being worn or carried, it takes a permanent and cumulative -2 penalty to the Defense it provides. Armor reduced to a Defense of 0 or shields that drop to a +0 bonus are destroyed. If the object touched is a metal weapon being held by someone, it rusts as described in the Rust Metal trait.
 
@@ -31988,7 +31402,7 @@ Skeletons are animated bones of the dead, brought to unlife by sacrilegious magi
 
 At will: *Know Traits*, *Invisibility* (self only)
 
-3/day: *Blade Barrier, Flame Strike, Dispel Good and Evil*
+3/day: *Blade Barrier, Flame Strike*
 
 1/day: *Commune, Control Weather*
 
@@ -32039,7 +31453,7 @@ Respected by all angels, solars sometimes command armies against the legions of 
 - **Size/Type**: Medium undead, evil
 - **Ability**: Str -5 Dex 2 Con 0 Int 0 Wis 0 Cha 2
 - **Hit Points**: \resizedown{{{33, **Defense:** 15, **Initiative:** +2}
-- **Movement**: 0 m, fly 15 m, hover
+- **Movement**: 0 m, fly 16 m, hover
 - **S. Throws**: \resizedown{{{Fortitude +3, Reflex +3, Will +3}
 - **Skills**: Stealth +8,Perception +3
 - **Dmg. Res.**: Acid, Cold, Fire, Electricity, Thunder, from Void, from non-magical weapons
@@ -32717,12 +32131,12 @@ The tyrannosaurus is a primary predator that measures 12 meters in length and we
 - **Size/Type**: Colossal dragon, Patron
 - **Ability**: Str 10 Dex 0 Con 10 Int 8 Wis 8 Cha 9
 - **Hit Points**: \resizedown{{{615, **Defense:** 52, **Initiative:** +8}
-- **Movement**: 65 meters, fly 65 meters
+- **Movement**: 20 m, fly 20 m
 - **S. Throws**: \resizedown{{{Fortitude +40, Reflex +30, Will +38}
 - **Skills**: all +18
 - **Dam. Imm.**: Cold, Electricity, Fire, Acid, Poison, Sound, +3 weapons
 - **Immune**: charmed, paralyzed, fatigued, frightened
-- **Senses**: Darkvision 60 m, True Seeing 41 m
+- **Senses**: Darkvision 60 m, True Seeing 40 m
 - **Languages**: all
 - **Challenge**: 30 (155000 XP)
 
@@ -32752,7 +32166,7 @@ At will: Divine Word
 
 *Hit:* Claw, 24 (4d6 +10, 5/40 Bleeding damage) slashing. Tail, 28 (4d8 +10) bludgeoning. Bite 48 (8d6 +10) slashing. If it hits with a margin of 10 with the bite, it severs the creature' \*\*s body in half unless it succeeds on a DC 30 Fortitude Saving Throw.
 
-***Frightful Presence*** Each creature that can see Tàhil and is within 265 meters must make a DC 45 Will Saving Throw or be Frightened for 1 minute. Each round the creature can make the Saving Throw, if it succeeds it is immune to Tàhil' \*\*s Frightful Presence for the next 24 hours.
+***Frightful Presence*** Each creature that can see Tàhil and is within 80 meters must make a DC 45 Will Saving Throw or be Frightened for 1 minute. Each round the creature can make the Saving Throw, if it succeeds it is immune to Tàhil' \*\*s Frightful Presence for the next 24 hours.
 
 **Additional Actions**
 
@@ -32805,7 +32219,7 @@ Tàhil is the embodied Patron of Dragons. Nothing can withstand his fury, madnes
 
 At will: *Druidcraft*, *Pass Without Trace*
 
-1/day each: *Calm Emotions, Dispel Evil and Good,* *Entangle*
+1/day each: *Calm Emotions, Daylight,* *Entangle*
 
 ***Magic Resistance.*** The unicorn has +1d6 to Saving Throws against spells and other magical effects.
 
@@ -34375,7 +33789,7 @@ This appendix contains the statistics of various animals, parasites, and other c
 
 ***Bite.** Melee Weapon Attack*: +4 to hit, reach 1 m, one target.
 
-*Hit:* 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Fortitude Saving Throw against disease or become diseased. The disease has no effect for 24 hours and can be removed by any magic that cures disease. After each 24 hours, the creature must repeat the Saving Throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
+*Hit:* 5 (1d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Fortitude Saving Throw against disease or become diseased. After each 24 hours, the creature must repeat the Saving Throw, reducing its hit point maximum by 5 (1d10) on a failure. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hit point maximum to 0.
 
 ### Deer
 
@@ -34658,7 +34072,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 *Hit:* 2 (1d6 - 1) slashing damage.
 
-### Giant Froggy
+### Giant Frog
 
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 1 Dex 1 Con 0 Int -4 Wis 0 Cha -4
@@ -34677,7 +34091,7 @@ A **frog** has no attacks. It feeds on small insects and typically lives near ma
 
 ***Swallow.*** The frog makes a bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, has total cover against attacks and other effects outside the frog, and takes 5 (2d4) acid damage at the start of each of the frog' \*\*s turns. The frog can have only one target swallowed at a time. If the frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 1 meter of movement, exiting prone.
 
-### Giant Frog
+### Giant Toad
 
 - **Size/Type**: Large beast, unaligned
 - **Ability**: Str 2 Dex 1 Con 1 Int -4 Wis 0 Cha -4
@@ -34915,8 +34329,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 
 - **Size/Type**: Medium beast, unaligned
 - **Ability**: Str 0 Dex 2 Con 0 Int -5 Wis 0 Cha -4
-- **Hit Points**: \resizedown{{{24, **Defense:** 14, **Initiative:** +2}
-- **Saving Throws**: Fortitude +3, Reflex +3, Will +3
+- **Hit Points**: \resizedown{{{13, **Defense:** 12, **Initiative:** +2}
 - **Movement**: 3 m, fly 15 m
 - **Challenge**: 1/2 (100 XP)
 
@@ -34940,6 +34353,12 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 **Actions*Bite.** Melee Weapon Attack*: +5 to hit, reach 1 m, one target.
 
 *Hit:* 5 (1d4 + 3) piercing damage.
+
+**Ecology.** Giant wasps are aggressive predators that build papery nests in forests and ruins. A nest usually holds a dominant queen and dozens of workers; they defend it ferociously against anything that comes near. Their venom is prized by alchemists and healers, who pay well for intact stingers.
+
+**Organization:** solitary, pair, or swarm (6-24). **Treasure:** none.
+
+**Description.** These large wasps have a striped abdomen and a sting capable of piercing leather. They hunt small animals and carry the prey back to the nest to feed the larvae. When food is scarce, they become bold enough to attack travelers who stray too close to their territory.
 
 ### Giant Wolf Spider
 
@@ -35312,7 +34731,7 @@ Some giant rats carry a foul disease that they spread with their bites. A diseas
 ### Saber-Toothed Tiger
 
 - **Size/Type**: Large beast, unaligned
-- **Ability**: Str 4 Dex 2 Con 2 Int -3 Wis 1 Cha 0
+- **Ability**: Str 4 Dex 2 Con 2 Int -4 Wis 1 Cha -1
 - **Hit Points**: \resizedown{{{62, **Defense:** 17, **Initiative:** +2}
 - **Saving Throws**: Fortitude +4, Reflex +4, Will +3
 - **Movement**: 12 m
@@ -35538,8 +34957,6 @@ The stirge can detach itself by spending 1 Action. It does so automatically afte
 ***Swarm.*** The swarm can occupy another creature' \*\*s space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can' \*\*t regain hit points or gain temporary hit points.
 
 **Actions*Bites.** Melee Weapon Attack*: +3 to hit, reach 0 m, one target in the swarm' \*\*s space.
-
-*Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.
 
 ### Swarm of Ravens
 
@@ -36251,8 +35668,6 @@ To convert monsters from the famous Role-Playing Game:
 
 Round up the CR in calculations.
 
----
-
 ## Monster Templates and Suggestions
 
 | Here are suggestions on how to differentiate monsters and make them more specific to the situation. A monster with one of these templates will take on some appearance, ability, and gameplay traits typical of the template itself. |
@@ -36777,6 +36192,11 @@ https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-eng.pdf
 
 https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-eng.pdf
 
+* **3-page version** (Italian edition):
+https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-v3.pdf
+
+https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-v3.pdf
+
 * **Game Master' \*\*s Screen**:
 https://github.com/buzzqw/TUS/blob/master/OBSS/screenv2-eng.pdf
 
@@ -36829,3 +36249,5 @@ At my gaming table, I usually propose these Options, to be decided in Session Ze
 - Iconic Feats for long campaigns. Page 
 - Drugs **NO**. Only for groups composed of mature adults. Page 
 - **No to using a timer for lights**: if your adventures are not set in dungeons, or if you want simpler management, do not track light duration in real time.
+
+---

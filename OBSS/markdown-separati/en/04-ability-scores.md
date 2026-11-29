@@ -85,7 +85,7 @@ A character with a Charisma score of -5 is unconscious.
 
 ### Reading Ability Scores
 
-Each Ability Score generally ranges from -5 to 3. A score of 1 is good, 2 is excellent, 0 is "normal", and 3 is considered *exceptional*.
+Each Ability Score generally ranges from 0 to 3. A score of 1 is good, 2 is excellent, 0 is "normal", and 3 is considered *exceptional*.
 
 A score of -1 is considered weak, a -2 very weak, a -3 severely problematic, a -4 leads to almost non-use of the ability, a -5 is appropriate for someone who should just stay in bed (if not already in a coffin).
 

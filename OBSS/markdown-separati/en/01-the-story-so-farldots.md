@@ -86,6 +86,8 @@ Here is a list of terms and concepts that you will find repeated throughout the 
 
 **+1d6 or -1d6**: A +1d6 or -1d6 modifier is a bonus or penalty to a check. Add or subtract a 6-sided die roll from the check. The maximum penalty brings the number of dice rolled to 0, and the maximum bonus to +3d6.
 
+**Ability Check**: a Skill Check that uses an Ability Score such as Strength or Charisma as its bonus.
+
 **Ability scores**:   Ability scores, also called characteristics or stats, represent each character' \*\*s abilities. Each character has 6 Ability Scores: Strength (STR), Dexterity (DEX), Constitution (CON), Intelligence (INT), Wisdom (WIS), and Charisma (CHA). The higher the score, the greater the character' \*\*s ability in that specific area.
 
 	**Action**:  An Action represents what a character does in a time interval. Everything the character does is measured in Actions. Fighting, casting Spells, picking locks, drinking potions, moving... In each round, you can take 3 Actions. An Action lasts about 3 seconds.
@@ -101,6 +103,10 @@ Here is a list of terms and concepts that you will find repeated throughout the 
 **Class**: In OBSS there are no classes. Each character is built based on what they can do; you won' \*\*t find the word Class in the manual. Each character is unique and defined by their choices.
 
 **Critical Success/Critical Failure on a Magic Check** : If the player passes the Magic Check with a critical result, the spell may be spectacularly modified; conversely, bad things could happen to the spellcaster.
+
+**Critical Success / Critical Failure on a Saving Throw**: on a critical success, damage is halved once more after all other reductions; on a critical failure, damage is doubled before the Saving Throw.
+
+**Critical Hit**: when your Attack Roll exceeds the opponent' \*\*s Defense by 8 or more, apply the weapon' \*\*s damage die once more to the damage dealt.
 
 **Damage Reduction (DR)**:   Some creatures have an innate resistance to damage and wounds. This resistance is denoted as DR. Damage is reduced after all resistances and Saving Throws.
 
@@ -167,13 +173,19 @@ Damage **Resistance**: : a creature might have a resistance to a type of damage.
 
 Saving Throws concern reflexes and dodging (Reflex), resisting poisons/diseases or body changes (Fortitude), or resisting mental attacks and effects that act on judgment and will (Will).
 
+**Skill**: a Skill tells you what you know and its score shows how well you know it. It can be the study of a language, climbing, noticing small details, and so on.
+
+> The D&D game has neither losers nor winners, it has only players who love to exercise their imagination. The players and the DM share in creating adventures in fantasy lands where heroes abound and magic actually works. In a certain sense, the D&D game has no rules, only rule suggestions. No rule is inviolate, particularly if a new or altered rule will encourage creativity and imagination. The important thing is to enjoy the adventure. (Tom Moldvay, 03/12/1980. And everything said also applies to OBSS! NdA)
+
+**Spellcaster, Mage**: anyone who uses magic in any capacity.
+
 **Spell level**: indicates the scale (from 1 to 9) of the magical power of the spell.
 
 **Trait**:  A Trait indicates one component of a character' \*\*s personality. Each character chooses 5 Traits to compose and build their personality.
 
 **Turn**:  is 10 minutes, that is, 60 rounds.
 
-> The D&D game has neither losers nor winners, it has only players who love to exercise their imagination. The players and the DM share in creating adventures in fantasy lands where heroes abound and magic actually works. In a certain sense, the D&D game has no rules, only rule suggestions. No rule is inviolate, particularly if a new or altered rule will encourage creativity and imagination. The important thing is to enjoy the adventure. (Tom Moldvay, 03/12/1980. And everything said also applies to OBSS! NdA)
+**Weapon Proficiency (WP)**: your ability to strike an opponent with melee weapons (swords, clubs, fists...) or ranged weapons (thrown daggers, bows, crossbows...).
 
 In the Manual, you will find different types of boxes, each of which has a precise meaning:
 

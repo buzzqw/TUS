@@ -13,6 +13,11 @@ https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-eng.pdf
 
 https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-eng.pdf
 
+* **3-page version** (Italian edition):
+https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-v3.pdf
+
+https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-scheda-v3.pdf
+
 * **Game Master' \*\*s Screen**:
 https://github.com/buzzqw/TUS/blob/master/OBSS/screenv2-eng.pdf
 

@@ -493,6 +493,9 @@ Roll 1d4 for the first digit and a d12 for the second digit. Cooking times can b
 | 211 | Hypersensitive optic nerves |
 | 212 | Juicy fingertips |
 | 31 | Nose with sensory bristles |
+
+| **6d12** | **Parts** |
+| --- | --- |
 | 32 | Retractable flight membrane |
 | 33 | Magical adrenaline gland |
 | 34 | Layered scarred skin |
@@ -543,14 +546,14 @@ Roll 1d4 for the first digit and a d12 for the second digit. Cooking times can b
 | 52 | Fingertips: +2 to Search or Traps for 1d6 hours |
 | 53 | Claws: 1d6 damage for 1d6 hours |
 | 54 | Boneless: can shrink by 2 sizes |
-| 72 | Acid breath (2d6 damage in cone, 4 meters, DC 10+LV) 1xT, 1d4 Hours |
-
-| **d12-4** | **Effects** |
 | 61 | Cold immunity for 1d4 hours |
 | 62 | Gaseous form for 1 hour |
 | 63 | Healed for 3d6 Hit Points |
 | 64 | See invisible for 1d4 Turns |
 | 71 | Benign parasite absorbs poison and dies |
+| 72 | Acid breath (2d6 damage in cone, 4 meters, DC 10+LV) 1xT, 1d4 Hours |
+
+| **d12-4** | **Effects** |
 | 73 | Fire breath (see acid breath) |
 | 74 | Recover 1d6 Magic Points |
 | 81 | Immunity to optical illusions and dazzlement for 1d6 hours |

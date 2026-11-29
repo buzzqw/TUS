@@ -17,156 +17,178 @@ Role-playing is not merely escapism or tactical simulation; it can constitute an
 \archetipotitle{The Hero}
 The courageous character who overcomes obstacles to achieve a goal, often transforming themselves in the process.
 
-- **Recommended Traits:** Courageous, Stubborn, Loyal, Altruistic
-- **Contradictory Traits:** Cowardly, Cynical, Avaricious, Indecisive
+- **Recommended Traits:** Courageous, Stubborn, Ambitious, Loyal
+- **Discouraged Traits:** Cowardly, Indecisive, Dishonest
+- **Contradictory Traits:** Cynical, Cruel, Dissolute
 - **Aligned Patrons:** Gradh, Sumkjr, Efrem, Ljust, Lynx, Orlaith
 
 \archetipotitle{The Mentor}
 The wise guide who provides knowledge, insight, and support to others, often to the Hero.
 
-- **Recommended Traits:** Patient, Compassionate, Altruistic, Kind
-- **Contradictory Traits:** Impulsive, Arrogant, Cruel, Dissolute
-- **Aligned Patrons:** Atmos, Ljust, Shayalia, Thaft, Ledyal
+- **Recommended Traits:** Patient, Kind, Cautious, Compassionate
+- **Discouraged Traits:** Impulsive, Arrogant, Vindictive
+- **Contradictory Traits:** Cruel, Dishonest, Greedy
+- **Aligned Patrons:** Ljust, Thaft, Ledyal, Atmos, Shayalia
 
 \archetipotitle{The Threshold Guardian}
 The tester who challenges the protagonist to verify their worthiness and commitment.
 
-- **Recommended Traits:** Uncompromising, Stubborn, Suspicious, Cautious
-- **Contradictory Traits:** Kind, Altruistic, Impulsive, Dissolute
-- **Aligned Patrons:** Krondal, Atmos, Atherim, Sixiser, Efrem
+- **Recommended Traits:** Uncompromising, Suspicious, Cautious, Patient
+- **Discouraged Traits:** Impulsive, Compassionate, Altruistic
+- **Contradictory Traits:** Cowardly, Indecisive, Dishonest
+- **Aligned Patrons:** Atmos, Krondal, Sixiser, Atherim, Efrem
 
 \archetipotitle{The Herald}
 The messenger who brings challenges and announces significant change, often initiating the adventure.
 
-- **Recommended Traits:** Enthusiastic, Curious, Impulsive, Extroverted
-- **Contradictory Traits:** Patient, Cautious, Indecisive, Avaricious
-- **Aligned Patrons:** Nethergal, Nedraf, Lynx, Sumkjr
+- **Recommended Traits:** Enthusiastic, Extroverted, Curious, Courageous
+- **Discouraged Traits:** Cautious, Indecisive, Suspicious
+- **Contradictory Traits:** Cowardly, Cynical, Dishonest
+- **Aligned Patrons:** Nethergal, Sumkjr, Lynx, Nedraf
 
 \archetipotitle{The Shapeshifter}
 The character whose loyalty and true nature are constantly in question.
 
-- **Recommended Traits:** Dishonest, Impulsive, Curious, Dissolute
-- **Contradictory Traits:** Loyal, Uncompromising, Patient, Cautious
+- **Recommended Traits:** Dishonest, Arrogant, Impulsive, Ambitious
+- **Discouraged Traits:** Loyal, Altruistic, Kind
+- **Contradictory Traits:** Uncompromising, Cautious, Patient
 - **Aligned Patrons:** Calicante, Orudjs, Tazher, Tàhil, Torbiorn, Laydel, Belevon
 
 \archetipotitle{The Shadow}
 The dark reflection of the character, representing rejected or feared aspects of the self.
 
-- **Recommended Traits:** Cruel, Vindictive, Envious, Ambitious
-- **Contradictory Traits:** Compassionate, Altruistic, Kind, Loyal
+- **Recommended Traits:** Cruel, Vindictive, Cynical, Arrogant
+- **Discouraged Traits:** Compassionate, Kind, Altruistic
+- **Contradictory Traits:** Loyal, Patient, Enthusiastic
 - **Aligned Patrons:** Calicante, Cattalm, Tàhil, Shayalia, Torbiorn, Laydel, Tazher, Rezh
 
 \archetipotitle{The Trickster}
 The disruptive force that challenges the status quo through wit, humor, and unconventional methods.
 
-- **Recommended Traits:** Curious, Impulsive, Dishonest, Dissolute
-- **Contradictory Traits:** Uncompromising, Patient, Cautious, Loyal
-- **Aligned Patrons:** Belevon, Ledyal, Nihar, Orudjs
+- **Recommended Traits:** Impulsive, Curious, Dishonest, Enthusiastic
+- **Discouraged Traits:** Cautious, Patient, Uncompromising
+- **Contradictory Traits:** Loyal, Altruistic, Compassionate
+- **Aligned Patrons:** Orudjs, Ledyal
 
 \archetipotitle{The Ally}
 The faithful companion who provides support, loyalty, and companionship on the journey.
 
-- **Recommended Traits:** Loyal, Kind, Altruistic, Patient
-- **Contradictory Traits:** Dishonest, Cruel, Envious, Arrogant
-- **Aligned Patrons:** Ljust, Sumkjr, Gradh, Atherim, Thaft
+- **Recommended Traits:** Loyal, Courageous, Altruistic, Kind
+- **Discouraged Traits:** Dishonest, Envious, Cruel
+- **Contradictory Traits:** Vindictive, Arrogant, Greedy
+- **Aligned Patrons:** Ljust, Sumkjr, Gradh, Thaft, Atherim
 
 \archetipotitle{The Innocent}
 The pure, optimistic character who seeks happiness and believes in the inherent goodness of others.
 
-- **Recommended Traits:** Kind, Altruistic, Compassionate, Enthusiastic
-- **Contradictory Traits:** Cynical, Suspicious, Cruel, Vindictive
-- **Aligned Patrons:** Gaya, Ledyal, Atherim, Sumkjr
+- **Recommended Traits:** Kind, Enthusiastic, Altruistic, Curious
+- **Discouraged Traits:** Cynical, Suspicious, Vindictive
+- **Contradictory Traits:** Cruel, Dishonest, Dissolute
+- **Aligned Patrons:** Ledyal, Sumkjr, Gaya, Atherim
 
 \archetipotitle{The Sage}
 The keeper of knowledge who has accumulated wisdom through study, observation, and contemplation.
 
-- **Recommended Traits:** Curious, Patient, Cautious, Indecisive
-- **Contradictory Traits:** Impulsive, Dissolute, Arrogant, Cruel
+- **Recommended Traits:** Cautious, Patient, Curious, Uncompromising
+- **Discouraged Traits:** Impulsive, Dishonest, Dissolute
+- **Contradictory Traits:** Indecisive, Cowardly, Arrogant
 - **Aligned Patrons:** Atmos, Nethergal, Sixiser
 
 \archetipotitle{The Ruler}
 The leader who seeks to create order, prosperity, and harmony for their people or group.
 
 - **Recommended Traits:** Ambitious, Uncompromising, Arrogant, Vain, Stubborn
-- **Contradictory Traits:** Indecisive, Cowardly, Dissolute, Impulsive
+- **Discouraged Traits:** Indecisive, Cowardly, Impulsive
+- **Contradictory Traits:** Altruistic, Compassionate, Kind
 - **Aligned Patrons:** Calicante, Erondil, Cattalm, Krondal, Tàhil, Orlaith
 
 \archetipotitle{The Creator}
 The innovator driven by imagination, striving to bring something new and lasting into existence.
 
-- **Recommended Traits:** Curious, Enthusiastic, Stubborn, Impulsive
-- **Contradictory Traits:** Cynical, Avaricious, Cowardly, Uncompromising
-- **Aligned Patrons:** Efrem, Erondil, Nethergal, Rezh
+- **Recommended Traits:** Curious, Enthusiastic, Ambitious, Patient
+- **Discouraged Traits:** Indecisive, Cowardly, Cynical
+- **Contradictory Traits:** Dissolute, Uncompromising, Vindictive
+- **Aligned Patrons:** Erondil, Efrem, Nethergal, Rezh
 
 \archetipotitle{The Caregiver}
 The nurturing protector who cares for and defends others.
 
 - **Recommended Traits:** Compassionate, Altruistic, Kind, Patient
-- **Contradictory Traits:** Cruel, Avaricious, Arrogant, Cynical
+- **Discouraged Traits:** Cruel, Greedy, Vindictive
+- **Contradictory Traits:** Arrogant, Dishonest, Dissolute
 - **Aligned Patrons:** Ljust, Ledyal, Atherim, Belevon, Sumkjr, Gaya, Thaft
 
 \archetipotitle{The Magician}
 The transformer who seeks to understand fundamental laws and create meaningful transformation.
 
-- **Recommended Traits:** Curious, Ambitious, Patient, Cautious
-- **Contradictory Traits:** Indecisive, Impulsive, Dissolute, Cowardly
-- **Aligned Patrons:** Nethergal, Krondal, Atmos, Erondil
+- **Recommended Traits:** Curious, Ambitious, Arrogant, Uncompromising
+- **Discouraged Traits:** Cowardly, Indecisive, Impulsive
+- **Contradictory Traits:** Altruistic, Compassionate, Loyal
+- **Aligned Patrons:** Erondil, Nethergal, Krondal, Atmos
 
 \archetipotitle{The Outlaw}
 The rebel character who defies established norms and fights against constraints.
 
-- **Recommended Traits:** Courageous, Stubborn, Impulsive, Uncompromising
-- **Contradictory Traits:** Cautious, Patient, Kind, Indecisive
+- **Recommended Traits:** Courageous, Impulsive, Arrogant, Vindictive
+- **Discouraged Traits:** Cautious, Patient, Loyal
+- **Contradictory Traits:** Altruistic, Compassionate, Kind
 - **Aligned Patrons:** Lynx, Tàhil, Gradh, Orlaith, Calicante, Laydel
 
 \archetipotitle{The Lover}
 The passionate character who seeks deep connection, intimacy, and meaningful relationships.
 
 - **Recommended Traits:** Compassionate, Enthusiastic, Impulsive, Dissolute, Vain
-- **Contradictory Traits:** Cynical, Cold, Cruel, Avaricious
-- **Aligned Patrons:** Ledyal, Shayalia, Orudjs
+- **Discouraged Traits:** Suspicious, Cynical, Arrogant
+- **Contradictory Traits:** Cautious, Uncompromising, Greedy
+- **Aligned Patrons:** Shayalia, Ledyal, Orudjs
 
 \archetipotitle{The Jester}
 The character who lives in the moment and uses humor and levity to illuminate truths.
 
-- **Recommended Traits:** Enthusiastic, Impulsive, Curious, Extroverted
-- **Contradictory Traits:** Patient, Cautious, Uncompromising, Cynical
-- **Aligned Patrons:** Ledyal, Nihar, Nethergal, Sumkjr
+- **Recommended Traits:** Enthusiastic, Extroverted, Impulsive, Curious
+- **Discouraged Traits:** Cautious, Suspicious, Uncompromising
+- **Contradictory Traits:** Cruel, Vindictive, Arrogant
+- **Aligned Patrons:** Nethergal, Sumkjr, Ledyal
 
 \archetipotitle{The Everyman}
 The regular character who represents ordinary people and seeks connection, belonging, and community.
 
-- **Recommended Traits:** Loyal, Kind, Patient, Cautious
-- **Contradictory Traits:** Arrogant, Ambitious, Cruel, Dissolute
-- **Aligned Patrons:** Thaft, Efrem, Atmos
+- **Recommended Traits:** Loyal, Kind, Cautious, Indecisive
+- **Discouraged Traits:** Arrogant, Ambitious, Dissolute
+- **Contradictory Traits:** Cruel, Vindictive, Dishonest
+- **Aligned Patrons:** Efrem, Thaft, Atmos
 
 \archetipotitle{The Explorer}
 The wanderer driven by a desire for discovery, freedom, and new experiences.
 
-- **Recommended Traits:** Curious, Courageous, Enthusiastic, Extroverted
-- **Contradictory Traits:** Cautious, Patient, Indecisive, Avaricious
-- **Aligned Patrons:** Lynx, Nedraf, Nihar, Sumkjr, Ledyal
+- **Recommended Traits:** Curious, Courageous, Impulsive, Enthusiastic
+- **Discouraged Traits:** Cautious, Indecisive, Suspicious
+- **Contradictory Traits:** Cowardly, Cynical, Greedy
+- **Aligned Patrons:** Nihar, Nedraf, Ledyal, Sumkjr
 
 \archetipotitle{The Martyr}
 The character who sacrifices themselves and gives everything for a cause or for others.
 
-- **Recommended Traits:** Altruistic, Compassionate, Loyal, Stubborn
-- **Contradictory Traits:** Avaricious, Cowardly, Cruel, Ambitious
+- **Recommended Traits:** Altruistic, Courageous, Uncompromising, Stubborn
+- **Discouraged Traits:** Arrogant, Greedy, Ambitious
+- **Contradictory Traits:** Cynical, Cruel, Dishonest
 - **Aligned Patrons:** Ljust, Sumkjr, Atherim, Lynx, Nedraf
 
 \archetipotitle{The Tyrant}
 The authoritarian leader who rules through fear, oppression, and absolute control.
 
-- **Recommended Traits:** Cruel, Arrogant, Ambitious, Uncompromising
-- **Contradictory Traits:** Compassionate, Altruistic, Kind, Patient
-- **Aligned Patrons:** Torbiorn, Cattalm, Calicante, Rezh, Tàhil, Tazher
+- **Recommended Traits:** Cruel, Arrogant, Vindictive, Greedy
+- **Discouraged Traits:** Compassionate, Altruistic, Kind
+- **Contradictory Traits:** Indecisive, Cowardly, Loyal
+- **Aligned Patrons:** Calicante, Tàhil, Tazher, Torbiorn, Rezh
 
 \archetipotitle{The Hermit}
 The seeker of truth who withdraws from society to pursue deeper knowledge and understanding.
 
-- **Recommended Traits:** Patient, Cautious, Curious, Indecisive
-- **Contradictory Traits:** Extroverted, Enthusiastic, Impulsive, Dissolute
-- **Aligned Patrons:** Sixiser, Atmos, Efrem
+- **Recommended Traits:** Cautious, Patient, Uncompromising, Suspicious
+- **Discouraged Traits:** Extroverted, Impulsive, Enthusiastic
+- **Contradictory Traits:** Dissolute, Arrogant, Greedy
+- **Aligned Patrons:** Atmos, Sixiser, Efrem
 
 ## Archetypal Cycles and Character Development
 

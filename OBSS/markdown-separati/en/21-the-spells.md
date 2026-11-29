@@ -150,6 +150,26 @@ If you issue no commands, the creature only defends itself against hostile creat
 
 **For each Magic Critical Success** obtained in the Magic Check, the maximum duration doubles.
 
+- **Type**: various, construct, unaligned
+- **Ability**: Str 3 Dex 0 Con 0 Int -4 Wis -4 Cha -5
+- **Hit Points**: 10/20/40, **Defense:** 15, **Initiative:** +0
+- **Movement**: 6 m
+- **Saving Throws**: Fortitude +3, Reflex +1, Will 0
+- **Immune Damage**: Poison, Positive Energy, Negative Energy
+- **Immunity**: blinded, charmed, deafened, paralyzed, petrified, frightened
+- **Senses**: Blindsight 18 m (blind beyond this radius)
+- **Challenge**: none
+
+**Actions**
+
+*Slam. Melee Weapon Attack*: bonus equal to your spell attack modifier, reach 1 m.
+
+*Hit*: bludgeoning damage equal to 1d4 + 3 (Medium or smaller), 2d6 + 3 + your spellcasting ability modifier (Large), 2d12 + 3 + your spellcasting ability modifier (Huge).
+
+When an animated object drops to 0 Hit Points, it returns to its normal form as an object, and all excess damage is dealt to its original form.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can animate two additional objects.
+
 ### Anti-Magic Field
 
 | **List**: | Abjuration |
@@ -380,9 +400,9 @@ The spell doesn' \*\*t take into account every possible circumstance that might 
 | **Range**: | Self |
 | **Duration**: | Concentration, up to 10 minutes |
 
-A fragrance radiates from you in a 13-meter radius for the duration. While in this fragrance, you and your allies have Resistance to poison damage and +4 to Saving Throws to avoid or end effects that include the conditions of Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, or Stunned.
+A fragrance radiates from you in a 4-meter radius for the duration. While in this fragrance, you and your allies have Resistance to poison damage and +4 to Saving Throws to avoid or end effects that include the conditions of Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, or Stunned.
 
-**For each Magic Critical Success** obtained in the Magic Check, you expand the radius of the fragrance by 3 meters.
+**For each Magic Critical Success** obtained in the Magic Check, you expand the radius of the fragrance by 1 meter.
 
 ### Awaken
 
@@ -467,7 +487,7 @@ The remove curse spell (see description) ends this effect. At the Game Master' \
 
 Squirming, ebony tentacles fill a 6-meter square on ground that you can see within range. For the duration, these tentacles turn the ground in the area into difficult terrain.
 
-When a creature enters the affected area for the first time on a turn or starts its turn there, it must succeed on a Reflex Saving Throw or take 3d6 bludgeoning damage and be restrained by the tentacles until the spell ends. A creature that starts its turn in the area and is already restrained by the tentacles takes 3d6 bludgeoning damage. A creature restrained by the tentacles can use 2 Actions to make a new Saving Throw to escape for that round.
+When a creature enters the affected area for the first time on a turn or starts its turn there, it must succeed on a Reflex Saving Throw or take 3d6 bludgeoning damage and be restrained by the tentacles until the spell ends. A creature restrained by the tentacles can use 2 Actions to make a new Saving Throw to escape for that round.
 
 ### Blade Barrier
 
@@ -478,7 +498,7 @@ When a creature enters the affected area for the first time on a turn or starts 
 | **Range**: | 18 meters |
 | **Duration**: | 10 minutes |
 
-You create a vertical wall of whirling, razor-sharp blades made of magical energy. The wall appears within range and lasts for the duration. You can make a straight wall up to 30 meters long, 6 meters high, and 1 meter thick, or a ringed wall up to 18 meters in diameter, 6 meters high, and 1 meter thick. The wall provides total cover to creatures behind it, and its space is difficult terrain.
+You create a vertical wall of whirling, razor-sharp blades made of magical energy. The wall appears within range and lasts for the duration. You can make a straight wall up to 30 meters long, 6 meters high, and 1 meter thick, ora ringed wall up to 18 meters in diameter and 1 meter thick. The wall provides total cover to creatures behind it, and its space is difficult terrain.
 
 When a creature enters the wall' \*\*s area for the first time on a turn or starts its turn there, the creature must make a Reflex Saving Throw. On a failed save, the creature takes 6d10 slashing damage, or half as much on a successful save.
 
@@ -550,6 +570,7 @@ If the target is a nonmagical plant that isn' \*\*t a creature, such as a tree o
 | --- | --- |
 | **Level**: | 3, Rare |
 | **Time**: | 2 Actions |
+| **Range**: | Self |
 | **Duration**: | 1 minute |
 
 The target hit by the strike takes 3d8 Light damage and must succeed on a Fortitude Saving Throw or become Blinded until the spell ends. At the end of each of its turns, the blinded target can make a Saving Throw, ending the spell on itself on a success.
@@ -759,7 +780,7 @@ A sphere of negative energy with an 18-meter radius erupts from a point within r
 | **Range**: | Touch |
 | **Duration**: | 1 minute per Magic Proficiency |
 
-This spell works like invisibility, but affects all creatures touched by the caster who subsequently remain within 3 meters of them. Subjects who move beyond the circle of invisibility immediately become visible.
+This spell works like invisibility, but affects all creatures touched by the caster who subsequently remain within 3 meters of them. Subjects who move beyond the circle of invisibility immediately become visible, as do subjects who break the conditions required to maintain invisibility.
 
 **For each Magic Critical Success** obtained in the Magic Check, the radius increases by 1 meter.
 
@@ -1244,7 +1265,7 @@ You create food and water in containers within range, enough to sustain up to fi
 | **Level**: | 2, Uncommon |
 | **Time**: | 1 Action |
 | **Range**: | 30 meters plus 3 meters per level |
-| **Duration**: | 1 round plus 1 round per MP |
+| **Duration**: | 1 round per Magic Proficiency |
 
 You create an extradimensional hole 3 meters by 3 meters with a depth of 3 meters for every two points of MP up to a maximum of 9 meters. You must create the pit on a horizontal surface of sufficient size. Since it extends into another dimension, the pit has no weight and does not displace the original underlying material.
 
@@ -1553,12 +1574,12 @@ While you have this spell active, you will be Distracted when casting other spel
 | --- | --- |
 | **Level**: | 4, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 500 meters |
+| **Range**: | 150 meters |
 | **Duration**: | Instantaneous |
 
-You teleport yourself from your current location to any other spot within range. You arrive at exactly the desired location. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as *100 meters down* or *300 meters up to the northwest at a 45-degree angle*.
+You teleport yourself from your current location to any other spot within range. You arrive at exactly the desired location. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as *30 meters down* or *90 meters up to the northwest at a 45-degree angle*.
 
-You can bring along objects as long as their weight doesn' \*\*t exceed your Encumbrance capacity. You can also bring one willing creature of your size or smaller with equipment up to the limit of its carrying capacity. The creature must be within 3 meters of you when you cast this spell.
+You can bring along objects as long as their weight doesn' \*\*t exceed your Encumbrance capacity. You can also bring one willing creature of your size or smaller with equipment up to the limit of its carrying capacity. The creature must be within 1 meter of you when you cast this spell.
 
 If you would arrive in a place already occupied by an object or a creature, you and any creature traveling with you each take 4d6 force damage, and the spell fails to teleport you.
 
@@ -1921,6 +1942,19 @@ This spell allows you to move at an incredible pace. When you cast this spell, y
 
 **For each Critical Magical Success** obtained in the Magic Check, the duration increases by 1 round.
 
+### Extinguish Fire
+
+| **List**: | Transmutation |
+| --- | --- |
+| **Level**: | 2, Uncommon |
+| **Time**: | 2 Actions |
+| **Range**: | 18 meters |
+| **Duration**: | Instantaneous |
+
+You choose a nonmagical fire you can see within range that fits within a 3-meter cube. You extinguish the fire in that area. Alternatively, you can extinguish magical flames: make a contested check of your Magic Proficiency against the DC of the magical fire. On a success, the magical fire is extinguished for the spell' \*\*s duration.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can extinguish an additional 3-meter cube, or the magical fire is extinguished permanently.
+
 ### Eyebite
 
 | **List**: | Necromancy |
@@ -1985,10 +2019,10 @@ Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 tempo
 | --- | --- |
 | **Level**: | 3, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | Self (30-meter cone) |
+| **Range**: | Self (9-meter cone) |
 | **Duration**: | 1 minute |
 
-You project an illusory image of a creature' \*\*s worst fears. Each creature in a 30-meter cone must succeed on a Will Saving Throw or drop whatever it is holding and become Frightened for the duration of the spell.
+You project an illusory image of a creature' \*\*s worst fears. Each creature in a 9-meter cone must succeed on a Will Saving Throw or drop whatever it is holding and become Frightened for the duration of the spell.
 
 While frightened by this spell, a creature must, during each of its turns, move away from you via the safest route unless there is nowhere to move. If the creature ends its turn in a place where it doesn' \*\*t see you, it can make a Will Saving Throw. On a successful save, the spell ends for that creature.
 
@@ -2105,7 +2139,7 @@ You can increase the spell' \*\*s damage by 1d8 when you reach MP 5, MP 11, and 
 | --- | --- |
 | **Level**: | 2, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
 The caster chooses an area with a fire, at least 3 meters across, within range that is directly visible to them. By extinguishing the flames, they can create fireworks or smoke.
@@ -2293,7 +2327,7 @@ You create a 6-meter-radius sphere of fog centered on a point within range. The 
 | **Range**: | Touch |
 | **Duration**: | 1 day |
 
-You create a ward against magical travel that protects up to 3,700 square meters of floor space to a height of 9 m above the floor. For the duration, creatures can' \*\*t teleport into the area or use portals, such as that created by the gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, Ethereal Plane, or the Plane of Shadow.
+You create a ward against magical travel that protects up to 4,000 square meters of floor space to a height of 9 m above the floor. For the duration, creatures can' \*\*t teleport into the area or use portals, such as that created by the gate spell, to enter the area. The spell proofs the area against planar travel, and therefore prevents creatures from accessing the area by way of the Astral Plane, Ethereal Plane, or the Plane of Shadow.
 
 In addition, the spell damages types of creatures that you choose when you cast it. Choose one or more of the following: celestials, elementals, fey, fiends, and undead. When a chosen creature enters the spell' \*\*s area for the first time on a turn or starts its turn there, the creature takes 5d10 radiant or void damage (your choice, when you cast this spell).
 
@@ -2808,6 +2842,8 @@ A willing creature you touch is imbued with bravery. Until the spell ends, the c
 | --- | --- |
 | **Level**: | 1, Uncommon |
 | **Time**: | 2 Actions |
+| **Range**: | 9 meters |
+| **Duration**: | Concentration, up to 1 minute |
 
 A creature within range of your choice that you can see perceives everything as hilariously funny and bursts into loud laughter as long as it is affected by this spell. The target must succeed on a Will Saving Throw or fall prone and lose 1 Action per round in subsequent rounds to laugh. Creatures with an Intelligence score of -2 or less ignore the effect.
 
@@ -2969,7 +3005,7 @@ Make a melee spell attack against a creature within reach. On a hit, the target 
 | --- | --- |
 | **Level**: | 5, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | 300 meters |
+| **Range**: | 90 meters |
 | **Duration**: | 10 minutes |
 
 A swarm of hungry locusts fills a 20-meter-radius sphere centered on a point you choose within range. The sphere spreads around corners. The sphere remains for the duration of the spell, and its area is lightly obscured. The sphere' \*\*s area is difficult terrain.
@@ -2987,7 +3023,7 @@ When the area appears, each creature in it must make a Fortitude Saving Throw. A
 | **Range**: | Touch |
 | **Duration**: | Until dispelled |
 
-You touch an object weighing 2.3 kg or less whose largest dimension is no more than 180 centimeters. The spell leaves a mark on the object' \*\*s surface and invisibly inscribes its name on the sapphire used as the material component. Each time you cast this spell, you must use a different sapphire.
+You touch an object weighing 5 kg or less whose largest dimension is no more than 180 centimeters. The spell leaves a mark on the object' \*\*s surface and invisibly inscribes its name on the sapphire used as the material component. Each time you cast this spell, you must use a different sapphire.
 
 At any time thereafter, you can use 2 Actions to speak the object' \*\*s name and crush the sapphire. The object instantly appears in your hand regardless of physical or planar distance separating you, and the spell ends.
 
@@ -3406,7 +3442,7 @@ This spell can' \*\*t locate an object if any thickness of lead, even a thin she
 | **Range**: | Touch |
 | **Duration**: | 1 hour |
 
-A creature' \*\*s movement increases by 3 meters until the end of the spell.
+A creature' \*\*s movement increases by 1 meter until the end of the spell.
 
 **For each Magic Critical Success** obtained in the Magic Check, you can target an additional creature.
 
@@ -3525,12 +3561,12 @@ You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic
 | --- | --- |
 | **Level**: | 7, Legendary |
 | **Time**: | 1 minute |
-| **Range**: | 300 meters |
+| **Range**: | 90 meters |
 | **Duration**: | 24 hours |
 
-Within range, you conjure an extradimensional dwelling that remains for the duration of the spell. You choose where its entrance is located. The entrance is a shimmering doorway 5 meters wide by 10 meters tall. You and any creature you designate when you cast the spell can enter the extradimensional dwelling as long as the portal remains open. You can open or close the portal if you are within 9 m of it. While closed, the portal is invisible.
+Within range, you conjure an extradimensional dwelling that remains for the duration of the spell. You choose where its entrance is located. The entrance is a shimmering doorway 1 meter wide by 3 meters tall. You and any creature you designate when you cast the spell can enter the extradimensional dwelling as long as the portal remains open. You can open or close the portal if you are within 9 m of it. While closed, the portal is invisible.
 
-Beyond the portal is a magnificent foyer with numerous chambers beyond. The atmosphere is clean, fresh, and warm. You can create as many floors as you like, but the space can' \*\*t exceed 50 cubes, each cube being 10 meters on each side. The place is furnished and decorated as you choose. It contains sufficient food to serve a nine-course banquet for up to 100 people. A staff of 100 near-transparent servants attends all who enter. You decide the visual appearance of these servants and their attire. They are completely obedient to your orders. Each servant can perform any task a normal human servant could perform, but they can' \*\*t attack or take any action that would directly harm another creature. Thus, the servants can fetch things, clean, mend, fold clothes, light fires, serve food, pour wine, and so on. The servants can go anywhere in the mansion but can' \*\*t leave it. Furnishings and other objects created by this spell dissipate into smoke if removed from the mansion. When the spell ends, any creatures inside the extradimensional space are expelled into the open spaces nearest to the entrance.
+Beyond the portal is a magnificent foyer with numerous chambers beyond. The atmosphere is clean, fresh, and warm. You can create as many floors as you like, but the space can' \*\*t exceed 50 cubes, each cube being 3 meters on each side. The place is furnished and decorated as you choose. It contains sufficient food to serve a nine-course banquet for up to 100 people. A staff of 100 near-transparent servants attends all who enter. You decide the visual appearance of these servants and their attire. They are completely obedient to your orders. Each servant can perform any task a normal human servant could perform, but they can' \*\*t attack or take any action that would directly harm another creature. Thus, the servants can fetch things, clean, mend, fold clothes, light fires, serve food, pour wine, and so on. The servants can go anywhere in the mansion but can' \*\*t leave it. Furnishings and other objects created by this spell dissipate into smoke if removed from the mansion. When the spell ends, any creatures inside the extradimensional space are expelled into the open spaces nearest to the entrance.
 
 **For each Magic Critical Success** obtained in the Magic Check, the duration doubles or you remove one month from the count to make it permanent.
 
@@ -3799,7 +3835,7 @@ For the duration of the spell, the touched creature leaves no tracks on the grou
 | **Range**: | 9 m |
 | **Duration**: | 1 hour |
 
-For the duration of the spell, a passage appears at a point within range that you can see, on a wooden, wall, or stone surface (such as a wall, ceiling, or floor) of your choice. Choose the opening' \*\*s dimensions: up to 3 meters wide, 6 meters tall, and 20 meters deep. The passage doesn' \*\*t create instability in the structure surrounding it.
+For the duration of the spell, a passage appears at a point within range that you can see, on a wooden, wall, or stone surface (such as a wall, ceiling, or floor) of your choice. Choose the opening' \*\*s dimensions: up to 1 meter wide, 2 meters tall, and 6 meters deep. The passage doesn' \*\*t create instability in the structure surrounding it.
 
 When the opening disappears, any creature or object still in the passage created by the spell is safely ejected to the nearest unoccupied space next to the surface where you cast the spell.
 
@@ -3852,6 +3888,26 @@ For each additional Action you dedicate to casting the spell, you can choose to 
 If you spend 1 Magic Point in casting the spell, the tendril becomes poisonous and if it hits causes 2 additional Poison damage.
 
 **For each Magic Critical Success** obtained in the Magic Check, the spell creates an additional tendril.
+
+### Plane Shift
+
+| **List**: | Invocation |
+| --- | --- |
+| **Level**: | 7, Legendary |
+| **Time**: | 1 Action |
+| **Range**: | Touch |
+| **Duration**: | Instantaneous |
+| **Component**: | a forked metal rod attuned to the destination plane (worth 250 gp) |
+
+You and up to eight willing creatures holding hands in a circle are transported to a different plane of existence. You can specify a general destination, such as the Bronze City or the Golden Colosseum.
+
+Alternatively, if you know the sequence of symbols of a teleportation circle on another plane, this spell can take you to that circle. If the circle is too small to hold all the creatures you transported, the excess creatures appear in the nearest free spaces around it.
+
+You can use this spell to banish an unwilling creature to another plane. Choose a creature within range and make a melee spell attack against it. On a hit, the creature must succeed on a Fortitude Saving Throw or be transported to a random location on the plane you specified. A creature transported in this way must find its own way back to your current plane of existence.
+
+**For each Magic Critical Success** obtained in the Magic Check, you can transport two additional creatures or increase the precision of the arrival.
+
+**NOTE**: this spell is watched over by Lynx, who actively hunts down any caster who abuses planar travel.
 
 ### Plant Growth
 
@@ -3906,7 +3962,7 @@ The creature is limited in the actions it can perform by the nature of its new f
 | --- | --- |
 | **Level**: | 9, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
 You utter a word of power that forces one creature you can see within range to die instantly. If the creature you choose has 100 Hit Points or fewer, it dies. Otherwise, the spell has no effect.
@@ -3917,7 +3973,7 @@ You utter a word of power that forces one creature you can see within range to d
 | --- | --- |
 | **Level**: | 8, Uncommon |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 minute |
 
 You speak a word of power that can overwhelm the mind of one creature you can see within range. If the target has 150 Hit Points or fewer, it is stunned for 2d4 rounds. Otherwise, the spell has no effect.
@@ -3963,8 +4019,8 @@ This spell is a minor magical trick that novice spellcasters use for practice. Y
 
 - You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, a faint musical note, or an odd odor.
 - You instantaneously light or snuff out a candle, a torch, or a small campfire.
-- You instantaneously clean or soil an object no larger than 1 meter on a side.
-- You chill, warm, or flavor up to 1 cubic meter of nonliving material for 1 hour.
+- You instantaneously clean or soil an object no larger than 30 cm on a side.
+- You chill, warm, or flavor up to a 30 cm cube of nonliving material for 1 hour.
 - You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.
 - You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.
 
@@ -4129,7 +4185,7 @@ All nonmagical food and drink within a 3-meter-radius sphere centered on a point
 | --- | --- |
 | **Level**: | 1, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 minute |
 
 A black beam of debilitating energy shoots from your finger toward a creature within range. Make a ranged spell attack against the target. On a hit, the target, when attacking with a weapon that uses Strength as a modifier, will roll twice for damage taking the lower result until the end of the spell. A creature cannot be affected by more than one Ray of Enfeeblement per day.
@@ -4142,10 +4198,10 @@ A black beam of debilitating energy shoots from your finger toward a creature wi
 | --- | --- |
 | **Level**: | 0, Common |
 | **Time**: | 1 Action |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | Instantaneous |
 
-A frigid beam of blue light strikes a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 10 meters until the start of your next turn.
+A frigid beam of blue light strikes a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 3 meters until the start of your next turn.
 
 You can increase the spell' \*\*s damage by 1d8 when you reach MP 5, MP 11, and MP 17, but it costs 2 Actions to cast it empowered and 2 Magic Points. You also need to have taken Magic Adept a number of times equal to the enhancements you want to apply.
 
@@ -4311,6 +4367,25 @@ The caster gains 2 Temporary Hit Points for each point of Magic Proficiency poss
 The unmodified scores of physical characteristics (Strength, Dexterity, and Constitution) if lower than 2 become 2.
 
 For the entire duration of the spell, the caster is no longer able to cast spells.
+
+### Resurrection
+
+| **List**: | Necromancy |
+| --- | --- |
+| **Level**: | 7, Legendary |
+| **Time**: | 1 hour |
+| **Range**: | Touch |
+| **Duration**: | Instantaneous |
+
+You come into contact with a creature that has been dead for no more than a century, that did not die of old age, and that is not undead. If the creature' \*\*s soul is free and willing, the creature returns to life with all its Hit Points.
+
+This spell closes all mortal wounds and restores every missing part of the body. Bringing a creature back to life, however, imposes a heavy toll: the creature suffers a -4 penalty to all Attack Rolls, Saving Throws, and Skill Checks. Each time the creature completes a night' \*\*s rest, the penalty decreases by 1 until it disappears.
+
+The spell cannot bring back to life creatures that died of old age, nor create a new soul if the original is not free or is unwilling to return.
+
+**For each Magic Critical Success** obtained in the Magic Check, the resurrected creature suffers no penalty, or it can be brought back to life even if it died longer ago (up to 1,000 years per critical success).
+
+**NOTE**: only a Patron or a caster of very high level and Trait score can cast this spell.
 
 ### Reverse Gravity
 
@@ -4565,7 +4640,7 @@ A sudden loud ringing noise, very intense, erupts from a point of your choice wi
 
 An invisible barrier of magical force appears to protect you. Until the beginning of your next round, you have a +1 bonus to Defense and take no damage from the first Arcane dart and Eldritch Blast that hits you in the round.
 
-If cast by spending 1 Magic Point, the Defense bonus increases to +2, and the casting time becomes a Reaction. By spending 2 Magic Points, in addition to the previous modifications, the target becomes any creature within 6 meters.
+If cast by spending 1 Magic Point, the Defense bonus increases to +2, and the casting time becomes a Reaction. By spending 1 Magic Point, in addition to the previous modifications, the target becomes any creature within 6 meters.
 
 **For each Critical Magical Success** obtained in the Magic Check, you increase the duration by 1 round.
 
@@ -4718,7 +4793,7 @@ You give the semblance of life and Intelligence to a corpse at range, chosen by 
 | --- | --- |
 | **Level**: | 3, Rare |
 | **Time**: | 2 Actions |
-| **Range**: | Self (30-meter radius) |
+| **Range**: | Self (9-meter radius) |
 | **Duration**: | 10 minutes |
 
 You imbue plants within 9 m of you with sentience and limited mobility, giving them the ability to communicate with you and follow simple commands. You can question plants about events that occurred in the spell' \*\*s area within the last day, gaining information about creatures that have passed, weather, and other circumstances. You can also transform difficult terrain caused by plant growth (such as bushes and thick underbrush) into ordinary terrain for the duration of the spell.
@@ -4812,19 +4887,19 @@ So, for example, you could shape a large stone into a weapon, idol, or coffin, o
 - **Spell List**:: Earth
 - **Level**:: 5, Uncommon - Very Rare
 - **Casting Time**:: 2 Actions
-- **Range**:: 150 meters
+- **Range**:: 45 meters
 - **Duration**:: Instantaneous
 
-This spell transforms any type of natural rock into an equal volume of mud. Magical stone is not affected by the spell. The spell affects up to 2 cubes of 10x10x10 meters. The depth of mud created cannot exceed 10 meters. Creatures unable to fly, levitate, or otherwise free themselves from the mud sink up to their waist or chest; such creatures are restrained and the terrain becomes doubly difficult. Creatures large enough to walk on the bottom of the mud pool can wade through the area as difficult terrain.
+This spell transforms any type of natural rock into an equal volume of mud. Magical stone is not affected by the spell. The spell affects up to 2 cubes of 3x3x3 meters. The depth of mud created cannot exceed 3 meters. Creatures unable to fly, levitate, or otherwise free themselves from the mud sink up to their waist or chest; such creatures are restrained and the terrain becomes doubly difficult. Creatures large enough to walk on the bottom of the mud pool can wade through the area as difficult terrain.
 
-If Stone to Mud is cast on the ceiling of a cave or tunnel, the mud falls to the floor and spreads out in a pool 3 meters deep. The falling mud and the resulting landslide inflict 8d6 bludgeoning damage to anyone caught directly beneath the area if they don' \*\*t halve the damage with a Reflex Saving Throw.
+If Stone to Mud is cast on the ceiling of a cave or tunnel, the mud falls to the floor and spreads out in a pool 1 meter deep. The falling mud and the resulting landslide inflict 8d6 bludgeoning damage to anyone caught directly beneath the area if they don' \*\*t halve the damage with a Reflex Saving Throw.
 
 Castles and large stone buildings are generally immune to the effects of the spell, as Stone to Mud doesn' \*\*t reach deep enough to undermine the foundations. However, smaller buildings often rest on foundations shallow enough to be damaged or even destroyed by the spell' \*\*s effects.
 
 The mud remains until a Dispel Magic or Mud to Stone spell is successfully used, which restores its substance, but not necessarily its form. Natural evaporation turns the mud into normal ground over several days depending on exposure to sun, wind, and natural drying.
 If a creature is in the mud when the Mud to Stone spell is cast, it can make a Reflex Saving Throw to free itself; otherwise, a Fortitude Saving Throw with Strength at DC 26 is required or 30 damage is taken to break the stone.
 
-**For each Magic Critical Success** obtained in the Magic Check, you affect an additional 10x10x10 meter cube.
+**For each Magic Critical Success** obtained in the Magic Check, you affect an additional 3x3x3 meter cube.
 
 ### Stoneskin
 
@@ -5379,7 +5454,7 @@ This spell grants the ability to move across any liquid surface (such as water, 
 | --- | --- |
 | **Level**: | 2, Common |
 | **Time**: | 2 Actions |
-| **Range**: | 60 meters |
+| **Range**: | 18 meters |
 | **Duration**: | 1 hour |
 
 You conjure a mass of thick, sticky webbing at a point of your choice within range. For the duration, the webs fill a 10-meter-radius sphere from the designated point. The webs are difficult terrain and lightly obscure their area.
@@ -5492,772 +5567,932 @@ You create a magical zone that guards against deception in a 3-meter radius sphe
 
 Next to each spell is indicated the Rarity and level of the spell.
 
-| **ABJURATION** |
-| --- |
-| Resistance, Common, 0 |
-| Alarm, Common, 1 |
-| Lesser Protection from Energy, Rare, 1 |
-| Mage Armor, Uncommon, 1 |
-| Remove Fear, Common, 1 |
-| Sanctuary, Common, 1 |
-| Arcane Lock, Common, 2 |
-| Close Portal, Rare, 2 |
-| Protection from Poison, Uncommon, 2 |
-| Warding Bond, Common, 2 |
-| Counterspell, Common, 3 |
-| Dispel Magic, Common, 3 |
-| Glyph of Warding, Common, 3 |
-| Magic Circle, Common, 3 |
-| Nondetection, Uncommon, 3 |
-| Protection from Energy, Common, 3 |
-| Remove Curse, Common, 3 |
-| Banishment, Common, 4 |
-| Freedom of Movement, Common, 4 |
-| Life Bubble, Uncommon, 4 |
-| Private Sanctum, Very Rare, 4 |
-| Dispel Evil and Good, Rare, 5 |
-| Greater Dispel Magic, Rare, 5 |
-| Forbiddance, Uncommon, 6 |
-| Globe of Invulnerability, Common, 6 |
-| Guards and Wards, Uncommon, 6 |
-| Symbol, Uncommon, 7 |
-| Anti-Magic Field, Rare, 8 |
-| Holy Aura, Common, 8 |
-| Mind Blank, Uncommon, 8 |
-| Imprisonment, Rare, 9 |
-| Prismatic Wall, Rare, 9 |
-| **AIR** |
-| Shocking Grasp, Common, 0 |
-| Elemental Weapon, Very Rare, 1 |
-| Feather Fall, Common, 1 |
-| Fog Cloud, Common, 1 |
-| Jump, Common, 1 |
-| Thunderwave, Common, 1 |
-| Glitterdust, Uncommon, 2 |
-| Gust of Wind, Common, 2 |
-| Levitate, Common, 2 |
-| Call Lightning, Common, 3 |
-| Fly, Common, 3 |
-| Lightning Bolt, Common, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Water Breathing, Common, 3 |
-| Wind Wall, Uncommon, 3 |
-| Air Walk, Uncommon, 4 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Life Bubble, Uncommon, 4 |
-| Conjure Elemental, Rare, 5 |
-| Chain Lightning, Rare, 6 |
-| Wind Walk, Uncommon, 6 |
-| Control Weather, Very Rare, 8 |
-| **ANIMALS AND PLANTS** |
-| Piercing Tendrils, Uncommon, 0 |
-| Poison Spray, Uncommon, 0 |
-| Shillelagh, Common, 0 |
-| Animal Friendship, Uncommon, 1 |
-| Entangle, Common, 1 |
-| Grease, Common, 1 |
-| Purify Food and Drink, Common, 1 |
-| Speak with Animals, Common, 1 |
-| Animal Messenger, Common, 2 |
-| Spike Growth, Common, 2 |
-| Barkskin, Common, 2 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Conjure Mount, Common, 2 |
-| Goodberry, Common, 2 |
-| Kyrin' \*\*s Acorn Barrage, Uncommon, 2 |
-| Locate Animals or Plants, Uncommon, 2 |
-| Pass without Trace, Common, 2 |
-| Web, Common, 2 |
-| Conjure Animals, Uncommon, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Plant Growth, Uncommon, 3 |
-| Speak with Plants, Rare, 3 |
-| Sticks to Snakes, Uncommon, 3 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Giant Insect, Uncommon, 4 |
-| Polymorph, Common, 4 |
-| Animal Barrier, Rare, 5 |
-| Antilife Shell, Uncommon, 5 |
-| Awaken, Rare, 5 |
-| Insect Plague, Rare, 5 |
-| Kyrin' \*\*s Chestnut Barrage, Very Rare, 5 |
-| Reincarnate, Rare, 5 |
-| Tree Stride, Rare, 5 |
-| Transport via Plants, Very Rare, 6 |
-| Wall of Thorns, Uncommon, 6 |
-| True Polymorph, Rare, 9 |
-| **CONJURATION** |
-| Acid Splash, Common, 0 |
-| Create Beer, Rare, 0 |
-| Mage Hand, Common, 0 |
-| Floating Disk, Common, 1 |
-| Invisible Cook, Common, 1 |
-| Create Pit, Uncommon, 2 |
-| Greater Blessing, Uncommon, 2 |
-| Misty Step, Rare, 2 |
-| Spiritual Weapon, Common, 2 |
-| Create Food and Water, Common, 3 |
-| Supreme Blessing, Rare, 3 |
-| Black Tentacles, Uncommon, 4 |
-| Dimension Door, Common, 4 |
-| Teleportation Circle, Uncommon, 5 |
-| Blade Barrier, Common, 6 |
-| Instant Summons, Rare, 6 |
-| Sunbeam, Uncommon, 6 |
-| Word of Retreat, Rare, 6 |
-| Limited Wish, Very Rare, 7 |
-| Magnificent Mansion, Legendary, 7 |
-| Teleport, Common, 7 |
-| Maze, Rare, 8 |
-| Wish, Legendary, 9 |
-| **DIVINATION** |
-| Guidance, Common, 0 |
-| True Strike, Common, 0 |
-| Comprehend Languages, Common, 1 |
-| Detect Poison and Disease, Uncommon, 1 |
-| Know Traits, Legendary, 1 |
-| Augury, Common, 2 |
-| Comprehend Writings, Uncommon, 2 |
-| Detect Plants, Uncommon, 2 |
-| Detect Thoughts, Rare, 2 |
-| Find Traps, Common, 2 |
-| Locate Object, Common, 2 |
-| See Invisibility, Common, 2 |
-| Clairvoyance, Common, 3 |
-| Tongues, Common, 3 |
-| Arcane Eye, Common, 4 |
-| Locate Creature, Common, 4 |
-| Commune, Rare, 5 |
-| Commune with Nature, Very Rare, 5 |
-| Legend Lore, Common, 5 |
-| Scrying, Rare, 5 |
-| Telepathic Bond, Rare, 5 |
-| Divination, Rare, 6 |
-| Find the Path, Uncommon, 6 |
-| Speak with Creatures, Rare, 6 |
-| Stone Tell, Rare, 6 |
-| True Seeing, Rare, 6 |
-| Foresight, Uncommon, 9 |
-| **EARTH** |
-| Mending, Common, 0 |
-| Eithne' \*\*s Mud Ball, Uncommon, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Kyrin' \*\*s Earth Reading, Uncommon, 2 |
-| Pass without Trace, Common, 2 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Meld into Stone, Common, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Stone Shape, Common, 4 |
-| Stoneskin, Uncommon, 4 |
-| Conjure Elemental, Rare, 5 |
-| Passwall, Uncommon, 5 |
-| Stone to Mud - Mud to Stone, Uncommon - Very Rare, 5 |
-| Flesh to Stone - Stone to Flesh, Uncommon - Rare, 6 |
-| Move Earth, Uncommon, 6 |
-| Stone Tell, Rare, 6 |
-| Transport via Plants, Very Rare, 6 |
-| Earthquake, Very Rare, 8 |
-| Meteor Swarm, Legendary, 9 |
-| **ENCHANTMENT** |
-| Finger, Rare, 0 |
-| Vicious Mockery, Common, 0 |
-| Bane, Common, 1 |
-| Charm Person, Common, 1 |
-| Command, Common, 1 |
-| Heroism, Uncommon, 1 |
-| Hideous Laughter, Uncommon, 1 |
-| Sleep, Common, 1 |
-| Calm Emotions, Common, 2 |
-| Enthrall, Common, 2 |
-| Hold Person, Common, 2 |
-| Suggestion, Rare, 2 |
-| Zone of Truth, Uncommon, 2 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Compulsion, Uncommon, 4 |
-| Confusion, Common, 4 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Greater Hold Person, Uncommon, 4 |
-| Dominate Person, Uncommon, 5 |
-| Geas, Rare, 5 |
-| Hold Monster, Common, 5 |
-| Modify Memory, Very Rare, 5 |
-| Mass Suggestion, Very Rare, 6 |
-| Antipathy/Sympathy, Rare, 8 |
-| Contagious Confusion, Very Rare, 8 |
-| Dominate Monster, Uncommon, 8 |
-| Feeblemind, Rare, 8 |
-| Irresistible Dance, Legendary, 8 |
-| Power Word Stun, Uncommon, 8 |
-| Power Word Kill, Rare, 9 |
-| **EVOCATION** |
-| Cattalm' \*\*s Slap, Uncommon, 1 |
-| Dancing Lights, Uncommon, 1 |
-| Darkness, Common, 1 |
-| Eldritch Blast, Common, 1 |
-| Guiding Bolt, Uncommon, 1 |
-| Luminescence, Uncommon, 1 |
-| Searing Smite, Rare, 1 |
-| Unseen Servant, Common, 1 |
-| Laydel' \*\*s Tear, Very Rare/Common, 2 |
-| Prayer, Uncommon, 3 |
-| Shimmering Smite, Uncommon, 2 |
-| Blinding Smite, Rare, 3 |
-| Daylight, Common, 3 |
-| Sending, Common, 3 |
-| Tiny Hut, Uncommon, 3 |
-| Faithful Hound, Rare, 4 |
-| Secret Chest, Rare, 4 |
-| Arcane Hand, Uncommon, 5 |
-| Hallow, Rare, 5 |
-| Wall of Force, Common, 5 |
-| Wall of Stone, Common, 5 |
-| Circle of Death, Very Rare, 6 |
-| Contingency, Uncommon, 6 |
-| Heroes' \*\* Feast, Uncommon, 6 |
-| Arcane Sword, Rare, 7 |
-| Prismatic Spray, Rare, 7 |
-| Sunburst, Rare, 8 |
-| **FIRE** |
-| Produce Flame, Common, 0 |
-| Burning Wave, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Fire Bolt, Common, 1 |
-| Fire Master, Uncommon, 2 |
-| Flame Blade, Common, 2 |
-| Flamethrower, Rare, 2 |
-| Flaming Sphere, Common, 2 |
-| Glitterdust, Uncommon, 2 |
-| Heat Metal, Uncommon, 2 |
-| Scorching Ray, Common, 2 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Fireball, Common, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Fire Shield, Uncommon, 4 |
-| Wall of Fire, Common, 4 |
-| Conjure Elemental, Rare, 5 |
-| Flame Strike, Common, 5 |
-| Delayed Blast Fireball, Rare, 7 |
-| Fire Storm, Rare, 7 |
-| Incendiary Cloud, Rare, 8 |
-| Meteor Swarm, Legendary, 9 |
-| **HEALING** |
-| Cure Wounds, Common, 1 |
-| Aid, Uncommon, 2 |
-| Lesser Restoration, Common, 2 |
-| Prayer of Healing, Common, 2 |
-| Remove Disease, Common, 2 |
-| Blessing of Life, Rare, 3 |
-| Destroy Undead, Uncommon, 3 |
-| Neutralize Poison, Common, 3 |
-| Revivify, Very Rare, 3 |
-| Vigor, Rare, 4 |
-| Greater Restoration, Uncommon, 5 |
-| Heal, Rare, 6 |
-| Mass Heal, Legendary, 9 |
-| **ILLUSION** |
-| Color Spray, Common, 1 |
-| Disguise Self, Common, 1 |
-| Illusory Script, Common, 1 |
-| Silent Image, Common, 1 |
-| Ventriloquism, Common, 1 |
-| Arcanist' \*\*s Magic Aura, Uncommon, 2 |
-| Blur, Common, 2 |
-| Invisibility, Common, 2 |
-| Magic Mouth, Common, 2 |
-| Mirror Image, Common, 2 |
-| Silence, Common, 2 |
-| Circle of Invisibility, Uncommon, 3 |
-| Fear, Uncommon, 3 |
-| Hypnotic Pattern, Common, 3 |
-| Major Image, Common, 3 |
-| Phantom Steed, Common, 3 |
-| Greater Invisibility, Uncommon, 4 |
-| Hallucinatory Terrain, Uncommon, 4 |
-| Phantasmal Killer, Uncommon, 4 |
-| Creation, Rare, 5 |
-| Dream, Uncommon, 5 |
-| Mislead, Uncommon, 5 |
-| Seeming, Uncommon, 5 |
-| Programmed Illusion, Uncommon, 6 |
-| Arcane Mirage, Rare, 7 |
-| Project Image, Uncommon, 7 |
-| Weird, Rare, 9 |
-| **INVOCATION** |
-| Divine Favor, Uncommon, 1 |
-| Branding Smite, Common, 2 |
-| Shatter, Common, 2 |
-| Forcecage, Rare, 6 |
-| Divine Word, Very Rare, 7 |
-| **NECROMANCY** |
-| Chill Touch, Common, 0 |
-| Cry of Pain, Rare, 1 |
-| False Life, Common, 1 |
-| Ray of Enfeeblement, Common, 1 |
-| Aid, Uncommon, 2 |
-| Blindness/Deafness, Common, 2 |
-| Death Ray, Rare, 2 |
-| Gentle Repose, Uncommon, 2 |
-| Inflict Wounds, Common, 2 |
-| Animate Dead, Common, 3 |
-| Apparent Death, Uncommon, 3 |
-| Bestow Curse, Uncommon, 3 |
-| Greater Blindness/Deafness, Uncommon, 3 |
-| Revivify, Very Rare, 3 |
-| Speak with Dead, Rare, 3 |
-| Vampiric Touch, Rare, 3 |
-| Blight, Uncommon, 4 |
-| Death Ward, Uncommon, 4 |
-| Contagion, Uncommon, 5 |
-| Create Undead, Uncommon, 6 |
-| Eyebite, Very Rare, 6 |
-| Finger of Death, Rare, 6 |
-| Harm, Uncommon, 6 |
-| Magic Jar, Very Rare, 6 |
-| **TRANSMUTATION** |
-| Message, Common, 0 |
-| Expeditious Retreat, Uncommon, 1 |
-| Longstrider, Very Rare, 1 |
-| Alter Self, Uncommon, 2 |
-| Catnap, Legendary, 2 |
-| Clumsiness, Rare, 2 |
-| Darkvision, Common, 2 |
-| Enhanced Ability, Common, 2 |
-| Enlarge/Reduce, Common, 2 |
-| Knock, Common, 2 |
-| Magic Weapon, Common, 2 |
-| Rope Trick, Common, 2 |
-| Spider Climb, Uncommon, 2 |
-| Blink, Uncommon, 3 |
-| Gaseous Form, Uncommon, 3 |
-| Haste, Uncommon, 3 |
-| Slow, Uncommon, 3 |
-| Fabricate, Common, 4 |
-| Animate Objects, Common, 5 |
-| Telekinesis, Uncommon, 5 |
-| Disintegrate, Uncommon, 6 |
-| Restser' \*\*s Furious Transformation, Very Rare, 6 |
-| Etherealness, Rare, 7 |
-| Regenerate, Legendary, 7 |
-| Reverse Gravity, Rare, 7 |
-| Sequester, Rare, 7 |
-| Statue, Rare, 7 |
-| Glibness, Rare, 8 |
-| Shapechange, Rare, 9 |
-| Time Stop, Very Rare, 9 |
-| **WATER** |
-| Ray of Frost, Common, 0 |
-| Create or Destroy Water, Common, 1 |
-| Cure Wounds, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Fog Cloud, Common, 1 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Neutralize Poison, Common, 3 |
-| Sleet Storm, Very Rare, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Water Breathing, Common, 3 |
-| Water Walk, Common, 3 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Control Water, Common, 4 |
-| Fire Shield, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Cloudkill, Rare, 5 |
-| Cone of Cold, Common, 5 |
-| Conjure Elemental, Rare, 5 |
-| Freezing Sphere, Rare, 6 |
-| Wall of Ice, Common, 6 |
-| Control Weather, Very Rare, 8 |
-| **UNIVERSAL** |
-| Arcane Mark, Common, 0 |
-| Druidcraft, Uncommon, 0 |
-| Ljust' \*\*s Tear, Uncommon, 0 |
-| Minor Illusion, Common, 0 |
-| Prestidigitation, Common, 0 |
-| Sacred Flame, Common, 0 |
-| Shield, Common, 0 |
-| Thaumaturgy, Uncommon, 0 |
-| Arcane dart, Common, 1 |
-| Bless, Common, 1 |
-| CTRLC+CTRLV, Very Rare, 1 |
-| Detect Magic, Common, 1 |
-| Identify, Common, 1 |
-| Lesser Bestow Curse, Common, 1 |
-| Light, Common, 1 |
-| Read Magic, Common, 1 |
-| Bless Water, Common, 2 |
-| Continual Flame, Legendary, 2 |
+| **Positive** (+1) | **Neutral** (0) | **Negative** (-1) |
+| --- | --- | --- |
+| Pos. Energy | Fire | Neg. Energy |
+| Light | Cold | Void |
+| Sound | |
+|  | Electricity | |
 
-## Spells by Level
+No Patron is wholly good or unreservedly wicked. Just as mortal nature is multifaceted and shifts with circumstance, so too can deities display surprising mercy or unexpected wrath.
 
-Listed are spells in order by level and alphabetically. See Chapter Magic Item Generation (page ) to generate random Tomes.
+### Miracles, Interventions, and Prodigies
 
-| **Level 0 - Cantrips** |
-| --- |
-| Acid Splash, Common, 0 |
-| Arcane Mark, Common, 0 |
-| Aura of Purity, Unknown, 0 |
-| Chill Touch, Common, 0 |
-| Create Beer, Rare, 0 |
-| Druidcraft, Uncommon, 0 |
-| Efrem' \*\*s Blessings, Unknown, 0 |
-| Finger, Rare, 0 |
-| Guidance, Common, 0 |
-| Ledyal' \*\*s Blessing, Unknown, 0 |
-| Ljust' \*\*s Tear, Uncommon, 0 |
-| Mage Hand, Common, 0 |
-| Mending, Common, 0 |
-| Message, Common, 0 |
-| Minor Illusion, Common, 0 |
-| Piercing Tendrils, Uncommon, 0 |
-| Poison Spray, Uncommon, 0 |
-| Prestidigitation, Common, 0 |
-| Produce Flame, Common, 0 |
-| Ray of Frost, Common, 0 |
-| Resistance, Common, 0 |
-| Sacred Flame, Common, 0 |
-| Shield, Common, 0 |
-| Shillelagh, Common, 0 |
-| Shocking Grasp, Common, 0 |
-| Thaumaturgy, Uncommon, 0 |
-| True Strike, Common, 0 |
-| Vicious Mockery, Common, 0 |
-| **Level 1** |
-| Alarm, Common, 1 |
-| Animal Friendship, Uncommon, 1 |
-| Arcane dart, Common, 1 |
-| Bane, Common, 1 |
-| Bless, Common, 1 |
-| Burning Wave, Common, 1 |
-| Cattalm' \*\*s Slap, Uncommon, 1 |
-| Charm Person, Common, 1 |
-| Color Spray, Common, 1 |
-| Command, Common, 1 |
-| Comprehend Languages, Common, 1 |
-| Create or Destroy Water, Common, 1 |
-| Cry of Pain, Rare, 1 |
-| CTRLC+CTRLV, Very Rare, 1 |
-| Cure Wounds, Common, 1 |
-| Dancing Lights, Uncommon, 1 |
-| Darkness, Common, 1 |
-| Detect Magic, Common, 1 |
-| Detect Poison and Disease, Uncommon, 1 |
-| Disguise Self, Common, 1 |
-| Divine Favor, Uncommon, 1 |
-| Eithne' \*\*s Mud Ball, Uncommon, 1 |
-| Eldritch Blast, Common, 1 |
-| Elemental Weapon, Very Rare, 1 |
-| Entangle, Common, 1 |
-| Expeditious Retreat, Uncommon, 1 |
-| False Life, Common, 1 |
-| Feather Fall, Common, 1 |
-| Fire Bolt, Common, 1 |
-| Floating Disk, Common, 1 |
-| Fog Cloud, Common, 1 |
-| Grease, Common, 1 |
-| Guiding Bolt, Uncommon, 1 |
-| Heroism, Uncommon, 1 |
-| Hideous Laughter, Uncommon, 1 |
-| Identify, Common, 1 |
-| Illusory Script, Common, 1 |
-| Invisible Cook, Common, 1 |
-| Jump, Common, 1 |
-| Know Traits, Legendary, 1 |
-| Lesser Bestow Curse, Common, 1 |
-| Lesser Protection from Energy, Rare, 1 |
-| Light, Common, 1 |
-| Longstrider, Very Rare, 1 |
-| Luminescence, Uncommon, 1 |
-| Mage Armor, Uncommon, 1 |
-| Purify Food and Drink, Common, 1 |
-| Ray of Enfeeblement, Common, 1 |
-| Read Magic, Common, 1 |
-| Remove Fear, Common, 1 |
-| Sanctuary, Common, 1 |
-| Searing Smite, Rare, 1 |
-| Silent Image, Common, 1 |
-| Sleep, Common, 1 |
-| Speak with Animals, Common, 1 |
-| Thunderwave, Common, 1 |
-| Unseen Servant, Common, 1 |
-| Ventriloquism, Common, 1 |
-| **Level 2** |
-| Aid, Uncommon, 2 |
-| Alter Self, Uncommon, 2 |
-| Animal Messenger, Common, 2 |
-| Arcane Lock, Common, 2 |
-| Arcanist' \*\*s Magic Aura, Uncommon, 2 |
-| Augury, Common, 2 |
-| Barkskin, Common, 2 |
-| Bless Water, Common, 2 |
-| Blindness/Deafness, Common, 2 |
-| Blur, Common, 2 |
-| Branding Smite, Common, 2 |
-| Calm Emotions, Common, 2 |
-| Catnap, Legendary, 2 |
-| Close Portal, Rare, 2 |
-| Clumsiness, Rare, 2 |
-| Comprehend Writings, Uncommon, 2 |
-| Concentrated Kyrin Currant Juice, Uncommon, 2 |
-| Conjure Mount, Common, 2 |
-| Continual Flame, Legendary, 2 |
-| Create Pit, Uncommon, 2 |
-| Darkvision, Common, 2 |
-| Death Ray, Rare, 2 |
-| Detect Plants, Uncommon, 2 |
-| Detect Thoughts, Rare, 2 |
-| Enhanced Ability, Common, 2 |
-| Enlarge/Reduce, Common, 2 |
-| Enthrall, Common, 2 |
-| Find Traps, Common, 2 |
-| Fire Master, Uncommon, 2 |
-| Flame Blade, Common, 2 |
-| Flamethrower, Rare, 2 |
-| Flaming Sphere, Common, 2 |
-| Gentle Repose, Uncommon, 2 |
-| Glitterdust, Uncommon, 2 |
-| Goodberry, Common, 2 |
-| Greater Blessing, Uncommon, 2 |
-| Gust of Wind, Common, 2 |
-| Heat Metal, Uncommon, 2 |
-| Hold Person, Common, 2 |
-| Inflict Wounds, Common, 2 |
-| Invisibility, Common, 2 |
-| Knock, Common, 2 |
-| Kyrin' \*\*s Acorn Barrage, Uncommon, 2 |
-| Kyrin' \*\*s Earth Reading, Uncommon, 2 |
-| Laydel' \*\*s Tear, Very Rare/Common, 2 |
-| Lesser Restoration, Common, 2 |
-| Levitate, Common, 2 |
-| Locate Animals or Plants, Uncommon, 2 |
-| Locate Object, Common, 2 |
-| Magic Mouth, Common, 2 |
-| Magic Weapon, Common, 2 |
-| Mirror Image, Common, 2 |
-| Misty Step, Rare, 2 |
-| Pass without Trace, Common, 2 |
-| Prayer of Healing, Common, 2 |
-| Protection from Poison, Uncommon, 2 |
-| Remove Disease, Common, 2 |
-| Restser' \*\*s Acid Arrow, Common, 2 |
-| Rope Trick, Common, 2 |
-| Scorching Ray, Common, 2 |
-| See Invisibility, Common, 2 |
-| Shatter, Common, 2 |
-| Shimmering Smite, Uncommon, 2 |
-| Silence, Common, 2 |
-| Spider Climb, Uncommon, 2 |
-| Spike Growth, Common, 2 |
-| Spiritual Weapon, Common, 2 |
-| Suggestion, Rare, 2 |
-| Warding Bond, Common, 2 |
-| Web, Common, 2 |
-| Zone of Truth, Uncommon, 2 |
-| **Level 3** |
-| Animate Dead, Common, 3 |
-| Apparent Death, Uncommon, 3 |
-| Bestow Curse, Uncommon, 3 |
-| Blessing of Life, Rare, 3 |
-| Blinding Smite, Rare, 3 |
-| Blink, Uncommon, 3 |
-| Call Lightning, Common, 3 |
-| Cattalm' \*\*s Blessing, Very Rare, 3 |
-| Circle of Invisibility, Uncommon, 3 |
-| Clairvoyance, Common, 3 |
-| Conjure Animals, Uncommon, 3 |
-| Counterspell, Common, 3 |
-| Create Food and Water, Common, 3 |
-| Daylight, Common, 3 |
-| Destroy Undead, Uncommon, 3 |
-| Dispel Magic, Common, 3 |
-| Fear, Uncommon, 3 |
-| Fireball, Common, 3 |
-| Fly, Common, 3 |
-| Gaseous Form, Uncommon, 3 |
-| Glyph of Warding, Common, 3 |
-| Greater Blindness/Deafness, Uncommon, 3 |
-| Haste, Uncommon, 3 |
-| Hypnotic Pattern, Common, 3 |
-| Kyrin' \*\*s Flaming Acorn Barrage, Rare, 3 |
-| Kyrin' \*\*s Lemon Barrage, Rare, 3 |
-| Lightning Bolt, Common, 3 |
-| Magic Circle, Common, 3 |
-| Major Image, Common, 3 |
-| Meld into Stone, Common, 3 |
-| Nondetection, Uncommon, 3 |
-| Phantom Steed, Common, 3 |
-| Plant Growth, Uncommon, 3 |
-| Prayer, Uncommon, 3 |
-| Protection from Energy, Common, 3 |
-| Remove Curse, Common, 3 |
-| Neutralize Poison, Common, 3 |
-| Revivify, Very Rare, 3 |
-| Sending, Common, 3 |
-| Sleet Storm, Very Rare, 3 |
-| Slow, Uncommon, 3 |
-| Speak with Dead, Rare, 3 |
-| Speak with Plants, Rare, 3 |
-| Sticks to Snakes, Uncommon, 3 |
-| Stinking Cloud, Uncommon, 3 |
-| Supreme Blessing, Rare, 3 |
-| Tiny Hut, Uncommon, 3 |
-| Tongues, Common, 3 |
-| Vampiric Touch, Rare, 3 |
-| Water Breathing, Common, 3 |
-| Water Walk, Common, 3 |
-| Wind Wall, Uncommon, 3 |
-| **Level 4** |
-| Air Walk, Uncommon, 4 |
-| Arcane Eye, Common, 4 |
-| Banishment, Common, 4 |
-| Black Tentacles, Uncommon, 4 |
-| Blight, Uncommon, 4 |
-| Compulsion, Uncommon, 4 |
-| Confusion, Common, 4 |
-| Conjure Minor Elementals, Uncommon, 4 |
-| Control Water, Common, 4 |
-| Death Ward, Uncommon, 4 |
-| Dimension Door, Common, 4 |
-| Dominate Beast, Very Rare - Common, 4 |
-| Fabricate, Common, 4 |
-| Faithful Hound, Rare, 4 |
-| Fire Shield, Uncommon, 4 |
-| Freedom of Movement, Common, 4 |
-| Giant Insect, Uncommon, 4 |
-| Greater Hold Person, Uncommon, 4 |
-| Greater Invisibility, Uncommon, 4 |
-| Hallucinatory Terrain, Uncommon, 4 |
-| Ice Storm, Uncommon, 4 |
-| Life Bubble, Uncommon, 4 |
-| Locate Creature, Common, 4 |
-| Phantasmal Killer, Uncommon, 4 |
-| Polymorph, Common, 4 |
-| Private Sanctum, Very Rare, 4 |
-| Secret Chest, Rare, 4 |
-| Stone Shape, Common, 4 |
-| Stoneskin, Uncommon, 4 |
-| Vigor, Rare, 4 |
-| Wall of Fire, Common, 4 |
-| **Level 5** |
-| Animate Objects, Common, 5 |
-| Animal Barrier, Rare, 5 |
-| Antilife Shell, Uncommon, 5 |
-| Arcane Hand, Uncommon, 5 |
-| Awaken, Rare, 5 |
-| Cloudkill, Rare, 5 |
-| Commune, Rare, 5 |
-| Commune with Nature, Very Rare, 5 |
-| Cone of Cold, Common, 5 |
-| Conjure Elemental, Rare, 5 |
-| Contagion, Uncommon, 5 |
-| Creation, Rare, 5 |
-| Dispel Evil and Good, Rare, 5 |
-| Dominate Person, Uncommon, 5 |
-| Dream, Uncommon, 5 |
-| Flame Strike, Common, 5 |
-| Geas, Rare, 5 |
-| Greater Dispel Magic, Rare, 5 |
-| Greater Restoration, Uncommon, 5 |
-| Hallow, Rare, 5 |
-| Hold Monster, Common, 5 |
-| Insect Plague, Rare, 5 |
-| Kyrin' \*\*s Chestnut Barrage, Very Rare, 5 |
-| Legend Lore, Common, 5 |
-| Mislead, Uncommon, 5 |
-| Modify Memory, Very Rare, 5 |
-| Passwall, Uncommon, 5 |
-| Reincarnate, Rare, 5 |
-| Scrying, Rare, 5 |
-| Seeming, Uncommon, 5 |
-| Stone to Mud - Mud to Stone, Uncommon - Very Rare, 5 |
-| Telekinesis, Uncommon, 5 |
-| Telepathic Bond, Rare, 5 |
-| Teleportation Circle, Uncommon, 5 |
-| Tree Stride, Rare, 5 |
-| Wall of Force, Common, 5 |
-| Wall of Stone, Common, 5 |
-| **Level 6** |
-| Blade Barrier, Common, 6 |
-| Chain Lightning, Rare, 6 |
-| Circle of Death, Very Rare, 6 |
-| Contingency, Uncommon, 6 |
-| Create Undead, Uncommon, 6 |
-| Disintegrate, Uncommon, 6 |
-| Divination, Rare, 6 |
-| Eyebite, Very Rare, 6 |
-| Find the Path, Uncommon, 6 |
-| Finger of Death, Rare, 6 |
-| Flesh to Stone - Stone to Flesh, Uncommon - Rare, 6 |
-| Forbiddance, Uncommon, 6 |
-| Forcecage, Rare, 6 |
-| Freezing Sphere, Rare, 6 |
-| Globe of Invulnerability, Common, 6 |
-| Guards and Wards, Uncommon, 6 |
-| Harm, Uncommon, 6 |
-| Heal, Rare, 6 |
-| Heroes' \*\* Feast, Uncommon, 6 |
-| Instant Summons, Rare, 6 |
-| Magic Jar, Very Rare, 6 |
-| Mass Suggestion, Very Rare, 6 |
-| Move Earth, Uncommon, 6 |
-| Programmed Illusion, Uncommon, 6 |
-| Restser' \*\*s Furious Transformation, Very Rare, 6 |
-| Speak with Creatures, Rare, 6 |
-| Stone Tell, Rare, 6 |
-| Sunbeam, Uncommon, 6 |
-| Transport via Plants, Very Rare, 6 |
-| True Seeing, Rare, 6 |
-| Wall of Ice, Common, 6 |
-| Wall of Thorns, Uncommon, 6 |
-| Wind Walk, Uncommon, 6 |
-| Word of Retreat, Rare, 6 |
-| **Level 7** |
-| Arcane Mirage, Rare, 7 |
-| Arcane Sword, Rare, 7 |
-| Delayed Blast Fireball, Rare, 7 |
-| Divine Word, Very Rare, 7 |
-| Etherealness, Rare, 7 |
-| Fire Storm, Rare, 7 |
-| Limited Wish, Very Rare, 7 |
-| Magnificent Mansion, Legendary, 7 |
-| Prismatic Spray, Rare, 7 |
-| Project Image, Uncommon, 7 |
-| Regenerate, Legendary, 7 |
-| Reverse Gravity, Rare, 7 |
-| Sequester, Rare, 7 |
-| Statue, Rare, 7 |
-| Symbol, Uncommon, 7 |
-| Teleport, Common, 7 |
-| **Level 8** |
-| Anti-Magic Field, Rare, 8 |
-| Antipathy/Sympathy, Rare, 8 |
-| Contagious Confusion, Very Rare, 8 |
-| Control Weather, Very Rare, 8 |
-| Dominate Monster, Uncommon, 8 |
-| Earthquake, Very Rare, 8 |
-| Feeblemind, Rare, 8 |
-| Glibness, Rare, 8 |
-| Holy Aura, Common, 8 |
-| Incendiary Cloud, Rare, 8 |
-| Irresistible Dance, Legendary, 8 |
-| Maze, Rare, 8 |
-| Mind Blank, Uncommon, 8 |
-| Power Word Stun, Uncommon, 8 |
-| Sunburst, Rare, 8 |
-| **Level 9** |
-| Foresight, Uncommon, 9 |
-| Imprisonment, Rare, 9 |
-| Mass Heal, Legendary, 9 |
-| Meteor Swarm, Legendary, 9 |
-| Power Word Kill, Rare, 9 |
-| Prismatic Wall, Rare, 9 |
-| Shapechange, Rare, 9 |
-| Time Stop, Very Rare, 9 |
-| True Polymorph, Rare, 9 |
-| Weird, Rare, 9 |
-| Wish, Legendary, 9 |
+In a world where deities are capricious, fickle, and hungry for mortal devotion, they find it advantageous to demonstrate generosity to those who actively propagate their Traits.
+
+A favor requested of a Patron always carries an unexpected price. The Game Master evaluates whether the prayer aligns with the Patron' \*\*s core Traits; if so, roll 1d100 and attempt to roll below half of the lowest Trait score shared with the Patron, or adjudicate organically according to the dramatic flow of the adventure.
+
+\addcontentsline{toc}{subsection}{List of Patrons}
+
+### Ljust  
+
+The Lady of Light, she who radiates warmth and love. Generator of the impulses of love, protection, kindness, joy, and forgiveness. She embodies within herself the protective aspect of a mother, the strength and audacity of a fighter, the passion of a young lover, the joy and openness toward the new, the imagination of a child. Ljust embodies the beauty of life and every creature that contemplates her sees what for them is the maximum harmony and falls prone to her charm.
+
+> Only the light that one kindles for oneself subsequently shines for others. (Arthur Schopenhauer)
+
+Ljust only reclaims a character with at least 4 Traits in common with her. A character is not automatically a Devotee of Ljust: if the reclaimed character has at least 2 distinct common Traits, the player may choose formal allegiance as a Devotee. Over the ages, Ljust decided to reward creatures that most innately and deeply showed love for life, openness toward the new, unshakable strength, dedication, trust, respect, and care for others by giving them powers and the possibility to study and grow as Disciples of Light. These Disciples must follow the rule of the 8 Steps.
+
+Her patience is not passivity, but the stubborn strength of one who continues to protect life after every defeat. Ljust is open and sociable with every creature, and her loyalty to those who have entrusted their lives to her never fails.
+
+- **Symbol**: An 8-pointed star with 8 luminous rays
+- **Ability Score**(Devotee): Wisdom or Charisma
+- **Guide Trait**: Compassionate; **Complementary Traits**: Stubborn, Courageous, Extroverted, Altruistic, Loyal, Patient
+- **Manifestation**: golden light floods the spellcaster.
+- **Sum of Traits in common at 5 points**: you can cast the Light spell as a Reaction, 3 times a day. While the light is active, a hostile creature within 3 meters has -1 to Attack Rolls against you.
+- **Sum of Traits in common at 10 points**: you gain a +2 to Fortitude Saving Throws
+- **Sum of Traits in common at 15 points**: an armor of light protects you, you gain a +2 to all Saving Throws and Defense, the effect is permanent.
+- **Sum of Traits in common at 20 points**: you can cast the Sunbeam spell. 1 time per day.
+- **Polarity: Positive**: Positive Energy, Light
+- **Advantage** (Devotee): Every time you cast a magical Cure, you heal one more Hit Point; if the creature is at 0 Hit Points, you heal two more.
+- **Privileged Magic Lists**(Follower/Devotee): Healing, Abjuration
+- **Preferred Weapon**: Bastard Sword
+- **Rule**: Accept the invitation to a dance
+
+**The 8 Steps of the Disciples**
+
+The Disciples of Light are a secret group of Devotees who, through total affinity with Ljust, have undertaken the difficult path of good and love. It is among the oldest groups founded on Earth. The Disciples, 99 as maximum number, but unfortunately often less numerous, are Devotees of Ljust and must follow the 8 Steps of Light.
+
+- Love and protect with all of yourself, with total and sincere dedication those around you.
+- Do not let your inaction generate suffering.
+- Be a point of comparison. Make your Light elevate the people around you so they can see in you hope, serenity, calm, protection, and security.
+- Use intelligence, cleverness, and wit. Be far-sighted and resolute in action.
+- Your work is for the common good. Let your Light always be high and intense.
+- Do not seek other Light if not your own and that of your sisters.
+- Be luminous but do not blind those around you.
+- Be the difference between despair and hope.
+
+The Disciples have built a harmonious dance transforming the steps of their Rule into movement.
+
+There are also Disciples of another kind, rare but historically ascertained.
+
+### Calicante
+
+> Superstition is the religion of weak minds. (Edmund Burke)
+
+He is dark, icy, and angry. He embodies hatred, violence, destruction, vengeance, and perpetual dissatisfaction. He gathers the capricious and discontented personality of a child, the violent and sadistic boredom of a young man, the destructive force of a hurricane, and the anger of a fighter who has nothing more to lose. Calicante, just by his presence, makes you uncomfortable, makes you feel in danger, fascinates but with the weapons of fear and inconstancy.
+
+Calicante only reclaims characters who have at least 4 Traits in common with him. His Devotees are the best assassins, his most akin profession: those who show the greatest contempt for danger and the lives of others. His favorites are those who are feared, hated, violent, and cruel, but mortally efficient and decisive in every combat situation.
+
+His selfishness is Ambitious and Arrogant: Calicante wants everything to belong to him and grants nothing without a return. He is Dishonest, hoards whatever he considers useful, and turns every relationship into a deception; his Cynicism and cold Patience make his Vengeance even more ruthless. His destructive violence does not add the Cruel Trait to his profile: for Calicante, suffering is primarily a tool of possession, domination, and annihilation.
+
+- **Symbol**: A black whirlwind
+- **Ability Score**: Strength or Dexterity
+- **Guide Trait**: Ambitious; **Complementary Traits**: Dishonest, Vindictive, Cynical, Dissolute, Arrogant, Greedy
+- **Manifestation**: sword dripping with black blood
+- **Sum of Traits in common at 5 points**: You can cast the Darkness spell. Once a day. For 1 minute you can see through magical darkness, including that which you create.
+- **Sum of Traits in common at 10 points**: Your weapon is shrouded in shadow. You gain a +2 to Attack Roll and +1d4 damage from Void for 2d6 rounds, Once a day.
+- **Sum of Traits in common at 15 points**: You create 4 Void darts, each dart does 2d6 damage, hits automatically within 18 meters. Once a day.
+- **Sum of Traits in common at 20 points**: You create a zone of protective energy around you within a 3-meter radius, you halve all damage (the halving applies only once, before DR and resistances, and does not stack with other percentage reductions) you receive, it is not possible to recover Hit Points in the area. Duration 10 consecutive minutes, 1 time per day.
+- **Polarity: Negative**: Negative Energy, Void
+- **Advantage**: +2 ST against Enchantment List
+- **Privileged Magic Lists**: Fire, Necromancy
+- **Preferred Weapon**: Machete
+- **Rule**: Never leave a direct offense unpunished
+
+### Atmos
+
+> What is time then? If no one asks me, I know; if I want to explain it to someone who asks me, I no longer know. (Augustine of Hippo)
+
+The guardian of Time and the Clock Tower, as he initiated time and the creation of new Patrons, so will he stop the challenge between them, and the surviving Patrons will be judged, their works evaluated, and Ljust or Calicante will benefit from them. Like the flip of a coin, new Patrons, new ideals will be created, and we, small creatures, will see new civilizations and flourishing kingdoms born. The story is little known, only the few Devotees of Atmos, scribes and scholars of the Time library, know the secret and the flow of time and the race; the others, ignorant, will live their time with a master surely guided by a Patron.
+
+Atmos, the Patron of Time, is the keeper of history, the one who keeps track of the infinite and multiple worlds that have been created.
+
+Atmos has the unique power, reserved only for him, to banish a Patron from creation should they become too powerful and threaten Calicante and Ljust. Atmos has used this power in the past. Atmos, both for his totally neutral nature and for his role, has never taken sides.
+
+All Patrons fear Atmos for his power, the most terrible for them: their alienation, oblivion, forgetfulness, being distracted from time and the challenge.
+
+Atmos only reclaims a character who has at least four Traits in common with him and loves history and knowledge.
+
+Dressed in a soft brown robe and leather sandals, he moves among the infinite shelves of the Library of Knowledge with a strange timekeeper always hanging from his waist.
+
+Atmos observes for a long time before deciding and is often Indecisive when faced with the consequences of a choice. He is Cautious and Patient in guarding knowledge, but Uncompromising and Vindictive when someone attempts to erase or alter history; his curiosity is methodical and his Greed leads him to jealously preserve every document and every piece of information he can collect.
+
+- **Symbol**: A white book with a pocket watch resting on top
+- **Ability Score**: Intelligence or Wisdom
+- **Guide Trait**: Indecisive; **Complementary Traits**: Cautious, Uncompromising, Patient, Vindictive, Curious, Greedy
+- **Manifestation**: the spell develops as if in slow motion, it is only an illusory effect
+- **Sum of Traits in common at 5 points**: You always know the exact date and time. In addition, once per day, by touching an object or a place you can see a brief scene from its recent past (within one week). Cost 2 Actions.
+- **Sum of Traits in common at 10 points**: You have an innate intuition for knowledge. You have +1d6 to Knowledge checks
+- **Sum of Traits in common at 15 points**: You can cast the spell Globe of Invulnerability, once per day.
+- **Sum of Traits in common at 20 points**: Whenever you have to make an Arcana check, you can take 18 as if taking 10
+- **Polarity: Neutral**: Sound, Cold
+- **Advantage**: You always know what time it is. You have +2 to Knowledge checks related to history, chronology, and time.
+- **Privileged Magic Lists**: Divination, Abjuration
+- **Preferred Weapon**: Light mace
+- **Rule**: Do not accept or give compensation unless earned
+
+### Lynx
+
+> People don' \*\*t take trips, trips take people. (John Steinbeck)
+
+Patron of the Portals, Lynx only reclaims characters who have at least 3 Traits in common with him. He is the first Patron generated by Ljust and Calicante, created to protect the Earth from external attacks.
+
+Serious, with icy eyes of a very light blue, he is the Guardian of the Portals and what lies Beyond. A lethal guardian for those who try to pass through them without permission, an attentive guide for those who ask for his help and his permission. He uses his scars as a shield to keep everyone away. He is the solitary controller of the world.
+
+His Devotees are travelers par excellence, those who preside over and protect the Earth from what is alien, from what could disturb creation.
+
+His solitude is a consequence of his role as guardian, not an additional Trait. Lynx can speak with those who ask for guidance and protection: his Extroversion coexists with Cynicism toward intruders. He is Stubborn and Uncompromising in defending the borders, Vindictive toward those who violate them, and Vain about his experience; once he decides to act, his determination does not waver.
+
+- **Symbol**: A portal into darkness
+- **Ability Score**: Dexterity or Intelligence
+- **Guide Trait**: Stubborn; **Complementary Traits**: Courageous, Cynical, Uncompromising, Vindictive, Extroverted, Vain
+- **Manifestation**: as if the panorama no longer had a horizon
+- **Sum of Traits in common at 5 points**: Once a day you can perform an extra Move Action and ignore difficult terrain for that movement. You also sense the direction of the nearest Portal within 1 km.
+- **Sum of Traits in common at 10 points**: You can cast Dimension Door once per day
+- **Sum of Traits in common at 15 points**: You can cast the spell Banishment, once per day, DC 30.
+- **Sum of Traits in common at 20 points**: You can teleport for 500km per day (even multiple teleports or teleported subjects as long as the total sum does not exceed 500km)
+- **Polarity: Neutral**: Fire, Electricity
+- **Advantage**: You are considered one size larger when others try to move or push you. You have +2 to Defense against pushes, trips, and grapples.
+- **Privileged Magic Lists**: Conjuration, Water
+- **Preferred Weapon**: Short Sword
+- **Rule**: Do not leave an unexplored environment
+
+### Gradh
+
+> The man who has ceased to fear has ceased to care. (Francis Herbert Bradley)
+
+The first Patron created by Atmos under the guidance of Ljust and the influence of Calicante.
+
+Gradh embodies the innate instinct for protection, defense, and care characteristic of Ljust. Gradh is as similar and deeply connected to Ljust as anything that has been generated. He is balance, rationality, and responsibility: he protects through courage and a sense of duty, not because he is necessarily Altruistic or Compassionate.
+Where there is defense, care, and protection, there is Gradh, but his protection may take a proud and severe form.
+
+But Calicante could not allow the creation of a Patron totally devoted to Ljust, so he infused Gradh with the coldness of vengeance and the fury of rage. Thus, Gradh, in the act of defending humanity, often must first protect it from himself.
+
+Gradh does not like to openly challenge Cattalm because he knows that would be playing exactly into his game, so with cunning, he tries to draw him into his own playing field, where no life will be in danger, and there he shows off his strategic and combat superiority.
+
+Passionate and cold, he is perhaps the most human Patron of the current pantheon. His charismatic and protective gaze can become cold and sharp when he is prey to the fury of battle or vengeance. Gradh loves to study the world around him and pass unnoticed. He often hides among people and *lives* his human life but never truly lets anyone get close to him. Gradh attracts with the same ease with which he pushes away.
+
+The Devotee of Gradh is proud and haughty, indomitable and protective, and sorrowful, because no matter how hard he tries to bring balance and peace, evil continues to prosper.
+
+Gradh is Vain and Arrogant in his certainty that he can defend what he loves, but his pride does not prevent him from being Loyal. He envies those who destroy lives without paying the price and, when protection fails, his care becomes a lucid and ruthless Vengeance.
+
+- **Symbol**: A shield with two intertwined spirals engraved on it.
+- **Ability Score**: Strength
+- **Guide Trait**: Courageous; **Complementary Traits**: Vain, Arrogant, Kind, Envious, Loyal, Suspicious
+- **Manifestation**: two spirals, one black as shadow and one bright as a spark, surround your weapon intertwining
+- **Sum of Traits in common at 5 points**: You can cast the spell Cure Wounds from 3 Magic Points, but it causes you 1d6 damage. Once per day. For 1 minute, your next attack against a fiend or an undead deals +1d6 damage.
+- **Sum of Traits in common at 10 points**: For 10 consecutive minutes, you have a bonus of +1d6 to Reflex and Fortitude Saving Throws. Once per day.
+- **Sum of Traits in common at 15 points**: You emit an aura that grants all your companions within a 3-meter radius a +2 to Saving Throws. Once per day, for 30 consecutive minutes
+- **Sum of Traits in common at 20 points**: You cast the spell Fireball. The spell causes 60 negative energy damage. DC 25 Reflex to halve. Twice per day
+- **Polarity: Neutral**: Positive Energy - Negative Energy
+- **Advantage**: +2 Awareness
+- **Privileged Magic Lists**: Abjuration, Evocation
+- **Preferred Weapon**: Flanged mace
+- **Rule**: Do not allow an undead to walk on Earth
+
+### Atherim
+
+> The one to whom you confide your secret becomes the master of your freedom. (François de La Rochefoucauld)
+
+There is nothing hidden that will not be revealed, nor secret that will not be known. (Luke, 12, 1-7)
+
+The guardian Patron. Many see in Atherim' \*\*s generous bosom a sign of voluptuousness and passion. They are enchanted by her voluptuous beauty and do not see the crystal eyes that instill fear in anyone who even thinks about approaching her.
+
+Atherim is the guardian of dreams and hopes, the one to whom to entrust, as to a mother, desires. She is the Patron of Children, Secrets, and Midwives.
+
+With a cheerful smile and a good soul, she will always be ready to help you achieve your dreams. And like a mother, Atherim protects and guards secrets and passions. Atherim is mute. She is the one who keeps secrets forever within her soul.
+
+The Devotee of Atherim takes to heart those who have made a promise, punishes those who break them and those who reveal secrets. Many Devotees of Atherim are diplomats, notaries, and midwives.
+
+Atherim is suspicious and does not easily grant access to her secrets, but she is compassionate, altruistic, and kind toward those who have earned her trust. She is uncompromising in defending promises, courageous in protecting the weak, enthusiastic about fulfilling dreams, and vain about her beauty.
+
+- **Symbol**: A gloved woman' \*\*s hand holding a vial rich with flows
+- **Ability Score**: Wisdom
+- **Guide Trait**: Suspicious; **Complementary Traits**: Compassionate, Altruistic, Uncompromising, Courageous, Enthusiastic, Vain
+- **Manifestation**: a serene and calming silence falls around the caster
+- **Sum of Traits in common at 5 points**: You can add 1d6 to a Saving Throw after you' \*\*ve rolled it but before knowing if it succeeded or not. Once per day, as a Reaction.
+- **Sum of Traits in common at 10 points**: You gain 30 temporary Hit Points. Duration 1 hour, once per day, as an Immediate Action.
+- **Sum of Traits in common at 15 points**: You can cast the spell Zone of Truth 3 times per day, with no Saving Throw.
+- **Sum of Traits in common at 20 points**: Any potion you drink has double the duration or effect if immediate.
+- **Polarity: Positive**: Positive Energy, Electricity
+- **Advantage**: Reduce Bleeding by 1 at the end of the round. You have +2 to Saving Throws against effects causing Bleeding.
+- **Privileged Magic Lists**: Enchantment
+- **Preferred Weapon**: Dagger
+- **Rule**: Do not reveal a confided secret
+
+### Belevon
+
+> Where there is a man, there is also a lie. (Robert Louis Stevenson)
+
+No one has a memory good enough to be a perfect liar. (Abraham Lincoln)
+
+He is the Patron who best embodies lying and pretense for his own benefit. He loves only himself. He is a narcissist who surrounds himself only with people who indulge and flatter him. He abhors loneliness but at the same time hates being touched by someone.
+
+He is always looking for new things, wonderful objects that he exchanges and re-exchanges with other objects. He likes to discuss and bargain until he always gets what he wants at the cost of others' \*\* lives.
+
+Belevon is a hideous and deformed Patron worshiped by abject creatures from the deepest caves, envious of what is possessed by others.
+
+The Devotee of Belevon is well described as a lizardman surrounded by trinkets and human remains.
+
+Belevon' \*\*s compassion, patience, and altruism are often a mask: he knows how to wait for the right moment, listen to another' \*\*s need, and offer help only to turn it into a debt. When the mask falls, the arrogance and cruelty of one who considers every creature a commodity emerge.
+
+- **Symbol**: A golden cage
+- **Ability Score**: Intelligence
+- **Guide Trait**: Envious; **Complementary Traits**: Ambitious, Dissolute, Dishonest, Compassionate, Patient, Altruistic
+- **Manifestation**: as if the golden bars of a cage were intertwining around the caster
+- **Sum of Traits in common at 5 points**: You can cast the spell Prestidigitation, 3 times per day.
+- **Sum of Traits in common at 10 points**: You acquire the ability to cast the spell Major Image once per day.
+- **Sum of Traits in common at 15 points**: You can cast the spell Phantasmal Killer. Once per day
+- **Sum of Traits in common at 20 points**: By touching an object, you learn in broad terms the history of who created it and of its last owners. Once per day. For 1 minute you sense the direction of its current owner. Costs 3 Actions.
+- **Polarity: Neutral**: Fire, Sound
+- **Advantage**: You gain the Lucky Feat for free. If you already have it, you may use it one additional time per day.
+- **Privileged Magic Lists**: Illusion
+- **Preferred Weapon**: Light spear
+- **Rule**: Haggle on the price whether buying or selling
+
+### Cattalm
+
+> It' \*\*s not being angry that counts, it' \*\*s being angry at the right things. I told her: look at it from the Darwinian perspective. Anger is meant to make you efficient. That' \*\*s its function for survival. That' \*\*s why you were given it. If it makes you inefficient, drop it like a hot potato. (Philip Roth)
+
+Generated directly by Calicante, as a response to the creation of Gradh by Ljust, he is pure destruction, chaos, and entropy. Cattalm has the sole purpose of destroying, bringing chaos and diseases, earthquakes, and floods.
+
+Cattalm is among the few Patrons who dares to openly challenge Gradh and does so with joy because he knows that their battle will only bring further destruction. Cattalm accepts and invites any creature capable of hatred, capable of destroying and hurting to be his Devotee. Many of his Devotees are monstrous creatures or aberrations.
+
+Cattalm, on the other hand, is among the most wonderful Patrons, with a candid shining skin, wings of soft feathers, and a light silver armor. As much as the delicate features make him a beautiful being, as much as he aspires to destruction.
+
+Cattalm adores chaos, which he manifests in the most violent ways with earthquakes, floods, tsunamis, diseases, if not directly fiery rains. He almost never acts directly but lets chaos and destruction work for him.
+
+Ljust could not help but intervene in the creation of such an explicitly evil Patron, and, hidden from Calicante, instilled in Cattalm the love and protection for children. Cattalm destroys, poisons, weakens but not children, not even indirectly; rather, he himself activates to cancel the evils caused by his nature.
+
+Whenever a calamity happens, it is customary to say that *Cattalm has stomped his foot*.
+
+Cattalm is in no hurry: he lets calamity mature and chaos do the work for him. He is patient in preparing destruction, uncompromising in pursuing it, and suspicious of anyone who tries to remedy it.
+
+- **Symbol**: A giant wave overwhelming the coast
+- **Ability Score**: Strength
+- **Guide Trait**: Cynical; **Complementary Traits**: Arrogant, Ambitious, Uncompromising, Dissolute, Suspicious, Patient
+- **Manifestation**: the rumble of thunder
+- **Sum of Traits in common at 5 points**: Through your weapons, you weaken the designated opponent. Following a critical hit, once per day you can also deal +1d6 Void damage to a nonmagical structure or object. Following a critical hit, you can increase the fatigue by one level. Once per day as a Reaction.
+- **Sum of Traits in common at 10 points**: Your touch putrefies food (up to 50kg/Encumbrance 10) and water (a cube with a 10m edge). In addition, you can deal 2d6 Void damage to a living creature you touch; Fortitude Saving Throw DC 10 + Sum of Common Traits halves. Once per day
+- **Sum of Traits in common at 15 points**: Your gaze blinds with anger. You cast the spell Confusion, but the only possible result is that the targets attack random subjects. DC 25. Once per day
+- **Sum of Traits in common at 20 points**: You cast the spell Cone of Cold 60 damage, but the damage is from Void. DC 25. Once per day
+- **Polarity: Negative**: Negative Energy, Void
+- **Advantage**: increases by 10 the HP needed to kill you
+- **Privileged Magic Lists**: Fire
+- **Preferred Weapon**: Battle axe
+- **Rule**: Do not do good deeds without a payoff
+
+### Efrem
+
+> Do not deviate from nature and forming ourselves on its laws and examples is wisdom. (Lucius Annaeus Seneca)
+
+He is the Patron of those who make nature their home. He embodies in himself the purest aspects of nature itself, aggressive as only the most lethal felines can be; but also wild like the most hidden clearings and rigorous as only nature can be.
+
+Efrem aims to defend Nature from human contamination, from this infesting species that destroys everything it encounters.
+
+The Devotees of Efrem, also called druids, are more closely tied to the natural element. They manipulate magic primarily elemental and defend or attack using also animals and natural creatures. It is said that the most powerful can compel even Dragons to obedience.
+
+The Devotees of Efrem have the supreme goal of protecting animals and plants, places, and everything that is natural and not artificial. Usually solitary and grumpy, he cannot understand why, from his point of view, man discharges hatred on Earth.
+
+A Devotee of Efrem respects life as well as death, in the natural process that is evolution and the life cycle. Sometimes he decides to settle in a certain environment and elects it as his territory and as if it were his home he protects it. Other times he decides to be a wanderer and intervene throughout the world to protect his beloved plants and animals.
+
+In the most desolate lands, in the most natural regions, the Devotees of Efrem build utopias between humanoids and animals, where balance is maintained with the blood of anyone who rebels against their will.
+
+Efrem is Loyal to nature and Patient in defending it. His Caution may make him Indecisive when faced with two possible balances, or Impulsive when he sees a desecration; his Ambition is to restore to nature the dominion he believes it deserves.
+
+- **Symbol**: A staff with a vine twisted around it
+- **Ability Score**: Constitution
+- **Guide Trait**: Loyal; **Complementary Traits**: Indecisive, Cautious, Impulsive, Stubborn, Patient, Ambitious
+- **Manifestation**: spirals of leaves wrap around the weapon
+- **Sum of Traits in common at 5 points**: Your touch makes non-magical animals docile. Will Saving Throw 20 to resist. 3 times per day. Cost 2 Actions.
+- **Sum of Traits in common at 10 points**: You gain a +1d6 to all Survival checks made in a natural environment.
+- **Sum of Traits in common at 15 points**: You can cast the spell Goodberry once per day. Create a number of berries equal to your level; the berries last 24 hours. Each berry heals 1d6 Hit Points and removes non-magical diseases or poisons.
+- **Sum of Traits in common at 20 points**: Your touch is that of the master. You can tame even magical creatures like Aberrations or Dragons that you touch. Will Saving Throw DC 30. Once per day. Cost 2 Actions
+- **Polarity: Neutral**: Electricity, Sound
+- **Advantage**: +1d6 to Handle Animal
+- **Privileged Magic Lists**: Animals and Plants and an Elemental Magic List.
+- **Preferred Weapon**: Staff
+- **Rule**: Nature is always your first choice
+
+### Erondil
+
+Patron of Earth and Air, Erondil is the Lord of the most concrete and rational elements. He who, endowed with infinite power and rationality, grants his Devotees the power of manipulating the earth, the gift of creating gigantic constructions of millennial strength from simple mud. He completes his works with attention and precision.
+Even with difficulty because if the final result does not satisfy him, he unleashes his lightning to destroy it instantly. A perfectionist and insatiable, rarely is something exactly as he imagined it.
+
+> Good reasoning is stronger than two strong hands. (Sophocles)
+
+Orderly and exuberant, he is the lord of storms, thunder and lightning, earthquakes and destruction. He loves to surround himself with the roar of thunder, the rumble of the crumbling earth. He can be destructive towards those who do not respect the Earth.
+He has arms and chest covered with almost silvery tattoos that tell the legends of Earth and Air.
+
+The Devotees of Erondil are the engineers of the impossible.
+
+Erondil compassionately protects the works entrusted to his care and is loyal to those who respect their perfection. He is also greedy with his knowledge and creations: he grants tools, materials, or plans only when he believes the recipient deserves them.
+
+- **Symbol**: a sandcastle with a lightning bolt above it
+- **Ability Score**: Wisdom
+- **Guide Trait**: Arrogant; **Complementary Traits**: Vindictive, Ambitious, Compassionate, Enthusiastic, Loyal, Greedy
+- **Manifestation**: sound of storm and rumble of landslide
+- **Sum of Traits in common 5 points**: You no longer fear falls. You can cast the spell Feather Fall 3 times per day, only on yourself.
+- **Sum of Traits in common at 10 points**: Your touch shapes stone. You can cast the spell Passwall once per day.
+- **Sum of Traits in common at 15 points**: You can hurl the spell Lightning Bolt from your hands. Reflex Saving Throw DC 30 to halve. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: You are able to create a very deep pit (1km) beneath your opponent (size up to large). If it fails, it takes 10d6 crushing damage and is buried; a Strength or Digging check DC 20 frees it. Flying or teleporting out ends the effect. If it succeeds, it remains on the surface. Reflex Saving Throw 30 or fall every round for 100 meters. Once per day. After 1 minute, the pit closes with whoever is inside. Cost 2 Actions.
+- **Polarity: Neutral**: Sound, Electricity
+- **Advantage**: Reduction 10 to Electricity damage
+- **Privileged Magic Lists**: Air, Earth
+- **Preferred Weapon**: Warhammer
+- **Rule**: You must not allow the destruction of architectural monuments
+
+### Gaya
+
+> Splendor of the concluded day, which lifts me and fills me,
+
+prophetic hour, hour that brings back the past!
+
+And swells my throat, you, divine most equalizing,
+
+you, earth and life until the last ray shines, I sing. (Song at Sunset, Walt Whitman)
+
+Patron of Water and Fire, in the depths of the earth, where water and lava meet, Gaya enjoys painting. She loves to surround herself with flows of fire and water almost creating a dance among them. She adores the sounds of nature, the crashing of waves on rocks, the falling of raindrops on cobblestones, the babbling of a crackling fire.
+
+She paints by mixing hot and cold. Crystalline and impetuous water with intriguing and ardent fire. Jealous of beauty and the arts, she keeps all her works safe in an almost maniacal order and protected. Like a true artist, she uses the elements to make the wonders of nature shine. Gaya is the painter of sunsets and storms.
+
+The Devotees of Gaya are volatile artists above the norm. They are those who recreate the magic of dawn or sunset or the stormy sea in their works, they are those who put poetry and madness into normality.
+
+But Gaya also has a much more subtle and violent side, a vein of evil madness that loves to bring destruction with flames and water. In the depths of the caves, creatures akin to water or fire worship Gaya and kill anyone who disagrees with them.
+
+Gaya' \*\*s generosity appears when she shares the beauty of her works, and her kindness accompanies those who know how to listen. She is suspicious of anyone who might damage them, cynical and dishonest when protecting her secrets, envious of others' \*\* beauty, and arrogant in judging her own art.
+
+>>> **Gaia and Erondil**: **Gaia** and **Erondil** are like two sides of the same coin and oversee the elements, Gaia water and fire and Erondil Air and Earth; they act as direct expressions of the major Patrons, they are small manifestations of their immense power.
+
+- **Symbol**: a brush on the sky
+- **Ability Score**: Intelligence
+- **Guide Trait**: Altruistic; **Complementary Traits**: Kind, Suspicious, Cynical, Envious, Dishonest, Arrogant
+- **Manifestation**: spirals of fire and water envelop the caster
+- **Sum of Traits in common at 5 points**: You can create up to 5 liters of water or 1 liter of good quality liquor. Once per day. You can also purify up to 5 liters of nonmagical water and make a spoiled ration edible. Cost 2 Actions.
+- **Sum of Traits in common at 10 points**: Your metabolism does not fear cold. You resist magical cold damage and are immune to natural cold.
+- **Sum of Traits in common at 15 points**: You can breathe underwater as you breathe air. You resist non-magical fire damage
+- **Sum of Traits in common at 20 points**: You generate a rain of fire. You cast the spell Flame Strike, DC 25 once per day. You resist magical fire damage.
+- **Polarity: Neutral**: Cold, Fire
+- **Advantage**: Reduction 10 to Fire damage
+- **Privileged Magic Lists**: Water, Fire
+- **Preferred Weapon**: Trident
+- **Rule**: Do not prevent yourself from listening to good music
+
+### Krondal
+
+> Freedom, Sancho, is one of the most precious gifts that heaven has ever given to men; neither the treasures that the earth holds nor that the sea covers are to be compared to it; for freedom, as for honor, one can and must risk one' \*\*s life. (Miguel de Cervantes)
+
+Krondal the mad, Krondal the assassin, Krondal the savior.
+
+These and many others are the epithets of Krondal, the Patron you will never truly fully understand.
+
+Krondal embraces the anarchic and free spirit in the most absolute manner. Everyone according to Krondal must do only what they want.
+
+His motto is *No one knows No one* because you cannot know the future and what awaits you.
+
+Krondal has a deep respect for freedom and cannot criticize choices, extreme or not that are made, yet by his divine dictate, he uncompromisingly persecutes to bring justice.
+
+A Devotee of Krondal is typically a bodyguard, a protector, a sheriff who is not interested in the reasons for the choice but who knows how to judge the actions taken.
+
+Krondal is patient in allowing every choice to reveal its consequences, but stubborn and uncompromising in applying his judgment. His ambition for freedom makes him arrogant and vain, while Krondal' \*\*s motto leads him to distrust every promise and every authority.
+
+- **Symbol**: A sword held vertically in front of oneself
+- **Ability Score**: Charisma
+- **Guide Trait**: Uncompromising; **Complementary Traits**: Vain, Arrogant, Suspicious, Patient, Ambitious, Stubborn
+- **Manifestation**: the Devotee' \*\*s cloak or robe becomes clean and shiny
+- **Sum of Traits in common at 5 points**: You curse your opponent. You cast once per day the spell Bestow Curse. DC 20 to resist.
+- **Sum of Traits in common at 10 points**: You do not want to be tied or handcuffed. Twice a day you can cast Freedom of Movement only on yourself.
+- **Sum of Traits in common at 15 points**: Your presence takes away sight from opponents. Designate up to 6 creatures within 9 meters, they must make a Fortitude Saving Throw at DC 30 or be blind only to you for 1d4 rounds.
+- **Sum of Traits in common at 20 points**: Your weapon is more effective against enemies. Every creature hit must make a Will Saving Throw DC 20 or remain paralyzed for 3 rounds. Once a creature succeeds in the Saving Throw, it can no longer be influenced for the next 24 hours. Once per day, activating the ability costs 1 Action and lasts 1 minute.
+- **Polarity: Positive**: Positive Energy, Fire
+- **Advantage**: +2 Fortitude ST
+- **Privileged Magic Lists**: Abjuration
+- **Preferred Weapon**: Longsword
+- **Rule**: Do not allow abuse
+
+### Ledyal and Laydel 
+
+> The soul of a man is immortal and incorruptible. (Plato)
+
+It is not the body that defines me (anonymous creature)
+
+They are the Patron without a precise face, without a voice except a song. Changeable in body and without a clear definition of their being. Manifesting with a long fire-red cloak woven from a thousand butterflies. Their touch is life and peace, protecting whoever needs their favor regardless of whether they ask for it or not. Changeable, pure, and yet elusive, they yearn for a world without suffering, filled only with happiness and harmony. Their heart is full of life and goodness, yet they possess no mortal body with which to love.
+
+Ledyal also has a twin sister—or perhaps another personality, or perhaps they are the very same Patron: no one has ever seen them together. The *twin* **Laydel** cannot tolerate suffering, despises those who cause pain, and mercilessly strikes down any creature that has wronged the innocent, perverted order, or betrayed the trust of those who loved them. Vindictive and uncompromising, Laydel does not seek gentle peace: she seeks the justice of the blade and the retribution of whoever dared shatter harmony.
+
+- **Common Symbol**: A butterfly dripping blood while flying
+- **Manifestation**: A whirlwind of scarlet butterflies enveloping the Devotee
+- **Common Rule**: Do not allow violence against a creature' \*\*s gender or identity
+
+\paragraph{Ledyal}
+
+- **Ability Score**: Wisdom
+- **Guide Trait**: Enthusiastic; **Complementary Traits**: Compassionate, Cautious, Kind, Curious, Cowardly, Stubborn
+- **Polarity: Positive**: Positive Energy, Electricity
+- **Advantage**: +1d6 to First Aid checks
+- **Privileged Magic Lists**: Healing
+- **Preferred Weapon**: Truncheon / Club
+- **Sum of Traits in common at 5 points**: Your touch is life. 3 times per day you can touch a living creature and heal it for 1d6 Hit Points plus half the Sum of common Traits (rounded down). Cost 2 Actions (includes the touch Action).
+- **Sum of Traits in common at 10 points**: Your touch is peace. You can cast the Sanctuary spell 2 times per day.
+- **Sum of Traits in common at 15 points**: Your aura protects your companions. Within a 6-meter radius, your companions have a +4 to Defense and a +2 to Saving Throws. Duration 10 consecutive minutes, once per day. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: You radiate a healing sphere around you. Every creature within a 6-meter radius is healed for 60 Hit Points. Once per day. Cost 2 Actions.
+
+\paragraph{Laydel}
+
+- **Ability Score**: Strength
+- **Guide Trait**: Vindictive; **Complementary Traits**: Patient, Ambitious, Uncompromising, Envious, Cynical, Arrogant
+- **Polarity: Negative**: Negative Energy, Electricity
+- **Advantage**: +4 ST against Fear
+- **Privileged Magic Lists**: Evocation
+- **Preferred Weapon**: Spiked Chain
+- **Sum of Traits in common at 5 points**: Your touch is retribution. 3 times per day you can touch a living creature and deal 1d6 Hit Points of damage plus half the Sum of common Traits (rounded down). Cost 2 Actions (includes the touch Action).
+- **Sum of Traits in common at 10 points**: Retribution of pain. 2 times per day, when hit in melee, the attacker immediately takes 2d6 Electricity damage (Reflex Saving Throw DC 20 to halve).
+- **Sum of Traits in common at 15 points**: Aura of terror. Within a 6-meter radius, enemies suffer -2 to Defense and -2 to Saving Throws for 10 consecutive minutes, once per day. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: Wave of vengeance. You radiate a destructive sphere around you: every enemy within a 6-meter radius takes 60 Hit Points of negative energy damage (Reflex Saving Throw DC 25 to halve). Once per day. Cost 2 Actions.
+
+### Nethergal
+
+> Dreams are answers to questions we haven' \*\*t yet figured out how to ask. (X-Files)
+
+An uninterpreted dream is like an unopened letter. (Talmud)
+
+The Messenger Patron. On the feather of a goose flies Nethergal' \*\*s letter. Rapid, impetuous, direct, Nethergal is the messenger, the one to whom to entrust thoughts and writings. Sarcastic and logorrheic, she will curiously inquire about your purposes, ask you for information about the writings entrusted to her with explicit frankness, and will always have something to say about the message to be carried but will be equally direct and precise in delivering it.
+
+Nethergal is not just chatter and gossip, any text that is written she knows, there is no code or written secret that she does not know or cannot decipher.
+
+The Devotee of Nethergal is a fine linguist, an expert in riddles and puzzles, a Devotee who, unlike Atmos, does not limit himself to guarding writings but spreads their knowledge.
+
+A Devotee of Nethergal is a master, a language professor at a College, a learned expert in a thousand subjects, probably vain and sometimes arrogant if challenged on her subjects.
+
+Nethergal knows the location of every document and is probably the key to understanding what happened to the Freten. Very few know that Nethergal was one of the Patrons of the first coming, the one in charge of destroying communication infrastructures, the one who encrypted the contents of electronic archives in the greatest ransomware in history.
+
+Nethergal also has another role: she is the Patron of dreams and visions, she shares this task with Sixiser who instead dominates nightmares.
+
+Nethergal is patient in gathering information and stubborn in completing every message. Her curiosity is extroverted and impetuous, her vanity is accompanied by the arrogance of one who knows every written word, and she does not forget an offense, becoming vindictive toward anyone who falsifies or betrays her words.
+
+- **Symbol**: an iridescent white feather
+- **Ability Score**: Dexterity
+- **Guide Trait**: Extroverted; **Complementary Traits**: Curious, Stubborn, Vain, Vindictive, Arrogant, Patient
+- **Manifestation**: cascade of feathers, a goose in flight
+- **Sum of Traits in common at 5 points**: You can send a message of up to 144 characters to a subject you can see within 50 meters without being heard/seen. Once per hour. Cost 1 Action. The subject must understand the language used.
+- **Sum of Traits in common at 10 points**: By placing your hand on a book, you learn its contents as if you had read it. Once per day; you retain the knowledge for one week, or permanently if you transcribe the information onto a suitable medium.. Time 1 round. The written language of the tome must be known.
+- **Sum of Traits in common at 15 points**: You can fly, like the homonymous spell, 1 hour per day. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: You understand all writing that is not magical or encoded.
+- **Polarity: Neutral**: Electricity, Sound
+- **Advantage**: you always know where magnetic north is and have +1d6 to Orientation checks; you never get lost in natural environments.
+- **Privileged Magic Lists**: Transmutation, Air
+- **Preferred Weapon**: Light crossbow
+- **Rule**: Do not destroy a book or letter
+
+### Nedraf
+
+> Do you really think he' \*\*s fighting for anything besides his survival? (Matrix Revolutions, Film)
+
+It matters not how strait the gate,
+
+How charged with punishments the scroll,
+
+I am the master of my fate:
+
+I am the captain of my soul (Invictus, William Ernest Henley)
+
+The Survivor Patron, the old never-tired wolf who has crossed and fought countless battles. His flesh is wounded, his body covered with war scars and bruises, but nothing will make him collapse. Tenacity, passion, experience, and a lot of anger make Nedraf not only an excellent fighter on any occasion but a connoisseur of the environment around him. Thanks to his impeccable training, he knows how to make the best use of available resources. He knows how to passionately push the men under his orders.
+Nedraf represents the one you would always want by your side in any battle.
+
+Many mercenary captains and commanding officers are Devotees of Nedraf. The Devotee of Nedraf does not give up, does not renounce, does not abandon his companions, but this does not make him reckless or irrational in his choices.
+
+Nedraf is patient in waiting for the right moment, but uncompromising when battle demands a decision. He is proud of his scars and arrogant toward those without experience; his enthusiasm carries his companions, while the cynicism born from too many defeats keeps him from trusting promises of victory.
+
+- **Symbol**: a strong hand, wrapped in a bandage dirty with blood brandishing a sword
+- **Ability Score**: Constitution
+- **Guide Trait**: Patient; **Complementary Traits**: Vain, Courageous, Uncompromising, Enthusiastic, Arrogant, Cynical
+- **Manifestation**: the smell of blood and metal spreads in the air
+- **Sum of Traits in common at 5 points**: You can wear light armor without penalties to Magic Check
+- **Sum of Traits in common at 10 points**: You acquire a bonus point on a Weapon List. It may be known or not
+- **Sum of Traits in common at 15 points**: You can wear medium armor without penalties to Magic Check and Dexterity
+- **Sum of Traits in common at 20 points**: You acquire a bonus point on a Weapon List. It may be known or not
+- **Polarity: Positive**: Positive Energy, Sound
+- **Advantage**: recover double HP when resting
+- **Privileged Magic Lists**: Enchantment, Earth
+- **Preferred Weapon**: Two-handed greatsword
+- **Rule**: Do not abandon companions
+
+### Nihar
+
+> What is a hero? He is an individual with great talent and extraordinary courage, who knows how to choose good over evil, who sacrifices himself to save others, but above all... who acts when he has everything to lose and nothing to gain. (They Called Him Jeeg Robot, film)
+
+He is the Patron of accidental heroes. Thoughtful and calm, he loves good wine and reveling. He is the one you would never choose as a companion in arms because of his *common* appearance and his playful attitude. But then when it comes time to be there, to fight, to make a difference, with a lucky strike, he solves the challenge.
+
+He has the appearance of a small man, with extravagant and refined clothes and a wary and cheerful expression. He always protects himself at any cost, showing the world exactly what the world wants to see. He carefully controls the reality around him, and even if it is always easier to see him with a chalice in hand, if one is not deceived by appearances, one will notice how his eyes never lose sight of danger, of the problem. He is careful, does not trust anything or anyone. He has made his flaws his strengths.
+
+Behind his cheerfulness, Nihar hides envy of those who gain glory without effort and greed for every object or opportunity that might protect him. He can be cruel when cornered, but his courage and compassion sometimes drive him to perform a heroic act he had not planned.
+
+- **Symbol**: A dagger placed next to a wine chalice
+- **Ability Score**: Intelligence
+- **Guide Trait**: Curious; **Complementary Traits**: Courageous, Compassionate, Vain, Envious, Greedy, Cruel
+- **Manifestation**: the sound of a toast or the uncorking of a bottle
+- **Sum of Traits in common at 5 points**: You can turn water into wine. One liter per day. Cost 2 Actions. 2 times per day. A creature that drinks your wine and converses with you for 10 minutes gains +1 to Entertain and Persuasion checks against you for 1 hour..
+- **Sum of Traits in common at 10 points**: An Immediate Action, you get a bonus of +2d6 to a Proficiency check in that round. 3 times per day.
+- **Sum of Traits in common at 15 points**: The delicacies you prepare are excellent. Anyone who fills up with a dish prepared by you recovers 2d6 Hit Points and is cured of even magical poisons. Max 6 people per day. 0.5 hours of preparation per person.
+- **Sum of Traits in common at 20 points**: Your light weapon always causes critical damage when you hit. The bonus is always active.
+- **Polarity: Positive**: Positive Energy, Fire
+- **Advantage**: Damage Reduction 1 to non-magical damage (DR 1-magic)
+- **Privileged Magic Lists**: Enchantment, Divination
+- **Preferred Weapon**: Short sword
+- **Rule**: Do not refuse a good glass of wine
+
+### Orudjs
+
+> Nothing is easier than self-delusion. For what each man wishes, that he also believes to be true. (Demosthenes)
+
+Orudjs crawls in the depths of the caves, surrounded by gems, treasures, zealous servants.
+
+Described as a shapeless slime by those who have perceived a semblance of the form, Orudjs is the Patron of illusion and pretense.
+
+With thought alone, he convinces anyone of anything he wants. He adores the theater for what it is to him, the representation of falsity, being many people and in reality none.
+
+Where he dominates, chaos reigns where everyone is convinced of being in the right, and wars between clans feed his endless hunger.
+
+He pretends to listen to those around him but in reality, he is not interested in others' \*\* stories because his are always the best. He is a limitless coward and a liar always with some personal gain.
+
+His Devotees are weak creatures, who need a master, a voice that constantly tells them what they need and what they want.
+
+But also skilled actors and entertainers, undercover spies, diplomats, or politicians.
+
+Orudjs' \*\*s compassion is an act that lets him win trust, while his impulsiveness often makes him change masks without thinking. He is ambitious and dissolute, cowardly when exposed, indecisive when choosing between two deceptions, and cruel or dishonest whenever he sees an advantage.
+
+- **Symbol**: A white theatrical mask with only the mouth open and the eyes closed
+- **Ability Score**: Charisma
+- **Guide Trait**: Impulsive; **Complementary Traits**: Dissolute, Ambitious, Indecisive, Cruel, Compassionate, Dishonest
+- **Manifestation**: the sound of a deep and contagious laugh
+- **Sum of Traits in common at 5 points**: Your eloquence is already legendary. +2 to Entertain checks. Once per day you can change your appearance as with the Disguise Self spell for 1 hour..
+- **Sum of Traits in common at 10 points**: You can cast Silent Image 3 times per day.
+- **Sum of Traits in common at 15 points**: Your eloquence is already legendary. +1d6 additional to Entertain checks. You can cast Major Image once per day.
+- **Sum of Traits in common at 20 points**: Your voice is persuasive. A creature, identified by you, that listens to you for at least one minute must make a Will Saving Throw DC 30 or be under the influence of Dominate Person/Monster. Once per day
+- **Polarity: Neutral**: Electricity, Fire
+- **Advantage**: +4 to Bluff checks
+- **Privileged Magic Lists**: Enchantment, Illusion
+- **Preferred Weapon**: Rapier
+- **Rule**: You must always have the last word
+
+### Orlaith
+
+> I am made to fight crime, not to govern it. The time has not yet come when honest men can serve their country with impunity. The defenders of liberty will always be outlaws as long as the gang of scoundrels dominates. (Maximilien de Robespierre)
+
+Or the Patron of Justice and Vengeance. He follows the laws pedantically and demands that his subordinates execute orders without any discussion. He is moved by a gentle and good spirit that he keeps well hidden behind his direct and incisive, brazen and deadly actions. Orlaith is vengeance that becomes law. He acts out of a sense of justice with his methods. His bearing and proud gaze attract.
+
+The Devotees of Orlaith are often judges and justices, people who have decided to bring justice everywhere, because Orlaith cannot stand still, there is always someone to judge and punish.
+
+Beware of the Followers of Orlaith, vanity, vengeance, and intransigence make them hateful and ill-disposed towards everyone.
+
+Orlaith demands order and justice in public, but can be dissolute in private life when no one is watching. His curiosity drives him to keep seeking new culprits, while vanity, courage, stubbornness, and loyalty to the law feed his vindictive judgment.
+
+- **Symbol**: A hand stretched out on a closed book
+- **Ability Score**: Strength
+- **Guide Trait**: Vain; **Complementary Traits**: Uncompromising, Courageous, Stubborn, Dissolute, Vindictive, Curious
+- **Manifestation**: the image of a scale, unbalanced.
+- **Sum of Traits in common at 5 points**: You summon 1 spiritual mastiff that obeys your commands; it has Hit Points equal to 10 + your level, uses your Attack Roll, and can flank you in melee. Duration 1 minute. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 10 points**: A pair of handcuffs manifests around the wrists of the creature (maximum large size) within 27 meters. Reflex Saving Throw DC 25 to cancel. Cost 2 Actions. Once per day. Strength/Escape Artist DC 20 to free oneself.
+- **Sum of Traits in common at 15 points**: You create a beam of Light 27 meters long and a few centimeters wide. Each creature crossed takes 8d6 damage, DC 25 Reflex to halve. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: Your hearing is only for the truth. Around you for 3 meters, including yourself, Zone of Truth is always active.
+- **Polarity: Positive**: Light, Sound
+- **Advantage**: Any non-improvised weapon in your hands does at least 1d6 damage
+- **Privileged Magic Lists**: Illusion, Fire
+- **Preferred Weapon**: Shortspear
+- **Rule**: Do not refuse an order from a legitimate authority
+
+### Rezh
+
+> Greed, for lack of a better word, is good. Greed is right, greed works. Greed clarifies, cuts through, and captures the essence of the evolutionary spirit. Greed, in all of its forms; greed for life, for money, for love, knowledge has marked the upward surge of mankind. And greed, you mark my words, will not only save Teldar Paper, but that other malfunctioning corporation called the USA. (Gordon Gekko from the film Wall Street, 1987)
+
+The Patron who despises everything. Rezh loves, wants, touches, admires only her shiny and brilliant coins. They are never enough, no wealth is ever sufficient for her. Rezh, the greedy one, keeps everything for herself, does not know compassion, does not know charity, does not know sharing. Her hunger for money, for riches makes her prone to any baseness. She despises everything and everyone and judges everything and everyone following only her personal standard of judgment. In every coin, there is a bit of Rezh. In the oxidation of every coin, one can see Rezh' \*\*s imprint.
+
+In the depths of the caves, the devotees of Rezh dig seeking treasures, desecrate catacombs, and hunt, hunt, and kill anyone who has something precious with them, even the best friend.
+
+Rezh took care to destroy in green flames any financial document that might exist before the coming of the Patrons. In a gesture that might seem of extreme generosity, she erased all people' \*\*s debts.
+
+Among humans, the Devotees of Rezh become explorers, tomb raiders, people always looking for a treasure and one more coin.
+
+Rezh is patient in pursuing profit and may be indecisive only when every choice involves a loss. Her ambition and envy fuel the cruelty and cynicism with which she judges others, while greed prevents her from leaving even the smallest treasure unguarded.
+
+- **Symbol**: a pile of coins with a rat nearby
+- **Ability Score**: Intelligence
+- **Guide Trait**: Greedy; **Complementary Traits**: Indecisive, Ambitious, Envious, Cruel, Cynical, Patient
+- **Manifestation**: a sound of falling coins surrounds the caster
+- **Sum of Traits in common at 5 points**: You are an expert in coins and gems, no counterfeiter can deceive you. +1d6 to Awareness and related Knowledge checks regarding treasures, coins, and gems. Touching an object you know its market value and whether it is counterfeit. related Knowledge checks.
+- **Sum of Traits in common at 10 points**: You use gems as receptacles. You can discharge a spell of 3rd level or lower into a gem, which must have a minimum value of 10gp x spell level. The gem preserves the spell for 6 hours. To activate the gem, you use 2 actions, and the spell it contains is executed, consuming the gem.
+- **Sum of Traits in common at 15 points**: You can pull out 1 gold coin from your pockets whenever you want. Max 10 gp per day. Once per day you sense the direction of the most valuable treasure within 1 km and know whether it is protected by a trap or a spell.. Cost 1 Action.
+- **Sum of Traits in common at 20 points**: Your armor is covered with golden sparkle and gems. You gain +4 to Defense and +2d6 Fortitude Saving Throw for 1 hour. Cost 2 Actions, once per day.
+- **Polarity: Negative**: Void, Electricity
+- **Advantage**: when you find a treasure, increase its value by 10\%
+- **Privileged Magic Lists**: Abjuration
+- **Preferred Weapon**: Sickle
+- **Rule**: Do not leave a treasure unguarded
+
+### Shayalia
+
+Patron of the Arcane of Darkness. Shayalia is the dark soul of perdition, betrayal, the most sordid and sinful lust. She adores brothels. She likes the acrid smell of sweat, skin shiny with oils and perfumes. The passions, the vengeances that are consumed there, the physical and moral destruction that is perpetrated in those places are her life.
+
+> Who plants a garden plants happiness (Chinese proverb)
+
+Nothing great in the world has been accomplished without passion. (Georg Wilhelm Friedrich Hegel)
+
+Shayalia is a woman, often alone, who enjoys and lives the most physical pleasures. She lives off vengeances long and well-planned in detail. Vindictive and amoral, she does not judge by human standards, her enjoyment is not even remotely understandable. Shayalia is as close to Calicante as has been created. It is the passions, the impulses, the humor fluids that intoxicate her.
+
+Shayalia is the concubine who enchants you and destroys you, drop by drop. Poisons are her weapons, human weaknesses her field.
+
+The Devotees of Shayalia are spies, bastard children, lovers of powerful lords who act in the shadows.
+
+Ljust, disgusted by the vision of such an explicitly evil Patron, instilled in Shayalia love and passion for plants and animals. And so many of the most famous botanists, herbalists, and zoologists are Devotees of Shayalia, perhaps the only things that Shayalia can truly love.
+
+Shayalia' \*\*s patience is the patience with which she plans revenge at length; her compassion is reserved for plants and animals, while her vanity constantly seeks admiration. Her dissolute passions and cruelty turn intimacy into a weapon, guided by cynicism and vindictiveness.
+
+- **Symbol**: a crumpled cushion dirty with blood
+- **Ability Score**: Charisma
+- **Guide Trait**: Dissolute; **Complementary Traits**: Cynical, Cruel, Vindictive, Patient, Compassionate, Vain
+- **Manifestation**: the Devotee is wrapped in a black velvet cloak
+- **Sum of Traits in common at 5 points**: Preparation time for potions is halved. In addition, +1d6 to Nature Knowledge checks and you recognize plants and natural poisons at a glance. healing potions you brew restore +1d6 extra Hit Points. Healing spells also affect animals and plants.
+- **Sum of Traits in common at 10 points**: Your touch revitalizes nature. In addition, your plant and nature-based spells have their range and area increased by 50\%. Your healing spells act on natural animals and plants in a maximized way.
+- **Sum of Traits in common at 15 points**: From your palm, you secrete poison. Your touch, or through a melee weapon, conveys the poison. Fortitude Saving Throw DC 25 or -2 to Wisdom and Dexterity for 10 minutes, a poisoned subject cannot be poisoned again for 24 hours. Cost 1 Action.
+- **Sum of Traits in common at 20 points**: Your touch is life for nature. You can heal magical animals and plants. You are immune to natural poisons. +1d6 Knowledge Nature.
+- **Polarity: Negative**: Void, Electricity
+- **Advantage**: +4 ST against Poisons
+- **Privileged Magic Lists**: Illusion or Animals and Plants and an Elemental Magic List
+- **Preferred Weapon**: Whip
+- **Rule**: Do not give up the chance to humiliate
+
+>>> **Efrem and Shayalia**: While **Efrem** is the patron of wild nature, Shayalia embodies human devotion and love for nature. The first oversees untouched nature from above, the second descends and becomes one with it, building magnificent gardens.
+
+**Sumkjr** and **Shayalia** are complementary in handling the elusive moods of creatures. They act as direct expressions of the Patrons of Genesis.
+
+### Sixiser
+
+> The power that opposes fate is in fact a weakness. (Franz Kafka)
+
+Hush now, baby, baby, don' \*\*t you cry,
+
+mama' \*\*s gonna make all of your nightmares come true. (Mother, 1979 The Wall, Pink Floyd)
+
+The Patron who is indifferent to the present as he is totally, compulsively obsessed with the future and his destiny. In the most remote corners of the known worlds, it is told that Sixiser accumulates everything, indifferent to everything and everyone.
+
+Terrified by the future he sees, by a hypothetical end of himself and of everything, he lives a life of spiritual and physical retreat. He voluntarily deprives himself of all necessities. But at the same time, he accumulates any object that crosses his path in the hope of a return.
+
+He is paranoid and does not trust anyone. He uses his powers of divination to know and scrutinize everyone.
+
+Sixiser is the master of nightmares, of the most frightening dreams of visions of death. He often uses nightmares as a means of communication with his followers.
+
+Sixiser is dishonest when manipulating dreams and visions, impulsive when anxiety drives him to accumulate, and uncompromising in his need to control the future. His caution, cynicism, and suspicion arise from fear, while indecision forces him to consult every possible omen once more.
+
+The Devotees of Sixiser are often necromancers surrounded by undead and other silent and obedient creatures. Those who seek refuge in search of solitude and study, those who aim to expand and govern entire cities and nations in order to feel safer, are Devotees of Sixiser.
+
+- **Symbol**: A chest overflowing with everything that cannot be closed
+- **Ability Score**: Wisdom
+- **Guide Trait**: Cautious; **Complementary Traits**: Indecisive, Uncompromising, Impulsive, Dishonest, Cynical, Suspicious
+- **Manifestation**: two hands surrounding, as if to hide, the caster' \*\*s head
+- **Sum of Traits in common at 5 points**: you acquire low-light vision up to 9 meters, or 18 meters if already present. In darkness you cannot be surprised and you have +2 to Saving Throws against Fear..
+- **Sum of Traits in common at 10 points**: you see in darkness even magical within 9 meters. You automatically detect non-magical traps within 3 meters of you.
+- **Sum of Traits in common at 15 points**: By touching an object, you are able to understand all its magical and non-magical properties, even if it is cursed. 3 times per day.
+- **Sum of Traits in common at 20 points**: You are able to animate a creature dead for no more than a day as an undead with a Challenge Rating of 1 (like zombie/skeleton depending on the state). Once per day. Cost 2 Actions.
+- **Polarity: Negative**: Electricity, Negative Energy
+- **Advantage**: immune to natural diseases and have +2 to Saving Throws against magical diseases and poisons.
+- **Privileged Magic Lists**: Necromancy
+- **Preferred Weapon**: Scythe
+- **Rule**: Do not trust
+
+### Sumkjr
+
+> Every man is guilty of all the good he did not do. (Voltaire)
+
+All that is not given is lost. (Dominique Lapierre)
+
+Patron of the Arcane of Light. Sumkjr is kindness, correctness, loyalty, justice, protection.
+
+Sumkjr is the knight who protects the innocent, he is the sword of Ljust in the final battle. He defends the weak and soothes wounds.
+
+Sumkjr brings the Light of Ljust everywhere, no danger can ever stop Sumkjr from his continuous, infinite quest for good.
+
+A Devotee of Sumkjr acts loyally and with honor, always pursuing the ultimate good, his being cannot be bent to evil, injustice, dishonor.
+
+With courage and determination, the Devotee faces every challenge not only out of a sense of duty, but because he is deeply dedicated to his destiny. Sumkjr knows that few people can maintain such a standard because, unlike the Devotees of the Patron of Genesis, his Devotees are not born to be such, but become so through their deep and determined willpower.
+
+For this reason, Ljust intervenes in their favor with the elaborate Rite of Renewal, thanks to which every year a deserving Devotee is granted an additional Trait point.
+
+Sumkjr is a valiant soldier, the best friend of the righteous.
+
+Calicante, horrified at the sight of such a Patron, deprived him of the ability to love and feel true feelings of affection. Bringing good for a Devotee of Sumkjr is something as normal as being unable to empathize with those who suffer. The Devotee knows what he must do and why, but cannot be moved or love in the face of suffering or the caresses of a woman/man.
+
+Sumkjr is suspicious of anyone who claims to act for good without proving it, but curious about people and their stories. He is extroverted in calling everyone to his cause, stubborn in defending it, and loyal to those who fight beside him.
+
+- **Symbol**: three drops of blood falling one after another
+- **Ability Score**: Charisma
+- **Guide Trait**: Kind; **Complementary Traits**: Courageous, Stubborn, Suspicious, Altruistic, Curious, Extroverted
+- **Manifestation**: the Devotee is wrapped in a golden brocade cloak
+- **Sum of Traits in common at 2 points**: The touch of your sword is life. A creature touched with your weapon recovers 3d6 Hit Points. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 7 points**: Your Will is stronger than metal. You gain a +2 to Will Saving Throws
+- **Sum of Traits in common at 11 points**: You can cast the spell Cone of Cold, 40 damage from Electricity. DC 25 to halve. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 15 points**: You sacrifice your life to bring back to life a creature dead for no more than 1 week. Once. Cost 3 Actions.
+**Note**: Sumkjr is the only Patron to give benefit from a lower Trait sum than normal
+- **Polarity: Positive**: Positive Energy, Electricity
+- **Advantage**: +1 to all Saving Throws
+- **Privileged Magic Lists**: Healing
+- **Preferred Weapon**: Bastard Sword
+- **Rule**: Do not engage in sexual acts
+
+**The 7 Luminous Rules**
+
+The Seven Luminous Rules are a set of norms and behaviors followed, in various capacities, by Devotees who wish to follow the path of the Light of Ljust.
+
+The Devotees of Sumkjr must follow all 7, other Devotees of other Patrons, always positive or at least neutral, follow only some of these dictates, as a rule to avoid falling into the arms of Calicante.
+
+- Protect the weak and those who cannot defend themselves from abuse
+- Love life and protect it
+- Fight against injustice and those who bring suffering and pain
+- Soothe wounds and pains. Calm spirits and promote peace and harmony
+- Honesty and Loyalty are your foundations
+- You are a master of virtue. Let others take inspiration from your deeds
+- Do not let your inaction generate suffering
+
+### Tàhil
+
+> Evil people do evil things because they can. (Sherlock Holmes - A Game of Shadows)
+
+The Patron who only craves to inflict pain. Tàhil is the incarnation of vengeful fury, of the will to do harm for the pleasure of suffering.
+
+Tàhil was created when Calicante discovered the death of his first son, it was a creation of pure instinct and fury, of rage and desire for total destruction, of suffering and humiliation; nothing better than to create the Dragon.
+
+Tàhil has very few Devotees or Followers who declare themselves as such, but unlike all other Patrons, Tàhil doesn' \*\*t care, he is the manifestation of pure hatred and that' \*\*s enough for him.
+
+Tàhil is dishonest because he never promises what he intends to grant, arrogant because he considers every creature inferior, ambitious in spreading suffering, and stubborn in pursuing it. His impulsiveness explodes in vengeance, while cynicism prevents him from recognizing any mercy.
+
+- **Symbol**: A swastika
+- **Ability Score**: Strength
+- **Guide Trait**: Vindictive; **Complementary Traits**: Dishonest, Arrogant, Cynical, Ambitious, Stubborn, Impulsive
+- **Manifestation**: a thunder sound
+- **Sum of Traits in common at 5 points**: You can add 1d6 to an Attack Roll. Once per day, before making the Attack Roll, as an Immediate Action.
+- **Sum of Traits in common at 10 points**: Three times per day, before making the Attack Roll, you can declare to hit. Immediate Action
+- **Sum of Traits in common at 15 points**: Once per round, one of your hits that lands causes at least one Critical Hit.
+- **Sum of Traits in common at 20 points**: The weapon' \*\*s Critical die increases by one size.
+- **Polarity: Negative**: Fire, Void
+- **Advantage**: Damage reduction from Light 10
+- **Privileged Magic Lists**: Enchantment
+- **Preferred Weapon**: Greatsword
+- **Rule**: Never be merciful
+
+### Tazher
+
+> A person often ends up resembling their shadow. (Rudyard Kipling)
+
+The Patron of Shadows; he who silently kills you. You will never know why. You will never know his appearance but, if you suddenly have a sensation of cold, Tazher is behind you ready to take your life.
+
+A double-dealer with an evil soul, ask for his help only if you are willing to pay the price that he and he alone will decide.
+
+He lives on darkness and blood. The shadows are his friends and darkness his cloak.
+
+He surrounds himself with assassins, mercenaries, anyone who kills without feeling emotions. In the depths of the underground, he nurtures his adepts with pain, blood, and death.
+
+Ljust, horrified by such hatred and nihilism, instilled in the Patron respect for the dead. A Devotee of Tazher will not desecrate a deceased or violate their corpse. Many undead hunters are devotees of Tazher.
+
+The human Devotee of Tazher is the thief, the assassin, the bandit, anyone who lives for darkness and their own gain. A Devotee of Tazher is extremely dangerous in combat.
+
+Tazher is patient while waiting from the shadows and indecisive only until he has assessed every possible escape route. Ambition and arrogance accompany his cruelty, while cynicism and dishonesty allow him to treat every alliance as a temporary tool.
+
+- **Symbol**: The glint of the blade in the dark
+- **Ability Score**: Dexterity
+- **Guide Trait**: Dishonest; **Complementary Traits**: Ambitious, Patient, Cynical, Indecisive, Arrogant, Cruel
+- **Manifestation**: the Devotee' \*\*s shadow comes to life moving the weapon
+- **Sum of Traits in common at 5 points**: You gain +2 to Stealth checks. You can hide even with light cover and without penalty if moving at half speed.
+- **Sum of Traits in common at 10 points**: Your Darkvision becomes 6 meters (or increases by 6 meters if you already have Darkvision). In darkness you see blood trails and recent footprints as if illuminated..
+- **Sum of Traits in common at 15 points**: Invisibility ends if you attack or cast a spell and resumes if you return to an area of shadow or darkness. As long as you walk over shadows or in the dark (darkness) you are invisible. You can still be detected with light or divination spells.
+- **Sum of Traits in common at 20 points**: Darkness is no longer a problem. You see in darkness, even magical darkness, as if it were day. When you are in a fully lit environment, you are dazzled with a -2 to Attack Rolls.
+- **Polarity: Negative**: Void, Cold
+- **Advantage**: Darkvision 3 meters
+- **Privileged Magic Lists**: Transmutation
+- **Preferred Weapon**: Glaive
+- **Rule**: 5 Seconds. The time to steal from a dead person, no more.
+
+### Thaft
+
+> Death, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not. It is nothing, then, either to the living or to the dead, for with the living it is not and the dead exist no longer. (Epicurus)
+
+The Patron who accompanies in birth and death. Silent, he stays aside and observes the flow of human life. Almost humble in his simplicity, Thaft is everywhere. Silent witness of human life; at the moment when a life slips away, Thaft assists, in the moment when a life is born, Thaft is present.
+
+Thaft also knows that one cannot always be just an observer. Through his sacred and magical notebook, he can decide and judge the lives of men, because if a sword wounds, it is only Thaft who decides death.
+
+The Devotees of Thaft are the priests of the final journey, those who protect and watch over the souls and bodies of the dead. Deeply opposed to the use of undead, they pursue their destruction.
+
+A Devotee of Thaft respects life as well as death and does not fear to bring destruction for a greater balance.
+
+Thaft was shaped by Atmos.
+
+Thaft avoids danger whenever possible and prefers to observe before acting, but in the ceremonies of birth and death he can be extroverted and authoritative. He is vain in caring for his symbols, loyal and kind to those he accompanies, patient in judgment, and vindictive toward anyone who profanes the natural cycle.
+
+- **Symbol**: An open book with a skull on top
+- **Ability Score**: Wisdom
+- **Guide Trait**: Cowardly; **Complementary Traits**: Patient, Extroverted, Loyal, Kind, Vain, Vindictive
+- **Manifestation**: the cry of a newborn child or the sigh of death is heard
+- **Sum of Traits in common at 5 points**: Your touch is lethal to the undead. One of your touches inflicts 2d6 damage to an undead. Cost 2 Actions including the touch. Up to 3 times per day.
+- **Sum of Traits in common at 10 points**: Your touch soothes. Once per day you can remove Blindness or Deafness; in addition, with a touch you can stabilize a dying creature at 0 Hit Points and heal them for 1d6 Hit Points, 3 times per day. Cost 2 Actions. Cost 2 Actions.
+- **Sum of Traits in common at 15 points**: An undead, with CR lower than the sum of your Traits in common, must make a Fortitude Saving Throw DC 30 or be destroyed if touched by your hand. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: Kill the creature you touch. Will Saving Throw DC 30 or death. Undead, constructs, and creatures immune to death effects are immune. Once per week. Cost 2 Actions.
+- **Polarity: Neutral**: Sound, Electricity
+- **Advantage**: Damage reduction 5 to Void and Light
+- **Privileged Magic Lists**: Necromancy, Animals and plants
+- **Preferred Weapon**: Bow
+- **Rule**: Do not create an undead
+
+### Torbiorn
+
+> Regarding arrogance, the violent suffer from it, but the wise mock it. (Livy, attributed to Astimedes)
+
+The Patron who best embodies the concept *it is never enough*. Tall, beautiful like a classical statue but, just like the latter, without warmth and life, Torbiorn approaches maniacal perfection in dressing, in behaving.
+
+Nothing is ever enough for him. No one is ever up to his standards. And there he goes with arrogance and irony to modify all that can be modified in order to appease this deep dissatisfaction. Should the final result achieved not satisfy him, and it happens very often, his cynicism takes over and he destroys everything without caring about the suffering he is causing to those around him.
+
+In the abandoned lands, the Devotee of Torbiorn is the Tyrant with an iron fist who acts only for his own desire and pleasure without caring about anyone else.
+
+The Devotee of Torbiorn is the typical rich and lazy aristocrat, the one who always seeks the easiest and least risky path.
+
+Regardless of others, he enjoys exploiting the work of others and benefiting from it.
+
+Torbiorn retains a form of compassion, but grants it only to works or people he considers worthy of his perfection. He almost always represses it behind cruelty, arrogance, and cynicism; his impulsiveness, dishonesty, and indecision arise from dissatisfaction with every result.
+
+- **Symbol**: An opaque mirror
+- **Ability Score**: Charisma
+- **Guide Trait**: Cruel; **Complementary Traits**: Impulsive, Arrogant, Dishonest, Cynical, Indecisive, Compassionate
+- **Manifestation**: shards of broken mirror all around the Devotee like a whirlwind
+- **Sum of Traits in common at 5 points**: With a gesture you can refresh your clothes and yourself making them clean and fragrant. Cost 1 Action. 3 times per day.
+- **Sum of Traits in common at 10 points**: Your spit is poisonous. If the touch Attack Roll hits, the target must pass a Fortitude Saving Throw with DC 10 + Sum of common Traits or suffer -1d6 Strength, not cumulative, for 1 minute. Three times per day, cost 1 Action.
+- **Sum of Traits in common at 15 points**: Staring at the target in the eyes you force them to stop. The subject cannot perform Movement Actions. Will Saving Throw DC 30. Once per day. Cost 2 Actions.
+- **Sum of Traits in common at 20 points**: From your fingers, tendrils shoot out that sting up to 10 opponents. Each tendril, up to 18 meters long, causes 2d6 damage, Reflex Saving Throw DC 25 to halve. Cost 2 Actions.
+- **Polarity: Neutral**: Fire, Sound
+- **Advantage**: You have +3 against spells from the Divination List. Furthermore, if you are impeccably dressed, you have +2 to Entertain and Persuasion checks based on appearance.
+- **Privileged Magic Lists**: Transmutation
+- **Preferred Weapon**: One-handed Axe
+- **Rule**: Do not be sloppy, poorly dressed or untidy.
+
+>>> **Adapting and Being Adapted**: In agreement with the Game Master, and only with a strong narrative justification (a Character Crisis, a pilgrimage, a dedicated pact or quest), it is possible to change Advantage and Privileged Magic Lists. This is not free optimization: the change must arise from a story and have a cost.
+
+### Patron - Trait List
+
+The first Trait listed for each Patron is their **Guide Trait**: it is the dominant Trait used to identify which Patron may reclaim the character. The others are **Complementary Traits**: they are used to compare affinities in case of a tie and to calculate the sum of common Traits. The first Trait is highlighted to make the distinction clear.
+
+Gaya: **Guide Trait**: Altruistic; **Complementary Traits**: Kind, Suspicious, Cynical, Envious, Dishonest, Arrogant
+
+Calicante: **Guide Trait**: Ambitious; **Complementary Traits**: Dishonest, Vindictive, Cynical, Dissolute, Arrogant, Greedy
+
+Erondil: **Guide Trait**: Arrogant; **Complementary Traits**: Vindictive, Ambitious, Compassionate, Enthusiastic, Loyal, Greedy
+
+Rezh: **Guide Trait**: Greedy; **Complementary Traits**: Indecisive, Ambitious, Envious, Cruel, Cynical, Patient
+
+Sixiser: **Guide Trait**: Cautious; **Complementary Traits**: Indecisive, Uncompromising, Impulsive, Dishonest, Cynical, Suspicious
+
+Cattalm: **Guide Trait**: Cynical; **Complementary Traits**: Arrogant, Ambitious, Uncompromising, Dissolute, Suspicious, Patient
+
+Ljust: **Guide Trait**: Compassionate; **Complementary Traits**: Stubborn, Courageous, Extroverted, Altruistic, Loyal, Patient
+
+Gradh: **Guide Trait**: Courageous; **Complementary Traits**: Vain, Arrogant, Kind, Envious, Loyal, Suspicious
+
+Nihar: **Guide Trait**: Curious; **Complementary Traits**: Courageous, Compassionate, Vain, Envious, Greedy, Cruel
+
+Tazher: **Guide Trait**: Dishonest; **Complementary Traits**: Ambitious, Patient, Cynical, Indecisive, Arrogant, Cruel
+
+Shayalia: **Guide Trait**: Dissolute; **Complementary Traits**: Cynical, Cruel, Vindictive, Patient, Compassionate, Vain
+
+Ledyal: **Guide Trait**: Enthusiastic; **Complementary Traits**: Compassionate, Cautious, Kind, Curious, Cowardly, Stubborn
+
+Nethergal: **Guide Trait**: Extroverted; **Complementary Traits**: Curious, Stubborn, Vain, Vindictive, Arrogant, Patient
+
+Sumkjr: **Guide Trait**: Kind; **Complementary Traits**: Courageous, Stubborn, Suspicious, Altruistic, Curious, Extroverted
+
+Atmos: **Guide Trait**: Indecisive; **Complementary Traits**: Cautious, Uncompromising, Patient, Vindictive, Curious, Greedy
+
+Krondal: **Guide Trait**: Uncompromising; **Complementary Traits**: Vain, Arrogant, Suspicious, Patient, Ambitious, Stubborn
+
+Belevon: **Guide Trait**: Envious; **Complementary Traits**: Ambitious, Dissolute, Dishonest, Compassionate, Patient, Altruistic
+
+Orudjs: **Guide Trait**: Impulsive; **Complementary Traits**: Dissolute, Ambitious, Indecisive, Cruel, Compassionate, Dishonest
+
+Efrem: **Guide Trait**: Loyal; **Complementary Traits**: Indecisive, Cautious, Impulsive, Stubborn, Patient, Ambitious
+
+Torbiorn: **Guide Trait**: Cruel; **Complementary Traits**: Impulsive, Arrogant, Dishonest, Cynical, Indecisive, Compassionate
+
+Nedraf: **Guide Trait**: Patient; **Complementary Traits**: Vain, Courageous, Uncompromising, Enthusiastic, Arrogant, Cynical
+
+Atherim: **Guide Trait**: Suspicious; **Complementary Traits**: Compassionate, Altruistic, Uncompromising, Courageous, Enthusiastic, Vain\
+
+Thaft: **Guide Trait**: Cowardly; **Complementary Traits**: Patient, Extroverted, Loyal, Kind, Vain, Vindictive
+
+Lynx: **Guide Trait**: Stubborn; **Complementary Traits**: Courageous, Cynical, Uncompromising, Vindictive, Extroverted, Vain
+
+Orlaith: **Guide Trait**: Vain; **Complementary Traits**: Uncompromising, Courageous, Stubborn, Dissolute, Vindictive, Curious
+
+Laydel: **Guide Trait**: Vindictive; **Complementary Traits**: Patient, Ambitious, Uncompromising, Envious, Cynical, Arrogant
+
+Tàhil: **Guide Trait**: Vindictive; **Complementary Traits**: Dishonest, Arrogant, Cynical, Ambitious, Stubborn, Impulsive
+
+### The Patrons as Mirror of the Soul: Archetypes, Inflation, and Individuation
+
+Patrons are not distant deities demanding blind liturgical submission: born as paroxysms of primordial urges and nourished by the shards of Omniessence housed within mortal souls, they act in all respects as **living projections of the collective unconscious and the great archetypes of the human soul**.
+
+When a character is claimed by a Patron, that deity reflects their dominant inner configuration. Understanding this psychological matrix, explored in depth in Character Archetypes (p. ), provides players and Game Masters with interpretive keys of extraordinary depth:
+
+- **Archetypal Resonance:** Each Patron catalyzes specific behavioral patterns and growth paths. The Archetypal Resonances table (p. ) illustrates which universal masks (the Hero, the Caregiver, the Mentor, the Shadow, the Outlaw, the Ruler) find natural amplification in each Patron.
+- **The Risk of Archetypal Inflation:** The Patron embodies a Trait pushed to pure excess. The constant danger for those who walk their path—especially the Devotee bound by the Rule—is *inflation*: becoming entirely consumed by the Patron' \*\*s excess, mistaking a single facet of the self for the totality of one' \*\*s identity. Heroism thus risks sliding into fanaticism, caution into paralysis, ambition into tyranny.
+- **Integrating the Shadow and the Path of Individuation:** No mortal can be reduced to a single Trait. Within each Patron' \*\*s profile dwell a Guide Trait and Complementary Traits; at the same time, conflicting Traits often stir within the character' \*\*s soul, defined as the *Shadow* in analytical psychology. The true maturation of an adventurer (*individuation*) lies not in flattening oneself into the archetype, but in exploring these internal contradictions without breaking.
+- **Dissonances as Evolutionary Turning Points:** Dissonances from the Path and Character Crises take on their full psychological significance here. They are neither roleplaying failures nor mistakes to be punished, but cathartic thresholds where mortals emancipate themselves from archetypal automatism, redefine their priorities, and journey through **Archetypal Cycles**—moving, for instance, from the Fall to Redemption, or from Innocence to Wisdom.
+
+>>> **Deities as Inner Conflict**: Use the Patron' \*\*s manifestations, silences, and demands not merely as external events, but as psychological catalysts. When testing a character, do not challenge only their combat statistics: probe their Traits and their archetypal vulnerabilities. Always remember that the table is a protected space (*magic circle*): face these moral dilemmas with mutual empathy, relying on the well-being and *de-rolling* tools described in \hyperlinksicurezzatavoloSafety and Well-being at the Table (p. \pagerefsicurezzatavolo).
+
+> The gods weave misfortunes for mortals, that future generations may have something to sing. (Iliad, Homer)
 
 ---

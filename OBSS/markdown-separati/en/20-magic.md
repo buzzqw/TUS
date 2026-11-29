@@ -192,7 +192,7 @@ If the spellcaster is **Distracted**, tries to hide the casting of magic, is imp
 
 Casting a spell is not always sufficient; many times it is necessary for it to work well and indeed act beyond normal expectations. The spellcaster can decide to channel more energy into the spell casting, namely perform a Magic Check and rely on their abilities.
 
-The spellcaster rolls **3d6 + 1d4 for every three points of Magic Proficiency + spell ability modifier** plus any bonuses, Abilities, or penalties (armor, shields, criticals suffered). The number of additional d4s is equal to Magic Proficiency divided by 3, rounded down: for example, with MP 6, roll 3d6+2d4. The d6s follow the Explosion of 6; the d4s do not explode.
+The spellcaster rolls **3d6 + 1d4 for every three points of Magic Proficiency + spell ability modifier** plus any bonuses, Abilities, or penalties (armor, shields, criticals suffered). The number of additional d4s is equal to Magic Proficiency divided by 3, rounded down: for example, with MP 6, roll 3d6+2d4. The d6s follow the Explosion of 6; the d4s do not explode, and a 1 rolled on a d4 counts as 1.
 
 The spellcaster can reroll one rolled die in the Magic Check for every two times they have taken Magic Adept. This is to avoid the possibility of rolling three 1s.
 
@@ -208,7 +208,16 @@ Magic Checks, like all checks, follow the Golden Rules, page .
 
 For each critical hit or magic critical that has been suffered in the round, the Magic Check is made with an additional 4 penalty.. Any Critical Failures or Critical Successes are taken into account.
 
+If the Magic Check fails without a Magical Critical Failure:
+
+- if the check was **voluntary**, the spell still manifests itself, but you gain no Magical Critical Successes, you spend 1 additional Magic Point beyond the spell' \*\*s cost, and the casting Actions are still consumed. If you do not have that additional Magic Point, you are stunned for the following round;
+- if the check was **mandatory** (armor or Distracted), the spell does not manifest, the Magic Points are spent and the casting Actions are consumed.
+
+If you fail by 8 or more, or roll three 1s, the spell fails and you apply the Critical Failure table; the Magic Points are spent and the casting Actions are consumed.
+
 >>> **Participate**: Grant a +1d6 in the Magic Check, or allow ignoring a 1 rolled in the Magic Check, when the character declares with expertise and emotion the casting of the spell. If they say *I cast a fireball* they will not get advantages, but if with passion they declare *By the Flame of Genesis may Nedraf destroy you with his sacred flames. Burn unworthy ones. Fireball!* then yes!
+
+Always let participation and role-playing guide the character, involving the other players as well.
 
 ## Modifying the Magic Check
 

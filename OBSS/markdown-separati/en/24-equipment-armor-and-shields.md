@@ -174,5 +174,3 @@ Wearing and removing armor is an operation that requires time and attention; doi
 {*}{*} You must be helped to don this armor. Without help, you can only don it hastily.
 
 **Donning armor hastily** results in a -1 penalty to the Defense provided by the Armor and an additional +1 penalty to Basic Proficiency checks.
-
----

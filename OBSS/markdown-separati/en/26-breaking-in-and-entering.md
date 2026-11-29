@@ -99,5 +99,3 @@ Creatures of Size larger or smaller than Medium have bonuses or penalties given 
 | Tiny | -8 | Gargantuan | +12 |
 | Small | -4 | Colossal | +16 |
 | Medium | +0 |  | A **crowbar** or a **portable battering ram** increases the character' \*\*s chance of breaking down a door by +1d6. |
-
----

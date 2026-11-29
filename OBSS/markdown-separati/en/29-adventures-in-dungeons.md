@@ -350,4 +350,20 @@ A Reflex Saving Throw DC 14 is required or suffer 2d6 slashing damage.
 
 **Finger Slicer, DC 14**: this trap is very subtle. It presents with a hole about 1 cm in diameter and 7 cm deep. Anything that touches the bottom will trigger the trap, causing 2d4 damage to the finger/object inserted. The blade might also be poisoned.
 
+| **CR:** 1 | **Finger Slicer (table entry)** |
+| --- | --- |
+| **Type:** | mechanical |
+| **Survival:** | DC 17 |
+| **Dis. Dev.:** | DC 14 |
+| **Activator:** | position |
+| **Reset:** | manual |
+| **Effect:** | severs the first phalanx (1d8+1) |
+| **CR:** 6 | **Poisoned Arrow** |
+| **Type:** | mechanical |
+| **Survival:** | DC 25 |
+| **Dis. Dev.:** | DC 20 |
+| **Activator:** | position |
+| **Reset:** | none |
+| **Effect:** | 6 arrows, ranged attack 18 meters +10 (1d6 plus 1d6 Poison) |
+
 ---
