@@ -80,3 +80,8 @@ sezioni-v3/
 versione-4/
 lp.tex
 multicoltab/
+
+# Strumenti pubblicati (eccezioni a *.sh / *.py)
+!obss.py
+!ddn.sh
+!kdp.sh

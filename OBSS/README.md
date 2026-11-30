@@ -15,6 +15,8 @@
 
 ** The manual in markdown is avaible via WIKI!  https://github.com/buzzqw/TUS/wiki **
 
+The build and publish tool `obss.py` is included in the repository: see [TOOLS.md](TOOLS.md).
+
 In this folder you will find material for playing the Old Bell School System (OBSS) role-playing game.  The game uses and is licensed with ShareAlike 4.0 International and inspired by DnD history. This means that if you know DnD it will be easy and quick to grasp the mechanics (even if quite different!) 
 
 **Please read the https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-in-short.txt for a quick rundown on the most interesting parts**
@@ -54,7 +56,7 @@ OBSS si rifà alla filosofia OSR (Old School Renaissance) ma in chiave moderna, 
 Scaricate il manuale OBSSv2.pdf [link](https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2.pdf) oppure senza copertina [link](https://github.com/buzzqw/TUS/blob/master/OBSS/OBSSv2-nocopertina.pdf) e la scheda OBSS-scheda.pdf [link](https://github.com/buzzqw/TUS/blob/master/OBSS/OBSS-scheda.pdf).
 
 La versione senza copertina per Amazon KDP è disponibile come `OBSSv2-nocopertina.pdf`.
-Gli strumenti di compilazione e pubblicazione sono mantenuti internamente e non sono inclusi nel repository pubblico.
+Lo strumento di build e pubblicazione `obss.py` è incluso nel repository: vedi [TOOLS.md](TOOLS.md).
 E' anche disponibile uno schermo per il Narratore (veramente brutto.. perdonate!) [link](https://github.com/buzzqw/TUS/blob/master/OBSS/screenv2.pdf). 
 
 Il manuale di OBSS e' completo, un bel tomo di oltre 550 pagine, con tutto cio' che serve per giocare! Troverete i capitoli che interessano i Giocatori ed il Narratore ed anche oltre 300 mostri!
