@@ -1307,6 +1307,15 @@ def verify_pdfs() -> None:
         log_success(f"{pdf} ({p.stat().st_size // 1024} KB)")
 
 
+def _optimize_pdf_one(pdf: str) -> tuple[str, bool]:
+    tmp = Path(pdf + f".tmp.{os.getpid()}")
+    if run(["qpdf", "--linearize", pdf, str(tmp)]).returncode == 0:
+        tmp.replace(pdf)
+        return pdf, True
+    tmp.unlink(missing_ok=True)
+    return pdf, False
+
+
 def optimize_pdfs() -> None:
     if not shutil.which("qpdf"):
         return
@@ -1316,18 +1325,17 @@ def optimize_pdfs() -> None:
         pdfs.append(f"{Path(NOIMAGE_TEX).stem}.pdf")
     if KDP_ONLY:
         pdfs = [f"{Path(NOCOVER_TEX).stem}.pdf"]
+    pdfs = [p for p in pdfs if Path(p).is_file()]
+    if not pdfs:
+        return
 
     done = 0
-    for pdf in pdfs:
-        if not Path(pdf).is_file():
-            continue
-        tmp = Path(pdf + f".tmp.{os.getpid()}")
-        if run(["qpdf", "--linearize", pdf, str(tmp)]).returncode == 0:
-            tmp.replace(pdf)
-            done += 1
-        else:
-            tmp.unlink(missing_ok=True)
-            log_warning(f"Linearizzazione fallita: {pdf}")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(JOBS, len(pdfs))) as pool:
+        for pdf, ok in pool.map(_optimize_pdf_one, pdfs):
+            if ok:
+                done += 1
+            else:
+                log_warning(f"Linearizzazione fallita: {pdf}")
     log_success(f"{done} PDF ottimizzati")
 
 
@@ -1359,17 +1367,28 @@ def kdp_check() -> None:
 # MARKDOWN, SEPARATI E SITO
 #==============================================================================
 
+def _convert_markdown_one(tex: str, lang: str) -> tuple[str, int] | None:
+    src = Path(tex)
+    if not src.is_file():
+        return None
+    md = postprocess_markdown(convert_latex_to_markdown(
+        src.read_text(encoding="utf-8")), lang)
+    out = src.with_suffix(".md")
+    out.write_text(md, encoding="utf-8")
+    return str(out), len(md)
+
+
 def write_markdown() -> None:
     log_step("Conversione LaTeX -> Markdown")
-    for tex, lang in ((FILE1, "it"), (FILE2, "en")):
-        src = Path(tex)
-        if not src.is_file():
-            continue
-        md = postprocess_markdown(convert_latex_to_markdown(
-            src.read_text(encoding="utf-8")), lang)
-        out = src.with_suffix(".md")
-        out.write_text(md, encoding="utf-8")
-        log_success(f"{out} ({len(md) // 1024} KB)")
+    jobs = [(FILE1, "it"), (FILE2, "en")]
+    results = []
+    with concurrent.futures.ProcessPoolExecutor(max_workers=min(2, len(jobs))) as pool:
+        for res in pool.map(_convert_markdown_one,
+                            [j[0] for j in jobs], [j[1] for j in jobs]):
+            if res is not None:
+                results.append(res)
+    for out, size in results:
+        log_success(f"{out} ({size // 1024} KB)")
 
 
 def slugify(title: str) -> str:
@@ -1423,11 +1442,17 @@ def split_one(md_path: Path, out_dir: Path, lang: str) -> int:
     return len(entries)
 
 
+def _split_markdown_one(item: tuple[str, str]) -> tuple[str, int]:
+    lang, md = item
+    return lang, split_one(Path(md), Path("markdown-separati") / lang, lang)
+
+
 def split_markdown() -> None:
     log_step("Rigenerazione markdown-separati/")
-    for lang, md in (("it", f"{BASE1}.md"), ("en", f"{BASE2}.md")):
-        n = split_one(Path(md), Path("markdown-separati") / lang, lang)
-        log_success(f"{lang}: {n} sezioni")
+    jobs = (("it", f"{BASE1}.md"), ("en", f"{BASE2}.md"))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        for lang, n in pool.map(_split_markdown_one, jobs):
+            log_success(f"{lang}: {n} sezioni")
     log_success("markdown-separati/ aggiornato")
 
 
